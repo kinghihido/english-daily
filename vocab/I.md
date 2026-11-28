@@ -73,3 +73,4 @@
 | intimacy | /ˈɪntɪməsi/ | n. | 亲密；私通 | having formed an intimacy with the captain | herodotus-histories-book1 (2026-11-28) |
 | insignificant | /ˌɪnsɪɡˈnɪfɪkənt/ | adj. | 微不足道的，无足轻重的 | have most of them become insignificant | herodotus-histories-book1 (2026-11-28) |
 | inroad | /ˈɪnrəʊd/ | n. | 侵袭，入侵 | but only an inroad for plundering | herodotus-histories-book1 (2026-11-28) |
+| interred | /ɪnˈtɜːd/ | v. | 埋葬（inter） | The good is oft interred with their bones | julius-caesar-scene2 (2026-11-29) |

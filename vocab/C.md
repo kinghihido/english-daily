@@ -88,3 +88,9 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | clog | /klɒɡ/ | v. | 堵塞，阻塞 | the rushes and weed clog the channels | wind-in-the-willows-ch1 (2026-11-27) |
 | credulous | /ˈkredʒələs/ | adj. | 轻信的，易信的 | since men's ears are less credulous than their eyes | herodotus-histories-book1 (2026-11-28) |
 | contrive | /kənˈtraɪv/ | v. | 设法做到；谋划 | contrive some means whereby thou mayst behold her naked | herodotus-histories-book1 (2026-11-28) |
+| censure | /ˈsenʃər/ | v. | 责备，苛评 | censure me in your wisdom | julius-caesar-scene2 (2026-11-29) |
+| commonwealth | /ˈkɒmənwelθ/ | n. | 共和国；公共福祉 | a place in the commonwealth | julius-caesar-scene2 (2026-11-29) |
+| clamour | /ˈklæmər/ | n. | 喧闹，呐喊 | with shouts and clamours | julius-caesar-scene2 (2026-11-29) |
+| coffers | /ˈkɒfərz/ | n. | 金库，国库（coffer） | the general coffers fill | julius-caesar-scene2 (2026-11-29) |
+| conspirators | /kənˈspɪrətərz/ | n. | 阴谋者，同谋 | Come, seek the conspirators. | julius-caesar-scene2 (2026-11-29) |
+| captives | /ˈkæptɪvz/ | n. | 俘虏 | brought many captives home to Rome | julius-caesar-scene2 (2026-11-29) |

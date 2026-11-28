@@ -89,3 +89,4 @@
 | sovereignty | /ˈsɒvrənti/ | n. | 主权；统治权 | The sovereignty of Lydia | herodotus-histories-book1 (2026-11-28) |
 | surpassing | /səˈpɑːsɪŋ/ | adj. | 超群的，极美的 | extol the surpassing beauty of his wife | herodotus-histories-book1 (2026-11-28) |
 | stealthily | /ˈstelθɪli/ | adv. | 偷偷地，悄悄地 | he glided stealthily from the apartment | herodotus-histories-book1 (2026-11-28) |
+| severally | /ˈsevərəli/ | adv. | 分别地，各自地 | When severally we hear them rendered. | julius-caesar-scene2 (2026-11-29) |

@@ -23,3 +23,6 @@
 | vanquished | /ˈvæŋkwɪʃt/ | adj. | 被征服的，战败的 | Lay vanquished, rolling in the fiery gulf | paradise-lost-book1 (2026-11-26) |
 | vengeful | /ˈvendʒfl/ | adj. | 复仇的，报复的 | That we may so suffice his vengeful ire | paradise-lost-book1 (2026-11-26) |
 | vengeance | /ˈvendʒəns/ | n. | 复仇，报仇 | purposing to take vengeance upon the husband | herodotus-histories-book1 (2026-11-28) |
+| valiant | /ˈvæliənt/ | adj. | 英勇的，勇猛的 | as he was valiant, I honour him | julius-caesar-scene2 (2026-11-29) |
+| valour | /ˈvælər/ | n. | 勇气，勇武 | honour, for his valour | julius-caesar-scene2 (2026-11-29) |
+| vile | /vaɪl/ | adj. | 卑劣的，可耻的 | Who is here so vile that will not love his country? | julius-caesar-scene2 (2026-11-29) |

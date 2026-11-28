@@ -35,3 +35,4 @@
 | hitherto | /ˌhɪðəˈtuː/ | adv. | 迄今为止，到目前为止 | every region hitherto discovered | frankenstein-letters (2026-11-24) |
 | harbour | /ˈhɑːbə/ | v. | 提供庇护，容身 | There rest, if any rest can harbour there | paradise-lost-book1 (2026-11-26) |
 | hedgerow | /ˈhedʒrəʊ/ | n. | 树篱，灌木篱墙 | along the hedgerows, across the copses | wind-in-the-willows-ch1 (2026-11-27) |
+| honourable | /ˈɒnərəbl/ | adj. | 可敬的，体面的 | Brutus is an honourable man | julius-caesar-scene2 (2026-11-29) |

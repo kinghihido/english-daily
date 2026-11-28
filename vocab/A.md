@@ -65,3 +65,7 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | alliance | /əˈlaɪəns/ | n. | 联盟，同盟 | and entering into alliance with others | herodotus-histories-book1 (2026-11-28) |
 | aught | /ɔːt/ | n. | 任何事物，任何事（古体） | nor even appeared to have noticed aught | herodotus-histories-book1 (2026-11-28) |
 | affront | /əˈfrʌnt/ | v./n. | 冒犯，侮辱 | the husband who had so affronted her | herodotus-histories-book1 (2026-11-28) |
+| audience | /ˈɔːdiəns/ | n. | 听众；倾听，听取 | give me audience, friends | julius-caesar-scene2 (2026-11-29) |
+| arbours | /ˈɑːbərz/ | n. | 凉亭，树荫小径（arbor） | His private arbours | julius-caesar-scene2 (2026-11-29) |
+| afoot | /əˈfʊt/ | adj./adv. | 在进行中，正在酝酿 | mischief, thou art afoot | julius-caesar-scene2 (2026-11-29) |
+| ambitious | /æmˈbɪʃəs/ | adj. | 有野心的，野心勃勃的 | Hath told you Cæsar was ambitious | julius-caesar-scene2 (2026-11-29) |

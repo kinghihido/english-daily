@@ -74,3 +74,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | potter | /ˈpɒtə/ | v. | 闲逛，慢悠悠地走动 | I can potter about dry shod | wind-in-the-willows-ch1 (2026-11-27) |
 | pre-eminent | /ˌpriːˈemɪnənt/ | adj. | 卓越的，出众的 | Argos, which was then pre-eminent above all the states | herodotus-histories-book1 (2026-11-28) |
 | plunder | /ˈplʌndə/ | v./n. | 掠夺，抢劫 | but only an inroad for plundering | herodotus-histories-book1 (2026-11-28) |
+| plebeian | /pləˈbiːən/ | n. | 平民，庶民 | Cassius, with the Plebeians. | julius-caesar-scene2 (2026-11-29) |
+| pulpit | /ˈpʊlpɪt/ | n. | 讲坛，布道坛 | goes into the Pulpit | julius-caesar-scene2 (2026-11-29) |
+| pluck | /plʌk/ | v. | 拔，抽出（pluck'd = plucked） | as he pluck'd his cursed steel away | julius-caesar-scene2 (2026-11-29) |

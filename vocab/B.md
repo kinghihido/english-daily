@@ -49,3 +49,6 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | behold | /bɪˈhəʊld/ | v. | 看见，注视（古体） | Wouldst thou have me behold my mistress when she is naked? | herodotus-histories-book1 (2026-11-28) |
 | bashfulness | /ˈbæʃflnəs/ | n. | 羞怯，腼腆 | a woman, with her clothes, puts off her bashfulness | herodotus-histories-book1 (2026-11-28) |
 | beseech | /bɪˈsiːtʃ/ | v. | 恳求，哀求（古体） | I beseech thee, ask me not to do wickedly | herodotus-histories-book1 (2026-11-28) |
+| bondman | /ˈbɒndmən/ | n. | 奴隶，人身依附者 | would be a bondman? | julius-caesar-scene2 (2026-11-29) |
+| beholding | /bɪˈhəʊldɪŋ/ | adj. | 感恩的，受惠的 | For Brutus' sake, I am beholding to you. | julius-caesar-scene2 (2026-11-29) |
+| brutish | /ˈbruːtɪʃ/ | adj. | 野蛮的，兽性的 | thou art fled to brutish beasts | julius-caesar-scene2 (2026-11-29) |

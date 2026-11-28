@@ -59,3 +59,6 @@
 | enmity | /ˈenməti/ | n. | 敌意，仇恨 | their ancient enmity towards the Greeks | herodotus-histories-book1 (2026-11-28) |
 | entrust | /ɪnˈtrʌst/ | v. | 委托，托付 | entrusted by these princes with the management of affairs | herodotus-histories-book1 (2026-11-28) |
 | extol | /ɪkˈstəʊl/ | v. | 赞美，颂扬 | to him he was wont to extol the surpassing beauty of his wife | herodotus-histories-book1 (2026-11-28) |
+| enrolled | /ɪnˈrəʊld/ | v. | 登记，载入（enroll） | The question of his death is enrolled in the Capitol | julius-caesar-scene2 (2026-11-29) |
+| extenuate | /ɪkˈstenjueɪt/ | v. | 减轻（罪责），淡化 | his glory not extenuated | julius-caesar-scene2 (2026-11-29) |
+| enforced | /ɪnˈfɔːst/ | v. | 强调，力陈（enforce） | nor his offences enforced | julius-caesar-scene2 (2026-11-29) |

@@ -60,3 +60,6 @@
 | descendant | /dɪˈsendənt/ | n. | 后裔，后代 | He was a descendant of Alcaeus, son of Hercules | herodotus-histories-book1 (2026-11-28) |
 | dynasty | /ˈdɪnəsti/ | n. | 王朝，朝代 | The first king of this dynasty was Agron | herodotus-histories-book1 (2026-11-28) |
 | disgrace | /dɪsˈɡreɪs/ | n./v. | 耻辱，丢脸 | it is reckoned a deep disgrace, even to a man | herodotus-histories-book1 (2026-11-28) |
+| dagger | /ˈdæɡər/ | n. | 匕首，短剑 | I have the same dagger for myself | julius-caesar-scene2 (2026-11-29) |
+| disprove | /dɪsˈpruːv/ | v. | 反驳，证明……有误 | I speak not to disprove what Brutus spoke | julius-caesar-scene2 (2026-11-29) |
+| drachmas | /ˈdrækməz/ | n. | 德拉克马（古希腊银币） | seventy-five drachmas | julius-caesar-scene2 (2026-11-29) |

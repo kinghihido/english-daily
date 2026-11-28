@@ -50,3 +50,6 @@
 | reclaim | /rɪˈkleɪm/ | v. | 要求归还；收回 | send envoys to reclaim the princess | herodotus-histories-book1 (2026-11-28) |
 | rogue | /rəʊɡ/ | n. | 恶棍，无赖 | it is the deed, they say, of a rogue | herodotus-histories-book1 (2026-11-28) |
 | reproach | /rɪˈprəʊtʃ/ | n./v. | 责备，谴责 | and the reproaches of her parents | herodotus-histories-book1 (2026-11-28) |
+| ruffle | /ˈrʌfl/ | v. | 搅动，激起 | Would ruffle up your spirits | julius-caesar-scene2 (2026-11-29) |
+| recreate | /ˈrekrieɪt/ | v. | 消遣，娱乐 | To walk abroad and recreate yourselves | julius-caesar-scene2 (2026-11-29) |
+| ransoms | /ˈrænsəmz/ | n. | 赎金 | Whose ransoms did the general coffers fill | julius-caesar-scene2 (2026-11-29) |

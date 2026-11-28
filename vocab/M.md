@@ -37,3 +37,6 @@
 | meander | /miˈændə/ | v. | 漫游；蜿蜒而行 | as he meandered aimlessly along | wind-in-the-willows-ch1 (2026-11-27) |
 | meed | /miːd/ | n. | 报偿，奖赏（多用于诗体/古体） | losing their due meed of glory | herodotus-histories-book1 (2026-11-28) |
 | merchandise | /ˈmɜːtʃəndaɪs/ | n. | 商品，货物 | Here they exposed their merchandise | herodotus-histories-book1 (2026-11-28) |
+| mutiny | /ˈmjuːtəni/ | n./v. | 叛乱，暴动 | to mutiny and rage | julius-caesar-scene2 (2026-11-29) |
+| mischief | /ˈmɪstʃɪf/ | n. | 祸事，捣乱 | mischief, thou art afoot | julius-caesar-scene2 (2026-11-29) |
+| mourn | /mɔːn/ | v. | 哀悼，悲伤 | not without cause to mourn for him | julius-caesar-scene2 (2026-11-29) |
