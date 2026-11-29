@@ -62,3 +62,7 @@
 | enrolled | /ɪnˈrəʊld/ | v. | 登记，载入（enroll） | The question of his death is enrolled in the Capitol | julius-caesar-scene2 (2026-11-29) |
 | extenuate | /ɪkˈstenjueɪt/ | v. | 减轻（罪责），淡化 | his glory not extenuated | julius-caesar-scene2 (2026-11-29) |
 | enforced | /ɪnˈfɔːst/ | v. | 强调，力陈（enforce） | nor his offences enforced | julius-caesar-scene2 (2026-11-29) |
+| exempt | /ɪɡˈzempt/ | adj. | 被免除的，例外 | Only Gatsby ... was exempt from my reaction | gatsby-ch1 (2026-11-30) |
+| elation | /ɪˈleɪʃn/ | n. | 兴高采烈，欢欣 | short-winded elations of men | gatsby-ch1 (2026-11-30) |
+| editorial | /ˌedɪˈtɔːriəl/ | n. | 社论 | a series of very solemn and obvious editorials for the Yale News | gatsby-ch1 (2026-11-30) |
+| eyesore | /ˈaɪsɔːr/ | n. | 碍眼之物，眼中钉 | My own house was an eyesore, but it was a small eyesore | gatsby-ch1 (2026-11-30) |

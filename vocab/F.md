@@ -46,3 +46,6 @@
 | forbearance | /fɔːˈbeərəns/ | n. | 克制；宽容 | said the Rat with forbearance | wind-in-the-willows-ch1 (2026-11-27) |
 | feud | /fjuːd/ | n. | 宿怨，世仇 | what were their grounds of feud | herodotus-histories-book1 (2026-11-28) |
 | freight | /freɪt/ | v./n. | 装载（货物）；货运 | freighting their vessels with the wares of Egypt and Assyria | herodotus-histories-book1 (2026-11-28) |
+| feign | /feɪn/ | v. | 假装，装作 | frequently I have feigned sleep, preoccupation, or a hostile levity | gatsby-ch1 (2026-11-30) |
+| flabby | /ˈflæbi/ | adj. | 软弱无力的；松垮的 | that flabby impressionability | gatsby-ch1 (2026-11-30) |
+| fractious | /ˈfrækʃəs/ | adj. | 易怒的，倔强的 | added to the impression of fractiousness he conveyed | gatsby-ch1 (2026-11-30) |

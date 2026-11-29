@@ -90,3 +90,7 @@
 | surpassing | /səˈpɑːsɪŋ/ | adj. | 超群的，极美的 | extol the surpassing beauty of his wife | herodotus-histories-book1 (2026-11-28) |
 | stealthily | /ˈstelθɪli/ | adv. | 偷偷地，悄悄地 | he glided stealthily from the apartment | herodotus-histories-book1 (2026-11-28) |
 | severally | /ˈsevərəli/ | adv. | 分别地，各自地 | When severally we hear them rendered. | julius-caesar-scene2 (2026-11-29) |
+| suppression | /səˈpreʃn/ | n. | 压抑；抑制 | marred by obvious suppressions | gatsby-ch1 (2026-11-30) |
+| scorn | /skɔːrn/ | n./v. | 轻蔑，鄙视 | everything for which I have an unaffected scorn | gatsby-ch1 (2026-11-30) |
+| spanking | /ˈspæŋkɪŋ/ | adv. | 崭新地（spanking new） | spanking new under a thin beard of raw ivy | gatsby-ch1 (2026-11-30) |
+| supercilious | /ˌsuːpərˈsɪliəs/ | adj. | 傲慢的，目中无人的 | a rather hard mouth and a supercilious manner | gatsby-ch1 (2026-11-30) |

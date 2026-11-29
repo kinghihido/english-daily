@@ -63,3 +63,5 @@
 | dagger | /ˈdæɡər/ | n. | 匕首，短剑 | I have the same dagger for myself | julius-caesar-scene2 (2026-11-29) |
 | disprove | /dɪsˈpruːv/ | v. | 反驳，证明……有误 | I speak not to disprove what Brutus spoke | julius-caesar-scene2 (2026-11-29) |
 | drachmas | /ˈdrækməz/ | n. | 德拉克马（古希腊银币） | seventy-five drachmas | julius-caesar-scene2 (2026-11-29) |
+| decency | /ˈdiːsnsi/ | n. | 体面，正派，端庄 | a sense of the fundamental decencies is parcelled out unequally at birth | gatsby-ch1 (2026-11-30) |
+| defiant | /dɪˈfaɪənt/ | adj. | 挑衅的，不服的 | with some harsh, defiant wistfulness of his own | gatsby-ch1 (2026-11-30) |

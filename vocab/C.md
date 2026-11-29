@@ -94,3 +94,7 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | coffers | /ˈkɒfərz/ | n. | 金库，国库（coffer） | the general coffers fill | julius-caesar-scene2 (2026-11-29) |
 | conspirators | /kənˈspɪrətərz/ | n. | 阴谋者，同谋 | Come, seek the conspirators. | julius-caesar-scene2 (2026-11-29) |
 | captives | /ˈkæptɪvz/ | n. | 俘虏 | brought many captives home to Rome | julius-caesar-scene2 (2026-11-29) |
+| criticise | /ˈkrɪtɪsaɪz/ | v. | 批评（英式拼写；美式 criticize） | Whenever you feel like criticising any one | gatsby-ch1 (2026-11-30) |
+| clan | /klæn/ | n. | 家族，氏族 | The Carraways are something of a clan | gatsby-ch1 (2026-11-30) |
+| confer | /kənˈfɜːr/ | v. | 授予，赋予 | He had casually conferred on me the freedom of the neighborhood | gatsby-ch1 (2026-11-30) |
+| colossal | /kəˈlɑːsl/ | adj. | 巨大的，庞大的 | The one on my right was a colossal affair by any standard | gatsby-ch1 (2026-11-30) |

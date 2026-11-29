@@ -30,3 +30,4 @@
 | glow-worm | /ˈɡləʊ wɜːm/ | n. | 萤火虫 | too glittering and small for a glow-worm | wind-in-the-willows-ch1 (2026-11-27) |
 | gingerly | /ˈdʒɪndʒəli/ | adv. | 小心翼翼地 | as the Mole stepped gingerly down | wind-in-the-willows-ch1 (2026-11-27) |
 | gherkin | /ˈɡɜːkɪn/ | n. | 腌黄瓜 | cold tongue, cold ham, pickled gherkins | wind-in-the-willows-ch1 (2026-11-27) |
+| gruff | /ɡrʌf/ | adj. | 粗厉的；生硬的 | His speaking voice, a gruff husky tenor | gatsby-ch1 (2026-11-30) |

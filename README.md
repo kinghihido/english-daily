@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-11-30 | [The Great Gatsby — Chapter I (Opening): The Advantages & East Egg](articles/2026-11-30-great-gatsby-ch1.md) | 小说 · Novel / Jazz Age · Modernism (Public Domain) |
 | 2026-11-29 | [Julius Caesar — Act III, Scene II (The Funeral Oration)](articles/2026-11-29-julius-caesar-act3-scene2.md) | 戏剧 · Tragedy / Rhetorical Oration (Public Domain) |
 | 2026-11-28 | [The Histories — Book I (Clio): The Opening & The Story of Gyges](articles/2026-11-28-herodotus-histories-book1.md) | 历史 · History / Narrative (Public Domain) |
 | 2026-11-27 | [The Wind in the Willows — Chapter I: The River Bank (Opening)](articles/2026-11-27-wind-in-the-willows-ch1.md) | 童话 · Animal Fantasy / Pastoral Tale (Public Domain) |

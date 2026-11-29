@@ -77,3 +77,9 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | plebeian | /pləˈbiːən/ | n. | 平民，庶民 | Cassius, with the Plebeians. | julius-caesar-scene2 (2026-11-29) |
 | pulpit | /ˈpʊlpɪt/ | n. | 讲坛，布道坛 | goes into the Pulpit | julius-caesar-scene2 (2026-11-29) |
 | pluck | /plʌk/ | v. | 拔，抽出（pluck'd = plucked） | as he pluck'd his cursed steel away | julius-caesar-scene2 (2026-11-29) |
+| privy | /ˈprɪvi/ | adj. | 知情的，知晓内情的（be privy to） | because I was privy to the secret griefs of wild, unknown men | gatsby-ch1 (2026-11-30) |
+| preoccupation | /priːˌɑːkjəˈpeɪʃn/ | n. | 心事重重；全神贯注 | I have feigned sleep, preoccupation, or a hostile levity | gatsby-ch1 (2026-11-30) |
+| parcel out | /ˈpɑːrsl aʊt/ | phr.v. | 分配，分派 | decencies is parcelled out unequally at birth | gatsby-ch1 (2026-11-30) |
+| prey | /preɪ/ | v. | （prey on）折磨，困扰；捕食 | it is what preyed on Gatsby | gatsby-ch1 (2026-11-30) |
+| proximity | /prɑːkˈsɪməti/ | n. | 接近，邻近 | the consoling proximity of millionaires | gatsby-ch1 (2026-11-30) |
+| pungent | /ˈpʌndʒənt/ | adj. | 气味浓烈的；辛辣的 | a half acre of deep, pungent roses | gatsby-ch1 (2026-11-30) |

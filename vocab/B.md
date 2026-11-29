@@ -52,3 +52,4 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bondman | /ˈbɒndmən/ | n. | 奴隶，人身依附者 | would be a bondman? | julius-caesar-scene2 (2026-11-29) |
 | beholding | /bɪˈhəʊldɪŋ/ | adj. | 感恩的，受惠的 | For Brutus' sake, I am beholding to you. | julius-caesar-scene2 (2026-11-29) |
 | brutish | /ˈbruːtɪʃ/ | adj. | 野蛮的，兽性的 | thou art fled to brutish beasts | julius-caesar-scene2 (2026-11-29) |
+| bungalow | /ˈbʌŋɡəloʊ/ | n. | 平房，小屋 | a weatherbeaten cardboard bungalow at eighty a month | gatsby-ch1 (2026-11-30) |

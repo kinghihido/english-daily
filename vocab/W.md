@@ -26,3 +26,6 @@
 | wicker | /ˈwɪkə/ | n./adj. | 柳条；柳条编的 | a fat wicker luncheon-basket | wind-in-the-willows-ch1 (2026-11-27) |
 | withal | /wɪˈðɔːl/ | adv. | 而且，又；尽管如此（古体） | and withal to put on record | herodotus-histories-book1 (2026-11-28) |
 | withholds | /wɪðˈhəʊldz/ | v. | 阻止，扣留（withhold） | What cause withholds you then to mourn for him? | julius-caesar-scene2 (2026-11-29) |
+| well-to-do | /ˌwel tə ˈduː/ | adj. | 富裕的，小康的 | prominent, well-to-do people in this Middle Western city | gatsby-ch1 (2026-11-30) |
+| weatherbeaten | /ˈweðərbiːtn/ | adj. | 饱经风霜的，风吹日晒的 | a weatherbeaten cardboard bungalow | gatsby-ch1 (2026-11-30) |
+| wake | /weɪk/ | n. | 尾流；余波（in the wake of 紧随其后） | what foul dust floated in the wake of his dreams | gatsby-ch1 (2026-11-30) |

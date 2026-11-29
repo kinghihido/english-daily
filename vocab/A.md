@@ -69,3 +69,4 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | arbours | /ˈɑːbərz/ | n. | 凉亭，树荫小径（arbor） | His private arbours | julius-caesar-scene2 (2026-11-29) |
 | afoot | /əˈfʊt/ | adj./adv. | 在进行中，正在酝酿 | mischief, thou art afoot | julius-caesar-scene2 (2026-11-29) |
 | ambitious | /æmˈbɪʃəs/ | adj. | 有野心的，野心勃勃的 | Hath told you Cæsar was ambitious | julius-caesar-scene2 (2026-11-29) |
+| abortive | /əˈbɔːrtɪv/ | adj. | 夭折的，失败的 | the abortive sorrows and short-winded elations of men | gatsby-ch1 (2026-11-30) |
