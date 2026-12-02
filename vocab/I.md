@@ -75,3 +75,5 @@
 | inroad | /ˈɪnrəʊd/ | n. | 侵袭，入侵 | but only an inroad for plundering | herodotus-histories-book1 (2026-11-28) |
 | interred | /ɪnˈtɜːd/ | v. | 埋葬（inter） | The good is oft interred with their bones | julius-caesar-scene2 (2026-11-29) |
 | intricate | /ˈɪntrɪkət/ | adj. | 精密复杂的，错综的 | one of those intricate machines that register earthquakes | gatsby-ch1 (2026-11-30) |
+| indifferently | /ɪnˈdɪfrəntli/ | adv. | 勉强地；冷淡地 | but indifferently accommodated with the necessary machinery | wealth-of-nations-ch1 (2026-12-02) |
+| importation | /ˌɪmpɔːˈteɪʃn/ | n. | 进口，输入 | under the present high duties upon the importation of raw silk | wealth-of-nations-ch1 (2026-12-02) |

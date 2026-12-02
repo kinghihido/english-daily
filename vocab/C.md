@@ -98,3 +98,5 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | clan | /klæn/ | n. | 家族，氏族 | The Carraways are something of a clan | gatsby-ch1 (2026-11-30) |
 | confer | /kənˈfɜːr/ | v. | 授予，赋予 | He had casually conferred on me the freedom of the neighborhood | gatsby-ch1 (2026-11-30) |
 | colossal | /kəˈlɑːsl/ | adj. | 巨大的，庞大的 | The one on my right was a colossal affair by any standard | gatsby-ch1 (2026-11-30) |
+| combination | /ˌkɒmbɪˈneɪʃn/ | n. | 结合，组合 | in consequence of a proper division and combination | wealth-of-nations-ch1 (2026-12-02) |
+| circumstance | /ˈsɜːkəmstəns/ | n. | 情形，情况 | is owing to three different circumstances | wealth-of-nations-ch1 (2026-12-02) |

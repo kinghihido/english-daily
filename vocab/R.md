@@ -53,3 +53,7 @@
 | ruffle | /ˈrʌfl/ | v. | 搅动，激起 | Would ruffle up your spirits | julius-caesar-scene2 (2026-11-29) |
 | recreate | /ˈrekrieɪt/ | v. | 消遣，娱乐 | To walk abroad and recreate yourselves | julius-caesar-scene2 (2026-11-29) |
 | ransoms | /ˈrænsəmz/ | n. | 赎金 | Whose ransoms did the general coffers fill | julius-caesar-scene2 (2026-11-29) |
+| render | /ˈrendə(r)/ | v. | 使成为；给予 | which the division of labour has rendered a distinct trade | wealth-of-nations-ch1 (2026-12-02) |
+| rude | /ruːd/ | adj. | 原始的，粗野的 | what is the work of one man in a rude state of society | wealth-of-nations-ch1 (2026-12-02) |
+| reaper | /ˈriːpə(r)/ | n. | 收割者 | and the reaper of the corn, are often the same | wealth-of-nations-ch1 (2026-12-02) |
+| rapidity | /rəˈpɪdəti/ | n. | 迅速，快速 | The rapidity with which some of the operations... are performed | wealth-of-nations-ch1 (2026-12-02) |

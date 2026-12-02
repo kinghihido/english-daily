@@ -40,3 +40,4 @@
 | mutiny | /ˈmjuːtəni/ | n./v. | 叛乱，暴动 | to mutiny and rage | julius-caesar-scene2 (2026-11-29) |
 | mischief | /ˈmɪstʃɪf/ | n. | 祸事，捣乱 | mischief, thou art afoot | julius-caesar-scene2 (2026-11-29) |
 | mourn | /mɔːn/ | v. | 哀悼，悲伤 | not without cause to mourn for him | julius-caesar-scene2 (2026-11-29) |
+| manufactory | /ˌmænjuˈfæktəri/ | n. | 制造厂，工场 | I have seen a small manufactory of this kind | wealth-of-nations-ch1 (2026-12-02) |

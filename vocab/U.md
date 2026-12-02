@@ -26,3 +26,5 @@
 | undersized | /ˌʌndəˈsaɪzd/ | adj. | 发育不全的，矮小的 | I was at that time undersized | great-expectations (2026-11-22) |
 | undiminished | /ˌʌndɪˈmɪnɪʃt/ | adj. | 未减弱的，丝毫未减的 | Strength undiminished, or eternal being | paradise-lost-book1 (2026-11-26) |
 | unsought | /ʌnˈsɔːt/ | adj. | 未被追求的；不期而来的 | Most of the confidences were unsought | gatsby-ch1 (2026-11-30) |
+| utmost | /ˈʌtməʊst/ | adj. | 极度的，最大的 | with his utmost industry, make one pin in a day | wealth-of-nations-ch1 (2026-12-02) |
+| upwards of | /ˈʌpwədz ɒv/ | phr. | 超过，……以上 | There are in a pound upwards of four thousand pins | wealth-of-nations-ch1 (2026-12-02) |

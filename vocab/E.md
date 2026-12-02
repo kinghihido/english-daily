@@ -66,3 +66,4 @@
 | elation | /ɪˈleɪʃn/ | n. | 兴高采烈，欢欣 | short-winded elations of men | gatsby-ch1 (2026-11-30) |
 | editorial | /ˌedɪˈtɔːriəl/ | n. | 社论 | a series of very solemn and obvious editorials for the Yale News | gatsby-ch1 (2026-11-30) |
 | eyesore | /ˈaɪsɔːr/ | n. | 碍眼之物，眼中钉 | My own house was an eyesore, but it was a small eyesore | gatsby-ch1 (2026-11-30) |
+| exert | /ɪɡˈzɜːt/ | v. | 尽力，发挥 | when they exerted themselves | wealth-of-nations-ch1 (2026-12-02) |

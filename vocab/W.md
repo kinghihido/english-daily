@@ -29,3 +29,4 @@
 | well-to-do | /ˌwel tə ˈduː/ | adj. | 富裕的，小康的 | prominent, well-to-do people in this Middle Western city | gatsby-ch1 (2026-11-30) |
 | weatherbeaten | /ˈweðərbiːtn/ | adj. | 饱经风霜的，风吹日晒的 | a weatherbeaten cardboard bungalow | gatsby-ch1 (2026-11-30) |
 | wake | /weɪk/ | n. | 尾流；余波（in the wake of 紧随其后） | what foul dust floated in the wake of his dreams | gatsby-ch1 (2026-11-30) |
+| wrought | /rɔːt/ | adj./v. | 做成的；制作（work 的旧式过去式） | if they had all wrought separately and independently | wealth-of-nations-ch1 (2026-12-02) |

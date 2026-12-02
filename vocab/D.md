@@ -65,3 +65,6 @@
 | drachmas | /ˈdrækməz/ | n. | 德拉克马（古希腊银币） | seventy-five drachmas | julius-caesar-scene2 (2026-11-29) |
 | decency | /ˈdiːsnsi/ | n. | 体面，正派，端庄 | a sense of the fundamental decencies is parcelled out unequally at birth | gatsby-ch1 (2026-11-30) |
 | defiant | /dɪˈfaɪənt/ | adj. | 挑衅的，不服的 | with some harsh, defiant wistfulness of his own | gatsby-ch1 (2026-11-30) |
+| dexterity | /dekˈsterəti/ | n. | 灵巧，熟练 | the greater part of the skill, dexterity, and judgment | wealth-of-nations-ch1 (2026-12-02) |
+| destined | /ˈdestɪnd/ | adj. | 注定的；被指定用于 | in those trifling manufactures which are destined to supply the small wants | wealth-of-nations-ch1 (2026-12-02) |
+| diligence | /ˈdɪlɪdʒəns/ | n. | 勤奋，用功 | can seldom with his utmost diligence make more than... | wealth-of-nations-ch1 (2026-12-02) |

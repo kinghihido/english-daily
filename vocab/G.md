@@ -31,3 +31,4 @@
 | gingerly | /ˈdʒɪndʒəli/ | adv. | 小心翼翼地 | as the Mole stepped gingerly down | wind-in-the-willows-ch1 (2026-11-27) |
 | gherkin | /ˈɡɜːkɪn/ | n. | 腌黄瓜 | cold tongue, cold ham, pickled gherkins | wind-in-the-willows-ch1 (2026-11-27) |
 | gruff | /ɡrʌf/ | adj. | 粗厉的；生硬的 | His speaking voice, a gruff husky tenor | gatsby-ch1 (2026-11-30) |
+| grazier | /ˈɡreɪʃə(r)/ | n. | 牧人，放牧者 | the business of the grazier from that of the corn-farmer | wealth-of-nations-ch1 (2026-12-02) |

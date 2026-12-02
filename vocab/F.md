@@ -49,3 +49,7 @@
 | feign | /feɪn/ | v. | 假装，装作 | frequently I have feigned sleep, preoccupation, or a hostile levity | gatsby-ch1 (2026-11-30) |
 | flabby | /ˈflæbi/ | adj. | 软弱无力的；松垮的 | that flabby impressionability | gatsby-ch1 (2026-11-30) |
 | fractious | /ˈfrækʃəs/ | adj. | 易怒的，倔强的 | added to the impression of fractiousness he conveyed | gatsby-ch1 (2026-11-30) |
+| flax | /flæks/ | n. | 亚麻 | from the growers of the flax and the wool | wealth-of-nations-ch1 (2026-12-02) |
+| fertility | /fɜːˈtɪləti/ | n. | 肥沃，丰产 | the extent and natural fertility of the ground | wealth-of-nations-ch1 (2026-12-02) |
+| facilitate | /fəˈsɪlɪteɪt/ | v. | 使便利，促进 | a great number of machines which facilitate and abridge labour | wealth-of-nations-ch1 (2026-12-02) |
+| forge | /fɔːdʒ/ | v. | 锻造；伪造 | heats the iron, and forges every part of the nail | wealth-of-nations-ch1 (2026-12-02) |

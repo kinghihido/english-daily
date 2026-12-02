@@ -94,3 +94,5 @@
 | scorn | /skɔːrn/ | n./v. | 轻蔑，鄙视 | everything for which I have an unaffected scorn | gatsby-ch1 (2026-11-30) |
 | spanking | /ˈspæŋkɪŋ/ | adv. | 崭新地（spanking new） | spanking new under a thin beard of raw ivy | gatsby-ch1 (2026-11-30) |
 | supercilious | /ˌsuːpərˈsɪliəs/ | adj. | 傲慢的，目中无人的 | a rather hard mouth and a supercilious manner | gatsby-ch1 (2026-11-30) |
+| spectator | /spekˈteɪtə(r)/ | n. | 旁观者，观看者 | placed at once under the view of the spectator | wealth-of-nations-ch1 (2026-12-02) |
+| subdivision | /ˈsʌbdɪvɪʒn/ | n. | 细分，再划分 | so many subdivisions of labour | wealth-of-nations-ch1 (2026-12-02) |

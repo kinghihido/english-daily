@@ -83,3 +83,5 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | prey | /preɪ/ | v. | （prey on）折磨，困扰；捕食 | it is what preyed on Gatsby | gatsby-ch1 (2026-11-30) |
 | proximity | /prɑːkˈsɪməti/ | n. | 接近，邻近 | the consoling proximity of millionaires | gatsby-ch1 (2026-11-30) |
 | pungent | /ˈpʌndʒənt/ | adj. | 气味浓烈的；辛辣的 | a half acre of deep, pungent roses | gatsby-ch1 (2026-11-30) |
+| peculiar | /pɪˈkjuːliə(r)/ | adj. | 特别的，特有的 | not only the whole work is a peculiar trade | wealth-of-nations-ch1 (2026-12-02) |
+| proportionable | /prəˈpɔːʃənəbl/ | adj. | 成比例的，相称的 | a proportionable increase of the productive powers of labour | wealth-of-nations-ch1 (2026-12-02) |

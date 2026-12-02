@@ -22,3 +22,5 @@
 | outrage | /ˈaʊtreɪdʒ/ | n./v. | 暴行；侮辱 | and thus commenced ... the series of outrages | herodotus-histories-book1 (2026-11-28) |
 | oracle | /ˈɒrəkl/ | n. | 神谕；神谕所 | obtained the kingdom by an oracle | herodotus-histories-book1 (2026-11-28) |
 | orchards | /ˈɔːtʃərdz/ | n. | 果园 | new-planted orchards | julius-caesar-scene2 (2026-11-29) |
+| opulent | /ˈɒpjələnt/ | adj. | 富裕的，富足的 | The most opulent nations, indeed, generally excel all their neighbours | wealth-of-nations-ch1 (2026-12-02) |
+| owing to | /ˈəʊɪŋ tuː/ | phr. | 由于，归因于 | is owing to three different circumstances | wealth-of-nations-ch1 (2026-12-02) |
