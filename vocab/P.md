@@ -85,3 +85,7 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | pungent | /ˈpʌndʒənt/ | adj. | 气味浓烈的；辛辣的 | a half acre of deep, pungent roses | gatsby-ch1 (2026-11-30) |
 | peculiar | /pɪˈkjuːliə(r)/ | adj. | 特别的，特有的 | not only the whole work is a peculiar trade | wealth-of-nations-ch1 (2026-12-02) |
 | proportionable | /prəˈpɔːʃənəbl/ | adj. | 成比例的，相称的 | a proportionable increase of the productive powers of labour | wealth-of-nations-ch1 (2026-12-02) |
+| procession | /prəˈseʃn/ | n. | 队列，游行队伍 | I was delighted with the procession | the-republic-book1 (2026-12-03) |
+| perverse | /pəˈvɜːs/ | adj. | 倔强的，乖张的 | Stay then, and do not be perverse. | the-republic-book1 (2026-12-03) |
+| proverb | /ˈprɒvəb/ | n. | 谚语，格言 | as the old proverb says | the-republic-book1 (2026-12-03) |
+| patrimony | /ˈpætrɪməni/ | n. | 遗产，家产 | doubled and trebled the value of his patrimony | the-republic-book1 (2026-12-03) |

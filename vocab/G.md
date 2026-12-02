@@ -32,3 +32,5 @@
 | gherkin | /ˈɡɜːkɪn/ | n. | 腌黄瓜 | cold tongue, cold ham, pickled gherkins | wind-in-the-willows-ch1 (2026-11-27) |
 | gruff | /ɡrʌf/ | adj. | 粗厉的；生硬的 | His speaking voice, a gruff husky tenor | gatsby-ch1 (2026-11-30) |
 | grazier | /ˈɡreɪʃə(r)/ | n. | 牧人，放牧者 | the business of the grazier from that of the corn-farmer | wealth-of-nations-ch1 (2026-12-02) |
+| garland | /ˈɡɑːlənd/ | n. | 花环，花冠 | had a garland on his head | the-republic-book1 (2026-12-03) |
+| goddess | /ˈɡɒdes/ | n. | 女神 | offer up my prayers to the goddess | the-republic-book1 (2026-12-03) |

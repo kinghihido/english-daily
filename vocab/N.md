@@ -14,3 +14,4 @@
 | numb | /nʌm/ | adj. | 麻木的，僵硬的 | like a man whose legs were numbed and stiff | great-expectations (2026-11-22) |
 | niche | /niːʃ/ | n. | 壁龛；（喻）一席之地 | obtain a niche in the temple | frankenstein-letters (2026-11-24) |
 | nailer | /ˈneɪlə(r)/ | n. | 制钉匠 | whose sole or principal business has not been that of a nailer | wealth-of-nations-ch1 (2026-12-02) |
+| novelty | /ˈnɒvlti/ | n. | 新奇事物，新鲜事 | That is a novelty. | the-republic-book1 (2026-12-03) |

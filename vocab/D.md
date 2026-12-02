@@ -68,3 +68,6 @@
 | dexterity | /dekˈsterəti/ | n. | 灵巧，熟练 | the greater part of the skill, dexterity, and judgment | wealth-of-nations-ch1 (2026-12-02) |
 | destined | /ˈdestɪnd/ | adj. | 注定的；被指定用于 | in those trifling manufactures which are destined to supply the small wants | wealth-of-nations-ch1 (2026-12-02) |
 | diligence | /ˈdɪlɪdʒəns/ | n. | 勤奋，用功 | can seldom with his utmost diligence make more than... | wealth-of-nations-ch1 (2026-12-02) |
+| disposition | /ˌdɪspəˈzɪʃn/ | n. | 性情，脾气 | not because of your happy disposition | the-republic-book1 (2026-12-03) |
+| defraud | /dɪˈfrɔːd/ | v. | 欺诈，骗取 | to deceive or to defraud others | the-republic-book1 (2026-12-03) |
+| deposit | /dɪˈpɒzɪt/ | v. | 存放，寄存 | has deposited arms with me | the-republic-book1 (2026-12-03) |

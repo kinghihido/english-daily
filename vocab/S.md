@@ -96,3 +96,8 @@
 | supercilious | /ˌsuːpərˈsɪliəs/ | adj. | 傲慢的，目中无人的 | a rather hard mouth and a supercilious manner | gatsby-ch1 (2026-11-30) |
 | spectator | /spekˈteɪtə(r)/ | n. | 旁观者，观看者 | placed at once under the view of the spectator | wealth-of-nations-ch1 (2026-12-02) |
 | subdivision | /ˈsʌbdɪvɪʒn/ | n. | 细分，再划分 | so many subdivisions of labour | wealth-of-nations-ch1 (2026-12-02) |
+| spectacle | /ˈspektəkl/ | n. | 景象，奇观 | viewed the spectacle | the-republic-book1 (2026-12-03) |
+| salute | /səˈluːt/ | v. | 问候，致意 | He saluted me eagerly | the-republic-book1 (2026-12-03) |
+| slight | /slaɪt/ | n. | 轻慢，冷落 | the slights which are put upon them | the-republic-book1 (2026-12-03) |
+| sacrifice | /ˈsækrɪfaɪs/ | n. | 献祭，祭祀 | I have to look after the sacrifices | the-republic-book1 (2026-12-03) |
+| sway | /sweɪ/ | v. | 左右，支配 | mightiest to sway the restless soul | the-republic-book1 (2026-12-03) |

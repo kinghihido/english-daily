@@ -100,3 +100,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | colossal | /kəˈlɑːsl/ | adj. | 巨大的，庞大的 | The one on my right was a colossal affair by any standard | gatsby-ch1 (2026-11-30) |
 | combination | /ˌkɒmbɪˈneɪʃn/ | n. | 结合，组合 | in consequence of a proper division and combination | wealth-of-nations-ch1 (2026-12-02) |
 | circumstance | /ˈsɜːkəmstəns/ | n. | 情形，情况 | is owing to three different circumstances | wealth-of-nations-ch1 (2026-12-02) |
+| cushioned | /ˈkʊʃnd/ | adj. | 有软垫的 | seated on a cushioned chair | the-republic-book1 (2026-12-03) |
+| comforter | /ˈkʌmfətə(r)/ | n. | 安慰物，慰藉 | wealth is well known to be a great comforter | the-republic-book1 (2026-12-03) |
+| charmingly | /ˈtʃɑːmɪŋli/ | adv. | 迷人地，优美地 | as Pindar charmingly says | the-republic-book1 (2026-12-03) |

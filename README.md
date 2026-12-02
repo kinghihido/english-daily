@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-03 | [The Republic — Book I (Opening): Socrates, Cephalus & the Question of Justice](articles/2026-12-03-the-republic-book1.md) | 哲学 · Philosophy / Classical Dialogue (Public Domain) |
 | 2026-12-02 | [The Wealth of Nations — Book I, Chapter I (Opening): Of the Division of Labour](articles/2026-12-02-wealth-of-nations-ch1.md) | 经济学 · Economics / Political Economy (Public Domain) |
 | 2026-11-30 | [The Great Gatsby — Chapter I (Opening): The Advantages & East Egg](articles/2026-11-30-great-gatsby-ch1.md) | 小说 · Novel / Jazz Age · Modernism (Public Domain) |
 | 2026-11-29 | [Julius Caesar — Act III, Scene II (The Funeral Oration)](articles/2026-11-29-julius-caesar-act3-scene2.md) | 戏剧 · Tragedy / Rhetorical Oration (Public Domain) |

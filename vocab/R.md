@@ -57,3 +57,5 @@
 | rude | /ruːd/ | adj. | 原始的，粗野的 | what is the work of one man in a rude state of society | wealth-of-nations-ch1 (2026-12-02) |
 | reaper | /ˈriːpə(r)/ | n. | 收割者 | and the reaper of the corn, are often the same | wealth-of-nations-ch1 (2026-12-02) |
 | rapidity | /rəˈpɪdəti/ | n. | 迅速，快速 | The rapidity with which some of the operations... are performed | wealth-of-nations-ch1 (2026-12-02) |
+| reap | /riːp/ | v. | 收获，获得 | the greatest blessing which you have reaped | the-republic-book1 (2026-12-03) |
+| resort | /rɪˈzɔːt/ | n. | 常去之处，依托 | make our house your resort | the-republic-book1 (2026-12-03) |

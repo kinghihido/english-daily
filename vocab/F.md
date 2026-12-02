@@ -53,3 +53,5 @@
 | fertility | /fɜːˈtɪləti/ | n. | 肥沃，丰产 | the extent and natural fertility of the ground | wealth-of-nations-ch1 (2026-12-02) |
 | facilitate | /fəˈsɪlɪteɪt/ | v. | 使便利，促进 | a great number of machines which facilitate and abridge labour | wealth-of-nations-ch1 (2026-12-02) |
 | forge | /fɔːdʒ/ | v. | 锻造；伪造 | heats the iron, and forges every part of the nail | wealth-of-nations-ch1 (2026-12-02) |
+| flock | /flɒk/ | v. | 聚集，成群结队 | Men of my age flock together | the-republic-book1 (2026-12-03) |
+| furious | /ˈfjʊəriəs/ | adj. | 狂怒的，暴烈的 | escaped from a mad and furious master | the-republic-book1 (2026-12-03) |

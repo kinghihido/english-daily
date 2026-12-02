@@ -74,3 +74,5 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | accommodate | /əˈkɒmədeɪt/ | v. | 容纳；向……提供 | accommodated with the necessary machinery | wealth-of-nations-ch1 (2026-12-02) |
 | admit of | /ədˈmɪt ɒv/ | phr. | 容许，有……的余地 | the nature of agriculture does not admit of so many subdivisions | wealth-of-nations-ch1 (2026-12-02) |
 | abridge | /əˈbrɪdʒ/ | v. | 缩短，精简 | machines which facilitate and abridge labour | wealth-of-nations-ch1 (2026-12-02) |
+| aged | /eɪdʒd/ | adj. | 年老的，年迈的 | I thought him very much aged | the-republic-book1 (2026-12-03) |
+| apprehension | /ˌæprɪˈhenʃn/ | n. | 忧虑，恐惧 | not in any apprehension about offerings | the-republic-book1 (2026-12-03) |

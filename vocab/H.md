@@ -38,3 +38,5 @@
 | honourable | /ˈɒnərəbl/ | adj. | 可敬的，体面的 | Brutus is an honourable man | julius-caesar-scene2 (2026-11-29) |
 | hard-boiled | /ˌhɑːrd ˈbɔɪld/ | adj. | 冷酷无情的；久经世故的 | the rather hard-boiled painting that hangs in father's office | gatsby-ch1 (2026-11-30) |
 | harrower | /ˈhærəʊə(r)/ | n. | 耙地的人 | the ploughman, the harrower, the sower of the seed | wealth-of-nations-ch1 (2026-12-02) |
+| holiness | /ˈhəʊlinəs/ | n. | 圣洁，神圣 | lives in justice and holiness | the-republic-book1 (2026-12-03) |
+| heir | /eə(r)/ | n. | 继承人，后嗣 | Is not Polemarchus your heir? | the-republic-book1 (2026-12-03) |

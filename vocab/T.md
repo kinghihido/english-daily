@@ -41,3 +41,6 @@
 | twinkle | /ˈtwɪŋkl/ | v./n. | 闪烁；闪光 | something bright and small seemed to twinkle | wind-in-the-willows-ch1 (2026-11-27) |
 | tributary | /ˈtrɪbjətri/ | n./adj. | 附属国；进贡的 | forcing some of them to become his tributaries | herodotus-histories-book1 (2026-11-28) |
 | thrice | /θraɪs/ | adv. | 三次，三度 | I thrice presented him a kingly crown | julius-caesar-scene2 (2026-11-29) |
+| temper | /ˈtempə(r)/ | n. | 脾气，性格 | men's characters and tempers | the-republic-book1 (2026-12-03) |
+| transgression | /trænzˈɡreʃn/ | n. | 罪过，越轨 | the sum of his transgressions is great | the-republic-book1 (2026-12-03) |
+| torment | /tɔːˈment/ | v. | 折磨，煎熬 | he is tormented with the thought | the-republic-book1 (2026-12-03) |

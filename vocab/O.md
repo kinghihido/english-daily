@@ -24,3 +24,4 @@
 | orchards | /ˈɔːtʃərdz/ | n. | 果园 | new-planted orchards | julius-caesar-scene2 (2026-11-29) |
 | opulent | /ˈɒpjələnt/ | adj. | 富裕的，富足的 | The most opulent nations, indeed, generally excel all their neighbours | wealth-of-nations-ch1 (2026-12-02) |
 | owing to | /ˈəʊɪŋ tuː/ | phr. | 由于，归因于 | is owing to three different circumstances | wealth-of-nations-ch1 (2026-12-02) |
+| offering | /ˈɒfərɪŋ/ | n. | 祭品，供品 | offerings due to the gods | the-republic-book1 (2026-12-03) |

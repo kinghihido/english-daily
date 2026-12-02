@@ -55,3 +55,4 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bungalow | /ˈbʌŋɡəloʊ/ | n. | 平房，小屋 | a weatherbeaten cardboard bungalow at eighty a month | gatsby-ch1 (2026-11-30) |
 | bleacher | /ˈbliːtʃə(r)/ | n. | 漂白工；漂白剂 | to the bleachers and smoothers of the linen | wealth-of-nations-ch1 (2026-12-02) |
 | bellows | /ˈbeləʊz/ | n. | 风箱 | The same person blows the bellows | wealth-of-nations-ch1 (2026-12-02) |
+| burden | /ˈbɜːdn/ | n. | 负担，重担 | youth and age are equally a burden | the-republic-book1 (2026-12-03) |
