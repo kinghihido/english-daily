@@ -28,3 +28,4 @@
 | vile | /vaɪl/ | adj. | 卑劣的，可耻的 | Who is here so vile that will not love his country? | julius-caesar-scene2 (2026-11-29) |
 | vulnerable | /ˈvʌlnərəbl/ | adj. | 脆弱的，易受伤的 | In my younger and more vulnerable years | gatsby-ch1 (2026-11-30) |
 | veteran | /ˈvetərən/ | adj./n. | 经验丰富的；老手 | the victim of not a few veteran bores | gatsby-ch1 (2026-11-30) |
+| vexation | /vekˈseɪʃn/ | n. | 烦恼，烦扰 | the numberless vexations attendant on a new acquisition | the-prince-ch1-3 (2026-12-04) |

@@ -40,3 +40,6 @@
 | harrower | /ˈhærəʊə(r)/ | n. | 耙地的人 | the ploughman, the harrower, the sower of the seed | wealth-of-nations-ch1 (2026-12-02) |
 | holiness | /ˈhəʊlinəs/ | n. | 圣洁，神圣 | lives in justice and holiness | the-republic-book1 (2026-12-03) |
 | heir | /eə(r)/ | n. | 继承人，后嗣 | Is not Polemarchus your heir? | the-republic-book1 (2026-12-03) |
+| hereditary | /həˈredɪtri/ | adj. | 世袭的，遗传的 | the sovereignty is derived through an ancient line of ancestors | the-prince-ch1-3 (2026-12-04) |
+| hardship | /ˈhɑːdʃɪp/ | n. | 困苦，艰难 | the whole country suffers hardship | the-prince-ch1-3 (2026-12-04) |
+| humiliation | /hjuːˌmiːliˈeɪʃn/ | n. | 羞辱，屈辱 | on the condition of sparing him humiliation | the-prince-ch1-3 (2026-12-04) |

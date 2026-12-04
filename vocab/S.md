@@ -101,3 +101,7 @@
 | slight | /slaɪt/ | n. | 轻慢，冷落 | the slights which are put upon them | the-republic-book1 (2026-12-03) |
 | sacrifice | /ˈsækrɪfaɪs/ | n. | 献祭，祭祀 | I have to look after the sacrifices | the-republic-book1 (2026-12-03) |
 | sway | /sweɪ/ | v. | 左右，支配 | mightiest to sway the restless soul | the-republic-book1 (2026-12-03) |
+| scruple | /ˈskruːpl/ | v. | 顾忌，因顾虑而不肯 | will not scruple to secure himself by punishing the guilty | the-prince-ch1-3 (2026-12-04) |
+| subjection | /səbˈdʒekʃn/ | n. | 臣服，受支配 | who has hitherto kept them in subjection | the-prince-ch1-3 (2026-12-04) |
+| subdue | /səbˈdjuː/ | v. | 制服，征服 | can easily subdue any who are powerful | the-prince-ch1-3 (2026-12-04) |
+| supreme | /suːˈpriːm/ | adj. | 至高无上的 | so as to remain supreme in the Province | the-prince-ch1-3 (2026-12-04) |

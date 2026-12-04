@@ -103,3 +103,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | cushioned | /ˈkʊʃnd/ | adj. | 有软垫的 | seated on a cushioned chair | the-republic-book1 (2026-12-03) |
 | comforter | /ˈkʌmfətə(r)/ | n. | 安慰物，慰藉 | wealth is well known to be a great comforter | the-republic-book1 (2026-12-03) |
 | charmingly | /ˈtʃɑːmɪŋli/ | adv. | 迷人地，优美地 | as Pindar charmingly says | the-republic-book1 (2026-12-03) |
+| consolidate | /kənˈsɒlɪdeɪt/ | v. | 巩固，使稳固 | his authority in that State been consolidated by time | the-prince-ch1-3 (2026-12-04) |
+| continuance | /kənˈtɪnjuəns/ | n. | 延续，持续 | the antiquity and continuance of his rule | the-prince-ch1-3 (2026-12-04) |
+| colonies | /ˈkɒləniz/ | n. | 殖民地（colony 的复数） | to send colonies into one or two places | the-prince-ch1-3 (2026-12-04) |

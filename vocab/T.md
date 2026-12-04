@@ -44,3 +44,4 @@
 | temper | /ˈtempə(r)/ | n. | 脾气，性格 | men's characters and tempers | the-republic-book1 (2026-12-03) |
 | transgression | /trænzˈɡreʃn/ | n. | 罪过，越轨 | the sum of his transgressions is great | the-republic-book1 (2026-12-03) |
 | torment | /tɔːˈment/ | v. | 折磨，煎熬 | he is tormented with the thought | the-republic-book1 (2026-12-03) |
+| tenure | /ˈtenjə(r)/ | n. | 保有（权）；任期 | this will tend to make his tenure more secure and lasting | the-prince-ch1-3 (2026-12-04) |

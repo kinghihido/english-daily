@@ -28,3 +28,5 @@
 | unsought | /ʌnˈsɔːt/ | adj. | 未被追求的；不期而来的 | Most of the confidences were unsought | gatsby-ch1 (2026-11-30) |
 | utmost | /ˈʌtməʊst/ | adj. | 极度的，最大的 | with his utmost industry, make one pin in a day | wealth-of-nations-ch1 (2026-12-02) |
 | upwards of | /ˈʌpwədz ɒv/ | phr. | 超过，……以上 | There are in a pound upwards of four thousand pins | wealth-of-nations-ch1 (2026-12-02) |
+| usurper | /juːˈzɜːpə(r)/ | n. | 篡位者，篡夺者 | should any, even the least, mishap overtake the usurper | the-prince-ch1-3 (2026-12-04) |
+| unmolested | /ˌʌnməˈlestɪd/ | adj. | 未受骚扰的 | All others being left unmolested | the-prince-ch1-3 (2026-12-04) |

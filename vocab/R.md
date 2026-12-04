@@ -59,3 +59,6 @@
 | rapidity | /rəˈpɪdəti/ | n. | 迅速，快速 | The rapidity with which some of the operations... are performed | wealth-of-nations-ch1 (2026-12-02) |
 | reap | /riːp/ | v. | 收获，获得 | the greatest blessing which you have reaped | the-republic-book1 (2026-12-03) |
 | resort | /rɪˈzɔːt/ | n. | 常去之处，依托 | make our house your resort | the-republic-book1 (2026-12-03) |
+| reprisal | /rɪˈpraɪzl/ | n. | 报复，报复行为 | to leave no fear of reprisals | the-prince-ch1-3 (2026-12-04) |
+| revenue | /ˈrevənjuː/ | n. | 收入，税收 | the whole revenues of the country are spent in guarding it | the-prince-ch1-3 (2026-12-04) |
+| remedy | /ˈremədi/ | n. | 补救办法；疗法 | if they be foreseen while yet remote, admit of easy remedy | the-prince-ch1-3 (2026-12-04) |

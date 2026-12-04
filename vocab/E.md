@@ -67,3 +67,5 @@
 | editorial | /ˌedɪˈtɔːriəl/ | n. | 社论 | a series of very solemn and obvious editorials for the Yale News | gatsby-ch1 (2026-11-30) |
 | eyesore | /ˈaɪsɔːr/ | n. | 碍眼之物，眼中钉 | My own house was an eyesore, but it was a small eyesore | gatsby-ch1 (2026-11-30) |
 | exert | /ɪɡˈzɜːt/ | v. | 尽力，发挥 | when they exerted themselves | wealth-of-nations-ch1 (2026-12-02) |
+| efface | /ɪˈfeɪs/ | v. | 抹去，消除 | will efface the memories and causes which lead to innovation | the-prince-ch1-3 (2026-12-04) |
+| expedient | /ɪkˈspiːdiənt/ | n. | 权宜之计，有效办法 | Another excellent expedient is to send colonies | the-prince-ch1-3 (2026-12-04) |

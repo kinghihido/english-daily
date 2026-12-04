@@ -80,3 +80,6 @@
 | indifferent | /ɪnˈdɪfrənt/ | adj. | 淡然的，不关心的 | you are indifferent about money | the-republic-book1 (2026-12-03) |
 | interpose | /ˌɪntəˈpəʊz/ | v. | 插话，介入 | said Polemarchus, interposing | the-republic-book1 (2026-12-03) |
 | intentionally | /ɪnˈtenʃənli/ | adv. | 有意地，故意地 | either intentionally or unintentionally | the-republic-book1 (2026-12-03) |
+| irresistible | /ˌɪrɪˈzɪstəbl/ | adj. | 不可抗拒的 | deprived of it by some extraordinary and irresistible force | the-prince-ch1-3 (2026-12-04) |
+| insolence | /ˈɪnsələns/ | n. | 傲慢，无礼 | could not put up with the insolence of their new ruler | the-prince-ch1-3 (2026-12-04) |
+| inchoate | /ɪnˈkəʊeɪt/ | adj. | 初起的，尚未成形的 | the distempers of a State being discovered while yet inchoate | the-prince-ch1-3 (2026-12-04) |

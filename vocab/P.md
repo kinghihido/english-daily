@@ -89,3 +89,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | perverse | /pəˈvɜːs/ | adj. | 倔强的，乖张的 | Stay then, and do not be perverse. | the-republic-book1 (2026-12-03) |
 | proverb | /ˈprɒvəb/ | n. | 谚语，格言 | as the old proverb says | the-republic-book1 (2026-12-03) |
 | patrimony | /ˈpætrɪməni/ | n. | 遗产，家产 | doubled and trebled the value of his patrimony | the-republic-book1 (2026-12-03) |
+| princedom | /ˈprɪnsdəm/ | n. | 君主国，公国 | Princedoms are either hereditary | the-prince-ch1-3 (2026-12-04) |
+| pretext | /ˈpriːtekst/ | n. | 借口，托辞 | using the rebellion as a pretext | the-prince-ch1-3 (2026-12-04) |
+| precaution | /prɪˈkɔːʃn/ | n. | 预防措施 | in addition to all his other precautions for securing that Province | the-prince-ch1-3 (2026-12-04) |

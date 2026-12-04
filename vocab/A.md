@@ -76,3 +76,7 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | abridge | /əˈbrɪdʒ/ | v. | 缩短，精简 | machines which facilitate and abridge labour | wealth-of-nations-ch1 (2026-12-02) |
 | aged | /eɪdʒd/ | adj. | 年老的，年迈的 | I thought him very much aged | the-republic-book1 (2026-12-03) |
 | apprehension | /ˌæprɪˈhenʃn/ | n. | 忧虑，恐惧 | not in any apprehension about offerings | the-republic-book1 (2026-12-03) |
+| acquisition | /ˌækwɪˈzɪʃn/ | n. | 获得；新夺得的领地 | vexations attendant on a new acquisition | the-prince-ch1-3 (2026-12-04) |
+| antiquity | /ænˈtɪkwəti/ | n. | 古老；古代 | the very antiquity and continuance of his rule | the-prince-ch1-3 (2026-12-04) |
+| annoyance | /əˈnɔɪəns/ | n. | 烦恼，恼人的事 | will find in it endless troubles and annoyances | the-prince-ch1-3 (2026-12-04) |
+| abode | /əˈbəʊd/ | n. | 住所，居所 | the Province in which you take up your abode | the-prince-ch1-3 (2026-12-04) |

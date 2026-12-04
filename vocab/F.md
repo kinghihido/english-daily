@@ -55,3 +55,5 @@
 | forge | /fɔːdʒ/ | v. | 锻造；伪造 | heats the iron, and forges every part of the nail | wealth-of-nations-ch1 (2026-12-02) |
 | flock | /flɒk/ | v. | 聚集，成群结队 | Men of my age flock together | the-republic-book1 (2026-12-03) |
 | furious | /ˈfjʊəriəs/ | adj. | 狂怒的，暴烈的 | escaped from a mad and furious master | the-republic-book1 (2026-12-03) |
+| frontier | /ˈfrʌntɪə(r)/ | n. | 边境，边疆 | a Duke Lodovico should raise alarms on the frontiers | the-prince-ch1-3 (2026-12-04) |
+| foresight | /ˈfɔːsaɪt/ | n. | 远见，先见 | the fruits of their own valour and foresight | the-prince-ch1-3 (2026-12-04) |

@@ -71,3 +71,8 @@
 | disposition | /ˌdɪspəˈzɪʃn/ | n. | 性情，脾气 | not because of your happy disposition | the-republic-book1 (2026-12-03) |
 | defraud | /dɪˈfrɔːd/ | v. | 欺诈，骗取 | to deceive or to defraud others | the-republic-book1 (2026-12-03) |
 | deposit | /dɪˈpɒzɪt/ | v. | 存放，寄存 | has deposited arms with me | the-republic-book1 (2026-12-03) |
+| dominion | /dəˈmɪniən/ | n. | 领地；统治权 | joined on to the hereditary possessions | the-prince-ch1-3 (2026-12-04) |
+| dispersed | /dɪˈspɜːst/ | adj. | 分散的，散开的 | being, as I have said, poor and dispersed | the-prince-ch1-3 (2026-12-04) |
+| disadvantageous | /ˌdɪsædvɑːnˈteɪdʒəs/ | adj. | 不利的，吃亏的 | this mode of defence is as disadvantageous as that by colonizing is useful | the-prince-ch1-3 (2026-12-04) |
+| diligently | /ˈdɪlɪdʒəntli/ | adv. | 勤勉地，认真地 | the Romans diligently followed the methods I have described | the-prince-ch1-3 (2026-12-04) |
+| dovetail | /ˈdʌvteɪl/ | n. | 燕尾榫；（喻）可接续的契合处 | one change always leaves a dovetail into which another will fit | the-prince-ch1-3 (2026-12-04) |
