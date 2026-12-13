@@ -213,8 +213,6 @@
 </style>
 </head>
 <body>
-<style>#jdc-backbar a:hover{text-decoration:underline}#jdc-backbar{position:sticky;top:0;z-index:950}header.top{top:33px}aside{top:calc(var(--header-h) + 33px);height:calc(100vh - var(--header-h) - 33px)}</style>
-<div id="jdc-backbar" style="background:#c73e1d;padding:7px 16px;font-family:'Noto Serif SC','Songti SC','SimSun',serif;font-size:12.5px;letter-spacing:.1em;line-height:1.5"><a href="https://kinghihido.github.io/jidacheng/" style="color:#f5ead8;text-decoration:none">↩ 集大成者 · 个人档案总台</a></div>
 
 <div class="grain" aria-hidden="true"></div>
 <header class="top">
@@ -597,22 +595,36 @@ loadManifest().then(()=>{ if(state.mode==='articles'){ buildList(); if(state.art
   .catch(e=>{ document.getElementById('reader').innerHTML='<div class="empty">加载失败：'+esc(e.message)+'<br>请通过 GitHub Pages 地址打开本页面。</div>'; });
 </script>
 <style>
-#jdc-focus-toggle{position:fixed;top:50%;transform:translateY(-50%);left:300px;width:20px;height:56px;border:0;border-radius:0 10px 10px 0;background:#c73e1d;color:#f5ead8;font:12px/1 'Noto Serif SC','Songti SC','SimSun',serif;cursor:pointer;z-index:940;display:none;align-items:center;justify-content:center;box-shadow:2px 0 10px rgba(8,11,22,.35);transition:left .25s ease;padding:0}
-#jdc-focus-toggle:hover{filter:brightness(1.12)}
+#jdc-focus-toggle{position:fixed;top:50%;transform:translateY(-50%);left:300px;width:24px;height:78px;border:0;
+  border-radius:0 12px 12px 0;background:linear-gradient(160deg,var(--verm2) 0%,var(--verm) 55%,#8f2a12 100%);
+  color:#f8ead9;font:12px/1 var(--zh-serif);letter-spacing:.14em;writing-mode:vertical-rl;cursor:pointer;z-index:940;
+  display:none;align-items:center;justify-content:center;padding:0;
+  box-shadow:inset 0 0 0 1px rgba(255,255,255,.18),2px 0 12px rgba(8,11,22,.45);
+  transition:left .3s cubic-bezier(.4,0,.2,1),filter .15s,box-shadow .15s}
+#jdc-focus-toggle:hover{filter:brightness(1.15);box-shadow:inset 0 0 0 1px rgba(255,255,255,.3),2px 0 16px rgba(199,62,29,.55)}
+#jdc-focus-toggle:focus-visible{outline:2px solid var(--gold2);outline-offset:2px}
 @media(min-width:821px){
   #jdc-focus-toggle{display:flex}
-  body.jdc-focus .layout{grid-template-columns:1fr}
-  body.jdc-focus aside{display:none}
+  .layout{transition:grid-template-columns .3s cubic-bezier(.4,0,.2,1)}
+  aside{transition:opacity .18s ease,border-color .3s ease}
+  body.jdc-focus .layout{grid-template-columns:0 1fr}
+  body.jdc-focus aside{opacity:0;overflow:hidden;pointer-events:none;border-right-color:transparent}
   body.jdc-focus main{margin:0 auto}
   body.jdc-focus #jdc-focus-toggle{left:0}
 }
 </style>
-<button id="jdc-focus-toggle" type="button"></button>
+<button id="jdc-focus-toggle" type="button" aria-controls="sidebar"></button>
 <script>
 (function(){
   var b=document.getElementById('jdc-focus-toggle'),KEY='jdc.focus',on=false;
   try{on=localStorage.getItem(KEY)==='1';}catch(e){}
-  function apply(){document.body.classList.toggle('jdc-focus',on);b.textContent=on?'»':'«';b.title=on?'展开侧栏（\\）':'收起侧栏，专注阅读（\\）';b.setAttribute('aria-label',b.title);}
+  function apply(){
+    document.body.classList.toggle('jdc-focus',on);
+    b.textContent=on?'展开目录':'收起目录';
+    b.title=(on?'展开侧栏':'收起侧栏，专注阅读')+'（快捷键 \\）';
+    b.setAttribute('aria-label',b.title);
+    b.setAttribute('aria-expanded',String(!on));
+  }
   function toggle(){on=!on;try{localStorage.setItem(KEY,on?'1':'0');}catch(e){}apply();}
   apply();
   b.addEventListener('click',toggle);
