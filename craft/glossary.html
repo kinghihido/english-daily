@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>词汇总表 · Glossary — WORDCRAFT 词匠</title>
+<meta name="description" content="WORDCRAFT 全部 3178 个独立词条：搜索、按单元筛选、遮盖中文自测、真人发音。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="hdr">
+  <a class="logo" href="index.html"><span class="logo-mark">W</span><span class="lt">WORD<em>CRAFT</em></span></a>
+  <div class="hdr-spacer"></div>
+  <nav>
+    <a class="nl" href="index.html#units">单元总览</a>
+    <a class="nl" href="../index.html">每日精读</a>
+    <a class="nl on" href="glossary.html">词汇总表</a>
+    <a class="hub" href="https://kinghihido.github.io/jidacheng/">← 集大成总站</a>
+  </nav>
+</header>
+
+<section class="gl-hero">
+  <div class="wrap">
+    <h1>The Full Glossary</h1>
+    <div class="zh">词 汇 总 表</div>
+    <p>三十单元的全部独立词条，按字母排序。支持英文 / 中文搜索、按单元筛选；打开"遮盖中文"即可自测。点单词看详情，点 🔊 听发音。</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="gl-controls">
+    <div class="wl-search"><span class="ic">⌕</span><input id="glQ" type="search" placeholder="搜索英文或中文释义…" aria-label="搜索词条"></div>
+    <select id="glUnit" aria-label="按单元筛选"><option value="">全部单元</option></select>
+    <button class="toggle" id="glHide" aria-pressed="false"><span class="tk"></span>遮盖中文 · 自测模式</button>
+    <span class="wl-count" id="glCount"></span>
+  </div>
+  <div class="gl-table-card">
+    <div class="wl-table-wrap">
+      <table class="wl" id="glTable">
+        <thead><tr><th>WORD</th><th class="ph-h">音标</th><th>词性</th><th>中文释义</th><th>单元</th><th></th></tr></thead>
+        <tbody id="glBody"></tbody>
+      </table>
+    </div>
+    <div class="wl-empty" id="glEmpty" hidden>没有匹配的词条。换个关键词试试。</div>
+  </div>
+  <button class="gl-more" id="glMore" hidden>显示更多</button>
+</main>
+
+<footer class="ftr">
+  <div class="wrap">
+    <div>
+      <div class="brand">WORD<em>CRAFT</em> · 词匠</div>
+      <p>为 kinghihido 的六级词汇之旅而建</p>
+    </div>
+    <p><a href="index.html">返回首页</a> · <a href="https://kinghihido.github.io/jidacheng/">集大成总站</a></p>
+  </div>
+</footer>
+
+<script src="assets/app.js"></script>
+<script src="assets/glossary.js"></script>
+</body>
+</html>

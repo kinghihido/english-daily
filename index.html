@@ -3,100 +3,196 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>每日英文精读 · Daily English Reading</title>
-<meta name="description" content="每日英文精读：经典演讲、小说、散文 + 关键词积累 + 全文翻译。">
-<meta property="og:title" content="每日英文精读 · Daily English Reading">
-<meta property="og:description" content="经典演讲、小说、散文 + 关键词积累 + 全文翻译。">
+<title>英语学习 · 每日精读 & WORDCRAFT 词匠</title>
+<meta name="description" content="英语学习合并站：每日英文精读（经典小说/演讲/散文 + 全文翻译 + 关键词积累）、A–Z 单词本，以及 WORDCRAFT 三十单元主题式六级词汇教材（点词显释义）。统一深色阅读主题。">
+<meta property="og:title" content="英语学习 · 每日精读 & WORDCRAFT 词匠">
+<meta property="og:description" content="每日英文精读 + 单词本 + WORDCRAFT 三十单元六级词汇教材，统一深色主题。">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://kinghihido.github.io/english-daily/">
+<link rel="icon" href="craft/favicon.svg" type="image/svg+xml">
 <style>
   :root{
-    --bg:#f7f8fa; --panel:#ffffff; --ink:#1f2733; --muted:#6b7686;
-    --line:#e6e9ef; --accent:#2f6df0; --accent-soft:#eaf1ff;
-    --chip:#eef2f7; --radius:14px;
-    --serif:"Iowan Old Style","Palatino Linotype",Georgia,"Songti SC","Noto Serif SC",serif;
-    --sans:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    --paper:#11172a; --paper2:#171e33; --card:#1b2440; --card2:#222c4a;
+    --ink:#1a2238; --ink2:#232e4d; --ink3:#2e3a5e;
+    --verm:#c73e1d; --verm2:#e05a35; --verm-soft:rgba(224,90,53,.16);
+    --gold:#b9862f; --gold2:#d9a441; --gold-soft:rgba(217,164,65,.15);
+    --teal:#1f7a70; --teal-tx:#5fd0c0; --teal-soft:rgba(31,122,112,.20);
+    --blue:#5b8def; --blue-soft:rgba(91,141,239,.18);
+    --tx:#e9e3d5; --tx2:#a89f8c; --head:#f3eddc; --tx-inv2:#b9b3a0;
+    --line:#2b3752; --line-ink:#3a466b;
+    --serif:Georgia,'Iowan Old Style','Palatino Linotype','Times New Roman','STZhongsong','SimSun',serif;
+    --sans:system-ui,-apple-system,'Segoe UI','Microsoft YaHei','PingFang SC',sans-serif;
+    --zh-serif:'Noto Serif SC','Source Han Serif SC','STZhongsong','SimSun',serif;
+    --shadow:0 10px 30px rgba(0,0,0,.40); --shadow-lg:0 24px 60px rgba(0,0,0,.55);
+    --rad:14px; --header-h:60px;
   }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{background:var(--bg);color:var(--ink);font-family:var(--sans);line-height:1.6;-webkit-font-smoothing:antialiased}
-  a{color:var(--accent);text-decoration:none}
-  header.top{position:sticky;top:0;z-index:10;background:rgba(247,248,250,.9);backdrop-filter:blur(8px);
-    border-bottom:1px solid var(--line);padding:12px 22px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
-  header.top .logo{font-size:22px}
-  header.top h1{font-size:18px;margin:0;font-weight:700;letter-spacing:.2px}
-  header.top .sub{color:var(--muted);font-size:12.5px;margin-top:1px}
-  nav.mode{display:flex;gap:6px;margin-left:6px}
-  .navbtn{padding:6px 13px;border:1px solid var(--line);background:var(--panel);border-radius:10px;cursor:pointer;
-    font-size:13px;color:var(--muted);font-weight:600;font-family:var(--sans)}
-  .navbtn:hover{color:var(--ink)}
-  .navbtn.active{background:var(--accent);color:#fff;border-color:var(--accent)}
-  header.top .repo{margin-left:auto;font-size:12.5px;color:var(--muted)}
-  .menu-btn{display:none}
-  .layout{display:grid;grid-template-columns:300px 1fr;gap:0;align-items:start}
-  aside{position:sticky;top:57px;height:calc(100vh - 57px);overflow:auto;border-right:1px solid var(--line);
-    background:var(--panel);padding:16px 12px}
-  aside .sec{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);padding:6px 10px;margin-top:6px}
-  .article-item{padding:11px 12px;border-radius:10px;cursor:pointer;margin:2px 0;border:1px solid transparent;transition:.15s}
-  .article-item:hover{background:var(--accent-soft)}
-  .article-item.active{background:var(--accent-soft);border-color:#cfe0ff}
-  .article-item .t{font-weight:600;font-size:14px;line-height:1.35}
-  .article-item .m{font-size:11.5px;color:var(--muted);margin-top:3px}
-  main{padding:26px 30px 80px;max-width:900px}
-  .empty{color:var(--muted);margin-top:40px;text-align:center}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--paper);color:var(--tx);font-family:var(--sans);font-size:16px;line-height:1.7;min-height:100vh;
+    background-image:
+      radial-gradient(1200px 520px at 85% -120px, rgba(185,134,47,.10), transparent 60%),
+      radial-gradient(900px 440px at -120px 28%, rgba(199,62,29,.09), transparent 60%);}
+  ::selection{background:var(--gold2);color:var(--ink)}
+  ::-webkit-scrollbar{width:11px;height:11px}
+  ::-webkit-scrollbar-track{background:var(--paper2)}
+  ::-webkit-scrollbar-thumb{background:var(--line-ink);border-radius:6px;border:2px solid var(--paper2)}
+  ::-webkit-scrollbar-thumb:hover{background:var(--gold)}
+  *{scrollbar-width:thin;scrollbar-color:var(--line-ink) var(--paper2)}
+  a{color:var(--blue);text-decoration:none}
+  a:hover{color:var(--verm2)}
+  button{font-family:var(--sans);cursor:pointer}
+  img{max-width:100%;display:block}
+  .grain{position:fixed;inset:0;pointer-events:none;z-index:2000;opacity:.05;mix-blend-mode:soft-light;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+  /* ---------- fixed header ---------- */
+  header.top{position:fixed;top:0;left:0;right:0;height:var(--header-h);z-index:900;
+    background:linear-gradient(180deg,#1c2440 0%,#1a2238 100%);border-bottom:1px solid var(--line-ink);
+    display:flex;align-items:center;gap:14px;padding:0 clamp(14px,3vw,28px);box-shadow:0 4px 24px rgba(10,14,28,.45)}
+  .logo{display:flex;align-items:center;gap:10px;color:var(--head);font-family:var(--serif);font-size:19px;letter-spacing:.1em;font-weight:700;white-space:nowrap}
+  .logo:hover{color:var(--gold2)}
+  .logo-mark{width:32px;height:32px;border-radius:8px;flex:none;background:linear-gradient(135deg,var(--verm) 0%,#8f2a12 100%);
+    display:grid;place-items:center;color:#f8ead9;font-family:var(--serif);font-size:18px;font-weight:700;
+    box-shadow:inset 0 0 0 1px rgba(255,255,255,.22),0 2px 8px rgba(199,62,29,.5)}
+  .logo em{font-style:normal;color:var(--gold2)}
+  .logo .sub{font-family:var(--sans);font-size:11px;letter-spacing:.18em;color:var(--tx-inv2);font-weight:400;margin-left:2px}
+  .hdr-spacer{flex:1}
+  nav.mode{display:flex;gap:5px;align-items:center}
+  .navbtn{padding:7px 14px;border:1px solid transparent;background:transparent;border-radius:9px;
+    font-size:13.5px;color:var(--tx-inv2);font-weight:600;letter-spacing:.02em;white-space:nowrap;transition:.15s}
+  .navbtn:hover{color:var(--head);background:var(--ink3)}
+  .navbtn.active{color:var(--gold2);background:rgba(217,164,65,.13);border-color:rgba(217,164,65,.35)}
+  .hub{border:1px solid var(--line-ink);color:var(--gold2);border-radius:999px;padding:6px 14px;font-size:12.5px;white-space:nowrap}
+  .hub:hover{border-color:var(--gold);background:rgba(217,164,65,.14);color:var(--gold2)}
+  .menu-btn{display:none;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line-ink);
+    background:transparent;color:var(--tx-inv2);border-radius:9px;font-size:18px;flex:none}
+  .menu-btn:hover{color:var(--gold2);border-color:var(--gold)}
+  @media(max-width:900px){.logo .sub{display:none}.navbtn{padding:7px 10px;font-size:12.5px}}
+  @media(max-width:680px){.menu-btn{display:inline-flex}.logo .lt{display:none}nav.mode .navbtn .nb-t{display:none}.navbtn{padding:7px 11px}}
+
+  /* ---------- layout ---------- */
+  .layout{display:grid;grid-template-columns:300px 1fr;align-items:start;padding-top:var(--header-h)}
+  aside{position:sticky;top:var(--header-h);height:calc(100vh - var(--header-h));overflow:auto;border-right:1px solid var(--line);
+    background:var(--paper2);padding:16px 12px}
+  aside .sec{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--tx2);padding:6px 10px;margin-top:6px;font-weight:600}
+  .article-item{padding:11px 12px;border-radius:10px;cursor:pointer;margin:2px 0;border:1px solid transparent;transition:.15s;color:var(--tx)}
+  .article-item:hover{background:var(--card)}
+  .article-item.active{background:var(--card2);border-color:var(--line-ink)}
+  .article-item .t{font-weight:600;font-size:13.5px;line-height:1.4;color:var(--head)}
+  .article-item .m{font-size:11.5px;color:var(--tx2);margin-top:3px}
+  .article-item.active .t{color:var(--gold2)}
+  main{padding:30px clamp(18px,3.4vw,40px) 80px;max-width:940px;min-width:0}
+  .empty{color:var(--tx2);margin-top:40px;text-align:center}
+
+  /* ---------- reader ---------- */
   .meta-bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:6px 0 14px}
-  .chip{background:var(--chip);color:var(--muted);font-size:12px;padding:3px 10px;border-radius:999px}
-  .article-title{font-family:var(--serif);font-size:30px;line-height:1.2;margin:4px 0 6px;font-weight:700}
-  .article-sub{color:var(--muted);font-size:15px;margin-bottom:14px;font-style:italic}
-  .tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:18px 0 22px}
-  .tab{padding:8px 16px;border:none;background:none;font-family:var(--sans);font-size:14px;color:var(--muted);
-    cursor:pointer;border-bottom:2px solid transparent;font-weight:600}
-  .tab:hover{color:var(--ink)}
-  .tab.active{color:var(--accent);border-bottom-color:var(--accent)}
-  .content{font-family:var(--serif);font-size:18px;line-height:1.85;color:#23303f}
-  .content h1{font-size:26px;margin:28px 0 12px}
-  .content h2{font-size:21px;margin:26px 0 10px;padding-left:10px;border-left:4px solid var(--accent)}
-  .content h3{font-size:18px;margin:20px 0 8px}
+  .chip{background:var(--card);border:1px solid var(--line);color:var(--tx2);font-size:12px;padding:3px 11px;border-radius:999px}
+  .article-title{font-family:var(--serif);font-size:clamp(26px,3.6vw,34px);line-height:1.2;margin:4px 0 6px;font-weight:700;color:var(--head)}
+  .article-sub{color:var(--tx2);font-size:14.5px;margin-bottom:14px;font-style:italic;font-family:var(--serif)}
+  .tabs{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid var(--line);margin:18px 0 24px}
+  .tab{padding:8px 16px;border:none;background:none;font-size:14px;color:var(--tx2);cursor:pointer;border-bottom:2px solid transparent;font-weight:600;transition:.15s}
+  .tab:hover{color:var(--head)}
+  .tab.active{color:var(--gold2);border-bottom-color:var(--verm2)}
+  .content{font-family:var(--serif);font-size:18px;line-height:1.9;color:var(--tx)}
+  .content h1{font-size:26px;margin:28px 0 12px;color:var(--head)}
+  .content h2{font-size:21px;margin:28px 0 12px;padding-left:12px;border-left:4px solid var(--verm2);color:var(--head)}
+  .content h3{font-size:18px;margin:20px 0 8px;color:var(--gold2)}
   .content p{margin:0 0 16px}
-  .content hr{border:none;border-top:1px dashed var(--line);margin:22px 0}
-  .content table{border-collapse:collapse;width:100%;font-size:14.5px;font-family:var(--sans);margin:10px 0 18px}
-  .content th,.content td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
-  .content th{background:var(--accent-soft);font-weight:600}
-  .content code{background:var(--chip);padding:1px 6px;border-radius:6px;font-size:.9em}
-  .content blockquote{margin:14px 0;padding:8px 16px;border-left:3px solid var(--line);color:var(--muted)}
-  .foot{margin-top:40px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:12.5px;text-align:center}
-  @media (max-width:820px){
+  .content hr{border:none;border-top:1px dashed var(--line-ink);margin:24px 0}
+  .content table{border-collapse:collapse;width:100%;font-size:14.5px;font-family:var(--sans);margin:12px 0 20px}
+  .content th,.content td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+  .content th{background:var(--ink3);color:var(--gold2);font-weight:600}
+  .content td{color:var(--tx)}
+  .content tr:nth-child(even) td{background:rgba(255,255,255,.02)}
+  .content code{background:var(--card2);border:1px solid var(--line);padding:1px 6px;border-radius:6px;font-size:.88em;color:var(--gold2)}
+  .content blockquote{margin:16px 0;padding:10px 18px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 10px 10px 0;color:var(--tx2);font-size:16px}
+  .content a{color:var(--blue)}
+  .content strong{color:var(--head)}
+  .foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--tx2);font-size:12.5px;text-align:center}
+  .foot a{color:var(--gold2)}
+
+  /* ---------- WORDCRAFT landing mode ---------- */
+  .craft-hero{position:relative;overflow:hidden;border-radius:18px;border:1px solid var(--line-ink);
+    background:
+      radial-gradient(760px 400px at 88% -20%, rgba(199,62,29,.30), transparent 60%),
+      radial-gradient(620px 380px at 6% 120%, rgba(31,122,112,.24), transparent 60%),
+      linear-gradient(160deg,#212a4c,#1a2238 60%,#161d33);
+    padding:38px clamp(22px,3.4vw,40px);margin-bottom:30px;box-shadow:var(--shadow)}
+  .craft-hero .kicker{display:inline-flex;align-items:center;gap:9px;font-size:12px;letter-spacing:.28em;color:var(--gold2);
+    text-transform:uppercase;border:1px solid rgba(217,164,65,.4);border-radius:999px;padding:6px 16px;background:rgba(217,164,65,.08)}
+  .craft-hero h2{font-family:var(--serif);font-size:clamp(34px,5vw,52px);line-height:1.04;margin:18px 0 4px;color:var(--head)}
+  .craft-hero h2 .craft{color:var(--verm2);text-shadow:0 0 40px rgba(224,90,53,.4)}
+  .craft-hero .zh{font-family:var(--zh-serif);color:var(--gold2);font-size:18px;letter-spacing:.4em;margin-bottom:14px}
+  .craft-hero p{color:var(--tx-inv2);font-size:15.5px;line-height:1.9;max-width:660px}
+  .craft-hero p b{color:var(--head)}
+  .craft-stats{display:flex;flex-wrap:wrap;gap:11px;margin:24px 0 22px}
+  .cstat{border:1px solid var(--line-ink);border-radius:12px;padding:11px 18px;background:rgba(255,255,255,.04);min-width:104px}
+  .cstat .num{font-family:var(--serif);font-size:27px;color:var(--gold2);line-height:1.1}
+  .cstat .lab{font-size:12px;color:var(--tx-inv2);letter-spacing:.1em;margin-top:2px}
+  .craft-cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+  .btn{display:inline-flex;align-items:center;gap:8px;border-radius:11px;padding:12px 24px;font-size:15px;font-weight:600;
+    letter-spacing:.02em;border:1px solid transparent;transition:transform .18s,box-shadow .18s,background .18s}
+  .btn:active{transform:translateY(1px)}
+  .btn-verm{background:linear-gradient(135deg,var(--verm2),var(--verm));color:#fff6ec;box-shadow:0 8px 26px rgba(199,62,29,.4)}
+  .btn-verm:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(199,62,29,.5);color:#fff}
+  .btn-ghost{border-color:var(--line-ink);color:var(--head);background:rgba(255,255,255,.04)}
+  .btn-ghost:hover{border-color:var(--gold);color:var(--gold2);transform:translateY(-2px)}
+  .sec-head{display:flex;align-items:baseline;gap:14px;margin:34px 0 20px;flex-wrap:wrap}
+  .sec-head h3{font-family:var(--serif);font-size:24px;color:var(--head)}
+  .sec-head .zh{font-family:var(--zh-serif);color:var(--verm2);font-size:15px;letter-spacing:.26em}
+  .sec-head .rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line),transparent);min-width:50px}
+  .unit-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+  .ucard{background:var(--card);border:1px solid var(--line);border-radius:var(--rad);overflow:hidden;position:relative;
+    display:flex;flex-direction:column;box-shadow:0 3px 14px rgba(0,0,0,.3);transition:transform .22s,box-shadow .22s}
+  .ucard:hover{transform:translateY(-5px);box-shadow:var(--shadow-lg);border-color:var(--line-ink)}
+  .ucard .thumb{aspect-ratio:16/9.4;overflow:hidden;background:var(--ink2);position:relative}
+  .ucard .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+  .ucard:hover .thumb img{transform:scale(1.06)}
+  .ucard .stamp{position:absolute;top:11px;left:11px;width:42px;height:42px;border-radius:50%;background:var(--verm);color:#f8ead9;
+    display:grid;place-items:center;font-family:var(--serif);font-size:18px;font-weight:700;transform:rotate(-7deg);
+    box-shadow:0 3px 10px rgba(0,0,0,.4),inset 0 0 0 2px rgba(255,255,255,.28)}
+  .ucard .body{padding:14px 16px 16px;display:flex;flex-direction:column;gap:5px;flex:1}
+  .ucard h4{font-family:var(--serif);font-size:18px;color:var(--head);line-height:1.25}
+  .ucard .zh{font-family:var(--zh-serif);color:var(--verm2);font-size:13.5px;letter-spacing:.12em}
+  .ucard .focus{color:var(--tx2);font-size:12.5px;font-style:italic;font-family:var(--serif);flex:1}
+  .ucard .foot{display:flex;align-items:center;gap:8px;margin-top:6px;font-size:12px;color:var(--tx2)}
+  .ucard .wc{border:1px solid var(--line-ink);border-radius:999px;padding:2px 10px;background:var(--paper2)}
+  .ucard a.cover-link{position:absolute;inset:0;z-index:3}
+  .ucard a.cover-link:focus-visible{outline:3px solid var(--gold);outline-offset:-3px}
+  .craft-note{margin-top:26px;border-left:4px solid var(--gold);background:var(--gold-soft);border-radius:0 10px 10px 0;
+    padding:14px 18px;font-size:14px;color:#ecd9a8;line-height:1.8}
+  .craft-note b{color:var(--gold2)}
+
+  @media(max-width:820px){
     .layout{grid-template-columns:1fr}
-    aside{position:fixed;left:0;top:57px;width:78%;max-width:320px;transform:translateX(-100%);transition:.2s;z-index:20;box-shadow:var(--radius)}
+    aside{position:fixed;left:0;top:var(--header-h);width:80%;max-width:320px;height:calc(100vh - var(--header-h));
+      transform:translateX(-100%);transition:.22s;z-index:850;box-shadow:var(--shadow-lg)}
     aside.open{transform:translateX(0)}
-    .menu-btn{display:inline-flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid var(--line);
-      background:var(--panel);border-radius:10px;cursor:pointer;font-size:18px}
-    main{padding:20px 18px 70px}
-    .article-title{font-size:24px}
+    main{padding:22px 16px 70px}
     .content{font-size:17px}
   }
+  .scrim{position:fixed;inset:0;background:rgba(8,11,22,.6);z-index:840;opacity:0;pointer-events:none;transition:.2s}
+  .scrim.show{opacity:1;pointer-events:auto}
 </style>
 </head>
 <body>
+<div class="grain" aria-hidden="true"></div>
 <header class="top">
   <button class="menu-btn" id="menuBtn" aria-label="目录">☰</button>
-  <span class="logo">📖</span>
-  <div>
-    <h1>每日英文精读</h1>
-    <div class="sub">Daily English Reading · 经典演讲 / 小说 / 散文 + 关键词积累 + 全文翻译</div>
-  </div>
+  <a class="logo" href="index.html"><span class="logo-mark">英</span><span class="lt">英语学习</span><span class="sub">ENGLISH STUDIO</span></a>
+  <div class="hdr-spacer"></div>
   <nav class="mode">
-    <button class="navbtn active" data-m="articles">📖 文章</button>
-    <button class="navbtn" data-m="vocab">📒 单词本</button>
+    <button class="navbtn active" data-m="articles">📖 <span class="nb-t">精读文章</span></button>
+    <button class="navbtn" data-m="vocab">📒 <span class="nb-t">单词本</span></button>
+    <button class="navbtn" data-m="craft">📕 <span class="nb-t">词汇教材</span></button>
   </nav>
-  <a class="repo" href="https://github.com/kinghihido/english-daily" target="_blank" rel="noopener">GitHub 仓库 ↗</a>
+  <a class="hub" href="https://kinghihido.github.io/jidacheng/">← 集大成总站</a>
 </header>
 
+<div class="scrim" id="scrim"></div>
 <div class="layout">
   <aside id="sidebar"></aside>
-  <main>
-    <div id="reader"><div class="empty">正在加载…</div></div></main>
-  </div>
+  <main><div id="reader"><div class="empty">正在加载…</div></div></main>
 </div>
 
 <script src="assets/lib/marked.min.js"></script>
@@ -104,8 +200,10 @@
 <script>
 marked.setOptions({ gfm:true, breaks:false });
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
-const state = { articles:[], current:null, tab:'all', mode:'articles', vocab:{}, vocabSel:'ALL' };
+const ZH_TITLES = ['物质世界','生机之城','金钱与市场','身体与健康','心智与情绪','法律与秩序','自然世界','食物与农业','旅行与探索','战争与和平','艺术与工艺','音乐与表演','文字与故事','新闻与媒体','实验室科学','太空与宇宙','数字时代','工作与职业','教育与学习','家庭与社会','罪案与谜团','体育与竞技','天气与气候','海洋与船只','建筑与工程','时尚与外表','信仰与仪式','权力与政治','时间与变迁','人类的故事'];
+const state = { articles:[], current:null, tab:'all', mode:'articles', vocab:{}, vocabSel:'ALL', craft:null, craftSel:0 };
 
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function render(md){ return DOMPurify.sanitize(marked.parse(md||'')); }
 function stripFrontMatter(md){
   if(md.startsWith('---')){ const i=md.indexOf('\n---',3); if(i!==-1) return md.slice(i+4).replace(/^\n+/,''); }
@@ -118,6 +216,7 @@ function splitSections(body){
   else { e=body.slice(0,v); if(t===-1) vocab=body.slice(v); else { vocab=body.slice(v,t); trans=body.slice(t);} }
   return {e,vocab,trans};
 }
+function closeSidebar(){ document.getElementById('sidebar').classList.remove('open'); document.getElementById('scrim').classList.remove('show'); }
 
 /* ---------- 文章模式 ---------- */
 async function loadManifest(){
@@ -125,29 +224,33 @@ async function loadManifest(){
   state.articles = (await res.json()).sort((a,b)=>b.date.localeCompare(a.date));
 }
 function buildList(){
-  const el=document.getElementById('list'); el.innerHTML='';
+  const sb=document.getElementById('sidebar');
+  sb.innerHTML='<div class="sec">精读文章 · '+state.articles.length+' 篇</div><div id="list"></div>';
+  const el=document.getElementById('list');
   state.articles.forEach(a=>{
     const d=document.createElement('div');
     d.className='article-item'+(state.current===a.file?' active':'');
-    d.innerHTML=`<div class="t">${a.title}</div><div class="m">${a.date} · ${a.category} · ${a.word_count||''} 词</div>`;
-    d.onclick=()=>{ selectArticle(a.file); document.getElementById('sidebar').classList.remove('open'); };
+    d.innerHTML='<div class="t">'+esc(a.title)+'</div><div class="m">'+a.date+' · '+esc(a.category.split(' · ')[0])+' · '+(a.word_count||'')+' 词</div>';
+    d.onclick=()=>{ selectArticle(a.file); closeSidebar(); };
     el.appendChild(d);
   });
 }
 async function selectArticle(file){
   state.current=file; state.tab='all'; buildList();
   const art=state.articles.find(a=>a.file===file);
-  const body=stripFrontMatter(await (await fetch(file,{cache:'no-cache'})).text());
+  let body=stripFrontMatter(await (await fetch(file,{cache:'no-cache'})).text());
+  body=body.replace(/^#\s+[^\n]*\n+/,'');
   const sec=splitSections(body); state.sec=sec; state.art=art;
   const tabs=[['all','全部'],['english','原文'],['vocab','词汇'],['trans','翻译']];
-  document.getElementById('reader').innerHTML=`
-    <div class="meta-bar"><span class="chip">${art.date}</span><span class="chip">${art.category}</span><span class="chip">${art.word_count||''} 词</span></div>
-    <div class="article-title">${art.title}</div>
-    <div class="article-sub">${art.subtitle||''}</div>
-    <div class="tabs" id="tabs">${tabs.map(t=>`<button class="tab" data-k="${t[0]}">${t[1]}</button>`).join('')}</div>
-    <div class="content" id="content"></div>
-    <div class="foot">文章来自 GitHub 仓库 <a href="https://github.com/kinghihido/english-daily" target="_blank" rel="noopener">kinghihido/english-daily</a>，每日自动更新。</div>`;
+  document.getElementById('reader').innerHTML=
+    '<div class="meta-bar"><span class="chip">'+art.date+'</span><span class="chip">'+esc(art.category)+'</span><span class="chip">'+(art.word_count||'')+' 词</span></div>'+
+    '<div class="article-title">'+esc(art.title)+'</div>'+
+    '<div class="article-sub">'+esc(art.subtitle||'')+'</div>'+
+    '<div class="tabs" id="tabs">'+tabs.map(t=>'<button class="tab" data-k="'+t[0]+'">'+t[1]+'</button>').join('')+'</div>'+
+    '<div class="content" id="content"></div>'+
+    '<div class="foot">文章来自 <a href="https://github.com/kinghihido/english-daily" target="_blank" rel="noopener">kinghihido/english-daily</a> · 每日精读，公版经典 · 生词自动归入<a href="#" id="toVocab">单词本</a></div>';
   document.querySelectorAll('#tabs .tab').forEach(b=>b.onclick=()=>{state.tab=b.dataset.k;paint();});
+  const tv=document.getElementById('toVocab'); if(tv) tv.onclick=e=>{e.preventDefault();setMode('vocab');};
   paint();
 }
 function paint(){
@@ -164,7 +267,7 @@ function paint(){
 /* ---------- 单词本模式 ---------- */
 async function loadVocab(){
   await Promise.all(LETTERS.map(async L=>{
-    try{ const r=await fetch(`vocab/${L}.md`,{cache:'no-cache'}); if(r.ok) state.vocab[L]=await r.text(); }catch(e){}
+    try{ const r=await fetch('vocab/'+L+'.md',{cache:'no-cache'}); if(r.ok) state.vocab[L]=await r.text(); }catch(e){}
   }));
 }
 function vocabCount(){
@@ -176,19 +279,59 @@ function renderVocabSidebar(){
   const exist=LETTERS.filter(L=>state.vocab[L]);
   const sb=document.getElementById('sidebar');
   sb.innerHTML='<div class="sec">单词本 · 按字母</div>'+
-    `<div class="article-item ${state.vocabSel==='ALL'?'active':''}" data-l="ALL">全部字母</div>`+
-    exist.map(L=>`<div class="article-item ${state.vocabSel===L?'active':''}" data-l="${L}">${L}</div>`).join('');
-  sb.querySelectorAll('.article-item').forEach(d=>d.onclick=()=>{ state.vocabSel=d.dataset.l; renderVocabSidebar(); renderVocab(state.vocabSel); document.getElementById('sidebar').classList.remove('open'); });
+    '<div class="article-item '+(state.vocabSel==='ALL'?'active':'')+'" data-l="ALL"><div class="t">全部字母</div><div class="m">已收录 '+vocabCount()+' 词</div></div>'+
+    exist.map(L=>'<div class="article-item '+(state.vocabSel===L?'active':'')+'" data-l="'+L+'"><div class="t">'+L+'</div></div>').join('');
+  sb.querySelectorAll('.article-item').forEach(d=>d.onclick=()=>{ state.vocabSel=d.dataset.l; renderVocabSidebar(); renderVocab(state.vocabSel); closeSidebar(); });
 }
 function renderVocab(letter){
   const order=letter==='ALL'?LETTERS.filter(L=>state.vocab[L]):[letter];
   let md=''; order.forEach(L=>md+=(state.vocab[L]||'')+'\n\n');
-  document.getElementById('reader').innerHTML=`
-    <div class="meta-bar"><span class="chip">单词本</span><span class="chip">已收录 ${vocabCount()} 个</span><span class="chip">按字母 A–Z 归档</span></div>
-    <div class="article-title">📒 单词积累</div>
-    <div class="article-sub">每日新增文章会自动把生词归入对应字母；重复词不重复收录。</div>
-    <div class="content">${render(md)}</div>
-    <div class="foot">单词由每日英文精读自动归档自各篇文章。</div>`;
+  document.getElementById('reader').innerHTML=
+    '<div class="meta-bar"><span class="chip">单词本</span><span class="chip">已收录 '+vocabCount()+' 个</span><span class="chip">按字母 A–Z 归档</span></div>'+
+    '<div class="article-title">📒 单词积累</div>'+
+    '<div class="article-sub">每日精读的生词自动归入对应字母；重复词不重复收录。系统背词请用「词汇教材」。</div>'+
+    '<div class="content">'+render(md)+'</div>'+
+    '<div class="foot">单词由每日英文精读自动归档自各篇文章。</div>';
+  window.scrollTo({top:0});
+}
+
+/* ---------- WORDCRAFT 词汇教材模式 ---------- */
+async function loadCraft(){
+  if(state.craft) return state.craft;
+  const r=await fetch('craft/data/summary.json',{cache:'no-cache'});
+  state.craft=await r.json(); return state.craft;
+}
+function renderCraftSidebar(){
+  const S=state.craft; const sb=document.getElementById('sidebar');
+  sb.innerHTML='<div class="sec">WORDCRAFT · 三十单元</div>'+
+    '<div class="article-item '+(state.craftSel===0?'active':'')+'" data-u="0"><div class="t">📕 教材首页</div><div class="m">总览 · 学习方法</div></div>'+
+    S.units.map(u=>'<div class="article-item '+(state.craftSel===u.n?'active':'')+'" data-u="'+u.n+'"><div class="t">Unit '+u.n+' · '+esc(u.title)+'</div><div class="m">'+ZH_TITLES[u.n-1]+' · '+u.words+' 词</div></div>').join('');
+  sb.querySelectorAll('.article-item').forEach(d=>d.onclick=()=>{
+    const n=+d.dataset.u;
+    if(n===0){ location.href='craft/index.html'; }
+    else { location.href='craft/unit-'+String(n).padStart(2,'0')+'.html'; }
+  });
+}
+function renderCraft(){
+  const S=state.craft;
+  const totalWords=S.units.reduce((a,u)=>a+u.words,0);
+  const stats=[[S.units.length,'主题单元'],[totalWords,'词条总量'],[S.units.length*4,'篇课文'],[S.units.length*10,'道自测题']];
+  const cards=S.units.map(u=>
+    '<article class="ucard"><div class="thumb"><img src="craft/'+u.cover+'" alt="'+esc(u.title)+' 封面" loading="lazy"><span class="stamp">'+u.n+'</span></div>'+
+    '<div class="body"><h4>'+esc(u.title)+'</h4><div class="zh">'+ZH_TITLES[u.n-1]+'</div><div class="focus">'+esc(u.focus)+'</div>'+
+    '<div class="foot"><span class="wc">'+u.words+' 词</span><span>4 课文 · 3 词族</span></div></div>'+
+    '<a class="cover-link" href="craft/unit-'+String(u.n).padStart(2,'0')+'.html" aria-label="进入 Unit '+u.n+'"></a></article>').join('');
+  document.getElementById('reader').innerHTML=
+    '<div class="craft-hero"><span class="kicker">A Themed CET-6 Vocabulary Course</span>'+
+    '<h2>WORD<span class="craft">CRAFT</span></h2><div class="zh">词 匠 · 三 十 单 元</div>'+
+    '<p>把 <b>'+totalWords+' 个六级词条</b>锻进 30 个主题单元：每单元四篇课文——<b>新闻报道、科普特稿、经典叙事、原创歌词</b>——外加词族图谱、间隔复习角与十题自测。正文中<b>加粗的朱红单词</b>就是目标词，<b>点一下，汉语释义立刻出现</b>。</p>'+
+    '<div class="craft-stats">'+stats.map(s=>'<div class="cstat"><div class="num">'+s[0]+'</div><div class="lab">'+s[1]+'</div></div>').join('')+'</div>'+
+    '<div class="craft-cta"><a class="btn btn-verm" href="craft/unit-01.html">从 Unit 1 开始 →</a>'+
+    '<a class="btn btn-ghost" href="craft/index.html">教材首页 · 学习方法</a>'+
+    '<a class="btn btn-ghost" href="craft/glossary.html">⌕ 查全部词条</a></div></div>'+
+    '<div class="sec-head"><h3>The 30 Units</h3><span class="zh">单元总览</span><span class="rule"></span></div>'+
+    '<div class="unit-grid">'+cards+'</div>'+
+    '<div class="craft-note"><b>提示 · </b>词汇教材是完整的独立学习应用（进度自动保存在本机浏览器）。点任意单元卡片进入课文，点加粗朱红单词看汉语释义与发音；每单元末尾有词汇总表、遮盖自测与十题小测。</div>';
   window.scrollTo({top:0});
 }
 
@@ -196,17 +339,31 @@ function renderVocab(letter){
 function setMode(m){
   state.mode=m;
   document.querySelectorAll('.navbtn').forEach(b=>b.classList.toggle('active',b.dataset.m===m));
-  if(m==='articles'){ document.getElementById('sidebar').innerHTML='<div class="sec">文章列表</div><div id="list"></div>'; buildList();
-    if(state.current) selectArticle(state.current); else if(state.articles.length) selectArticle(state.articles[0].file); }
-  else { if(!Object.keys(state.vocab).length) loadVocab().then(()=>{ renderVocabSidebar(); renderVocab(state.vocabSel); });
-         else { renderVocabSidebar(); renderVocab(state.vocabSel); } }
+  closeSidebar();
+  if(m==='articles'){
+    buildList();
+    if(state.current) selectArticle(state.current);
+    else if(state.articles.length) selectArticle(state.articles[0].file);
+    else document.getElementById('reader').innerHTML='<div class="empty">文章加载中…</div>';
+  } else if(m==='vocab'){
+    if(!Object.keys(state.vocab).length) loadVocab().then(()=>{ renderVocabSidebar(); renderVocab(state.vocabSel); });
+    else { renderVocabSidebar(); renderVocab(state.vocabSel); }
+  } else if(m==='craft'){
+    document.getElementById('reader').innerHTML='<div class="empty">词汇教材加载中…</div>';
+    loadCraft().then(()=>{ renderCraftSidebar(); renderCraft(); })
+      .catch(e=>{ document.getElementById('reader').innerHTML='<div class="empty">教材数据加载失败：'+esc(e.message)+'<br>请直接打开 <a href="craft/index.html">WORDCRAFT 教材</a>。</div>'; });
+  }
 }
 document.querySelectorAll('.navbtn').forEach(b=>b.onclick=()=>setMode(b.dataset.m));
-document.getElementById('menuBtn').onclick=()=>document.getElementById('sidebar').classList.toggle('open');
+document.getElementById('menuBtn').onclick=()=>{
+  const sb=document.getElementById('sidebar'); const open=sb.classList.toggle('open');
+  document.getElementById('scrim').classList.toggle('show',open);
+};
+document.getElementById('scrim').onclick=closeSidebar;
 
 setMode('articles');
 loadManifest().then(()=>{ if(state.mode==='articles'){ buildList(); if(state.articles.length) selectArticle(state.articles[0].file); } })
-  .catch(e=>{ document.getElementById('reader').innerHTML=`<div class="empty">加载失败：${e.message}<br>请通过 GitHub Pages 地址打开本页面。</div>`; });
+  .catch(e=>{ document.getElementById('reader').innerHTML='<div class="empty">加载失败：'+esc(e.message)+'<br>请通过 GitHub Pages 地址打开本页面。</div>'; });
 </script>
 </body>
 </html>
