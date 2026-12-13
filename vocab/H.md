@@ -43,3 +43,4 @@
 | hereditary | /həˈredɪtri/ | adj. | 世袭的，遗传的 | the sovereignty is derived through an ancient line of ancestors | the-prince-ch1-3 (2026-12-04) |
 | hardship | /ˈhɑːdʃɪp/ | n. | 困苦，艰难 | the whole country suffers hardship | the-prince-ch1-3 (2026-12-04) |
 | humiliation | /hjuːˌmiːliˈeɪʃn/ | n. | 羞辱，屈辱 | on the condition of sparing him humiliation | the-prince-ch1-3 (2026-12-04) |
+| household | /ˈhaʊshəʊld/ | n. | 家庭，一家子（人） | all the members of their family and household | anna-karenina-ch1 (2026-12-13) |

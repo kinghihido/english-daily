@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-13 | [Anna Karenina — Chapter 1 (Opening): Happy Families Are All Alike](articles/2026-12-13-anna-karenina-ch1.md) | 小说 · Novel / Russian Classic · Psychological Realism (Public Domain) |
 | 2026-12-04 | [The Prince — Chapters I–III (Opening): Of Hereditary, Mixed & New Princedoms](articles/2026-12-04-the-prince-ch1-3.md) | 政治思想 · Political Treatise / Renaissance (Public Domain) |
 | 2026-12-03 | [The Republic — Book I (Opening): Socrates, Cephalus & the Question of Justice](articles/2026-12-03-the-republic-book1.md) | 哲学 · Philosophy / Classical Dialogue (Public Domain) |
 | 2026-12-02 | [The Wealth of Nations — Book I, Chapter I (Opening): Of the Division of Labour](articles/2026-12-02-wealth-of-nations-ch1.md) | 经济学 · Economics / Political Economy (Public Domain) |

@@ -30,3 +30,4 @@
 | upwards of | /ˈʌpwədz ɒv/ | phr. | 超过，……以上 | There are in a pound upwards of four thousand pins | wealth-of-nations-ch1 (2026-12-02) |
 | usurper | /juːˈzɜːpə(r)/ | n. | 篡位者，篡夺者 | should any, even the least, mishap overtake the usurper | the-prince-ch1-3 (2026-12-04) |
 | unmolested | /ˌʌnməˈlestɪd/ | adj. | 未受骚扰的 | All others being left unmolested | the-prince-ch1-3 (2026-12-04) |
+| unfaithful | /ʌnˈfeɪθfl/ | adj. | 不忠的，有外遇的 | suspected him of being unfaithful to her | anna-karenina-ch1 (2026-12-13) |

@@ -92,3 +92,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | princedom | /ˈprɪnsdəm/ | n. | 君主国，公国 | Princedoms are either hereditary | the-prince-ch1-3 (2026-12-04) |
 | pretext | /ˈpriːtekst/ | n. | 借口，托辞 | using the rebellion as a pretext | the-prince-ch1-3 (2026-12-04) |
 | precaution | /prɪˈkɔːʃn/ | n. | 预防措施 | in addition to all his other precautions for securing that Province | the-prince-ch1-3 (2026-12-04) |
+| ponder | /ˈpɒndə(r)/ | v. | 沉思，琢磨 | he pondered with a smile | anna-karenina-ch1 (2026-12-13) |
+| peep | /piːp/ | v. | 窥见，微微透出 | a gleam of light peeping in beside one of the serge curtains | anna-karenina-ch1 (2026-12-13) |
+| pockmarked | /ˈpɒkmɑːkt/ | adj. | 有麻点的，坑坑洼洼的 | the stern, pockmarked face of Matrona Philimonovna | anna-karenina-ch1 (2026-12-13) |

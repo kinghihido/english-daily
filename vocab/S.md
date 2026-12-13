@@ -105,3 +105,10 @@
 | subjection | /səbˈdʒekʃn/ | n. | 臣服，受支配 | who has hitherto kept them in subjection | the-prince-ch1-3 (2026-12-04) |
 | subdue | /səbˈdjuː/ | v. | 制服，征服 | can easily subdue any who are powerful | the-prince-ch1-3 (2026-12-04) |
 | supreme | /suːˈpriːm/ | adj. | 至高无上的 | so as to remain supreme in the Province | the-prince-ch1-3 (2026-12-04) |
+| stray | /streɪ/ | adj. | 偶然凑到的；走失的 | the stray people brought together by chance in any inn | anna-karenina-ch1 (2026-12-13) |
+| stout | /staʊt/ | adj. | 肥胖而结实的 | He turned over his stout, well-cared-for person on the springy sofa | anna-karenina-ch1 (2026-12-13) |
+| springy | /ˈsprɪŋi/ | adj. | 有弹性的 | on the springy sofa | anna-karenina-ch1 (2026-12-13) |
+| serge | /sɜːdʒ/ | n. | 哔叽（一种斜纹毛织物） | beside one of the serge curtains | anna-karenina-ch1 (2026-12-13) |
+| sensation | /senˈseɪʃn/ | n. | 感觉，感受；轰动 | the acutely painful sensations caused him by this quarrel | anna-karenina-ch1 (2026-12-13) |
+| sly | /slaɪ/ | adj. | 狡黠的，会意地使眼色的 | he added with a sly smile | anna-karenina-ch1 (2026-12-13) |
+| sleek | /sliːk/ | adj. | 光滑的，油亮的 | checking for a minute the sleek, plump hand of the barber | anna-karenina-ch1 (2026-12-13) |

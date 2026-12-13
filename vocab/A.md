@@ -80,3 +80,5 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | antiquity | /ænˈtɪkwəti/ | n. | 古老；古代 | the very antiquity and continuance of his rule | the-prince-ch1-3 (2026-12-04) |
 | annoyance | /əˈnɔɪəns/ | n. | 烦恼，恼人的事 | will find in it endless troubles and annoyances | the-prince-ch1-3 (2026-12-04) |
 | abode | /əˈbəʊd/ | n. | 住所，居所 | the Province in which you take up your abode | the-prince-ch1-3 (2026-12-04) |
+| acute | /əˈkjuːt/ | adj. | 剧烈的；敏锐的 | the acutely painful sensations caused him by this quarrel | anna-karenina-ch1 (2026-12-13) |
+| ally | /ˈælaɪ/ | n. | 盟友，支持者 | even the nurse, Darya Alexandrovna's chief ally | anna-karenina-ch1 (2026-12-13) |

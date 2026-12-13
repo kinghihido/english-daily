@@ -62,3 +62,7 @@
 | reprisal | /rɪˈpraɪzl/ | n. | 报复，报复行为 | to leave no fear of reprisals | the-prince-ch1-3 (2026-12-04) |
 | revenue | /ˈrevənjuː/ | n. | 收入，税收 | the whole revenues of the country are spent in guarding it | the-prince-ch1-3 (2026-12-04) |
 | remedy | /ˈremədi/ | n. | 补救办法；疗法 | if they be foreseen while yet remote, admit of easy remedy | the-prince-ch1-3 (2026-12-04) |
+| reflex | /ˈriːfleks/ | n./adj. | 反射（的），本能反应 | reflex spinal action, reflected Stepan Arkadyevitch | anna-karenina-ch1 (2026-12-13) |
+| repent | /rɪˈpent/ | v. | 悔悟，懊悔 | persuading himself that he repented of his conduct | anna-karenina-ch1 (2026-12-13) |
+| reconciliation | /ˌrekənsɪliˈeɪʃn/ | n. | 和解，言归于好 | might bring about a reconciliation between husband and wife | anna-karenina-ch1 (2026-12-13) |
+| rustle | /ˈrʌsl/ | n. | 沙沙声，窸窣声 | hearing the rustle of a woman's dress at the door | anna-karenina-ch1 (2026-12-13) |

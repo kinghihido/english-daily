@@ -106,3 +106,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | consolidate | /kənˈsɒlɪdeɪt/ | v. | 巩固，使稳固 | his authority in that State been consolidated by time | the-prince-ch1-3 (2026-12-04) |
 | continuance | /kənˈtɪnjuəns/ | n. | 延续，持续 | the antiquity and continuance of his rule | the-prince-ch1-3 (2026-12-04) |
 | colonies | /ˈkɒləniz/ | n. | 殖民地（colony 的复数） | to send colonies into one or two places | the-prince-ch1-3 (2026-12-04) |
+| coachman | /ˈkəʊtʃmən/ | n. | 马车夫 | the kitchen-maid, and the coachman had given warning | anna-karenina-ch1 (2026-12-13) |
+| characteristic | /ˌkærəktəˈrɪstɪk/ | adj. | 特有的，典型的 | broke out with her characteristic heat into a flood of cruel words | anna-karenina-ch1 (2026-12-13) |
+| conceive | /kənˈsiːv/ | v. | 设想，以为；构想 | he had vaguely conceived that his wife must long ago have suspected him | anna-karenina-ch1 (2026-12-13) |

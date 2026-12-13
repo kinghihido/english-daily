@@ -30,3 +30,4 @@
 | weatherbeaten | /ˈweðərbiːtn/ | adj. | 饱经风霜的，风吹日晒的 | a weatherbeaten cardboard bungalow | gatsby-ch1 (2026-11-30) |
 | wake | /weɪk/ | n. | 尾流；余波（in the wake of 紧随其后） | what foul dust floated in the wake of his dreams | gatsby-ch1 (2026-11-30) |
 | wrought | /rɔːt/ | adj./v. | 做成的；制作（work 的旧式过去式） | if they had all wrought separately and independently | wealth-of-nations-ch1 (2026-12-02) |
+| whisker | /ˈwɪskə(r)/ | n. | 腮须，连鬓胡子 | cutting a pink path through his long, curly whiskers | anna-karenina-ch1 (2026-12-13) |

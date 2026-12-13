@@ -83,3 +83,8 @@
 | irresistible | /ˌɪrɪˈzɪstəbl/ | adj. | 不可抗拒的 | deprived of it by some extraordinary and irresistible force | the-prince-ch1-3 (2026-12-04) |
 | insolence | /ˈɪnsələns/ | n. | 傲慢，无礼 | could not put up with the insolence of their new ruler | the-prince-ch1-3 (2026-12-04) |
 | inchoate | /ɪnˈkəʊeɪt/ | adj. | 初起的，尚未成形的 | the distempers of a State being discovered while yet inchoate | the-prince-ch1-3 (2026-12-04) |
+| intrigue | /ˈɪntriːɡ/ | n. | 私情，暧昧关系；阴谋 | the husband was carrying on an intrigue with a French girl | anna-karenina-ch1 (2026-12-13) |
+| indignation | /ˌɪndɪɡˈneɪʃn/ | n. | 愤慨，义愤 | an expression of horror, despair, and indignation | anna-karenina-ch1 (2026-12-13) |
+| idiotic | /ˌɪdiˈɒtɪk/ | adj. | 愚蠢的，傻乎乎的 | assumed its habitual, good-humored, and therefore idiotic smile | anna-karenina-ch1 (2026-12-13) |
+| indulgent | /ɪnˈdʌldʒənt/ | adj. | 宽容的，迁就的 | ought from a sense of fairness to take an indulgent view | anna-karenina-ch1 (2026-12-13) |
+| inquiring | /ɪnˈkwaɪərɪŋ/ | adj. | 探询的，关切打听的 | glancing with inquiring sympathy at his master | anna-karenina-ch1 (2026-12-13) |

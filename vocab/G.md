@@ -34,3 +34,4 @@
 | grazier | /ˈɡreɪʃə(r)/ | n. | 牧人，放牧者 | the business of the grazier from that of the corn-farmer | wealth-of-nations-ch1 (2026-12-02) |
 | garland | /ˈɡɑːlənd/ | n. | 花环，花冠 | had a garland on his head | the-republic-book1 (2026-12-03) |
 | goddess | /ˈɡɒdes/ | n. | 女神 | offer up my prayers to the goddess | the-republic-book1 (2026-12-03) |
+| gleam | /ɡliːm/ | n. | 微光，一线光 | noticing a gleam of light peeping in | anna-karenina-ch1 (2026-12-13) |

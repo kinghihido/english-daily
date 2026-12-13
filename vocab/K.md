@@ -6,3 +6,4 @@
 | kennel | /ˈkenl/ | n. | 犬舍，狗窝 | resided in the populous kennels | call-of-the-wild (2026-11-21) |
 | kindred | /ˈkɪndrəd/ | adj. | 同类的，类似的 | Hunting and kindred outdoor delights | call-of-the-wild (2026-11-21) |
 | keep pace with | /kiːp peɪs wɪð/ | phr. | 跟上，与……并驾齐驱 | does not always keep pace with their improvement in manufactures | wealth-of-nations-ch1 (2026-12-02) |
+| knit | /nɪt/ | v. | 皱（眉）；编织 | he knitted his brows | anna-karenina-ch1 (2026-12-13) |
