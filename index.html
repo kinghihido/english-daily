@@ -596,5 +596,28 @@ setMode('articles');
 loadManifest().then(()=>{ if(state.mode==='articles'){ buildList(); if(state.articles.length) selectArticle(state.articles[0].file); } })
   .catch(e=>{ document.getElementById('reader').innerHTML='<div class="empty">加载失败：'+esc(e.message)+'<br>请通过 GitHub Pages 地址打开本页面。</div>'; });
 </script>
+<style>
+#jdc-focus-toggle{position:fixed;top:50%;transform:translateY(-50%);left:300px;width:20px;height:56px;border:0;border-radius:0 10px 10px 0;background:#c73e1d;color:#f5ead8;font:12px/1 'Noto Serif SC','Songti SC','SimSun',serif;cursor:pointer;z-index:940;display:none;align-items:center;justify-content:center;box-shadow:2px 0 10px rgba(8,11,22,.35);transition:left .25s ease;padding:0}
+#jdc-focus-toggle:hover{filter:brightness(1.12)}
+@media(min-width:821px){
+  #jdc-focus-toggle{display:flex}
+  body.jdc-focus .layout{grid-template-columns:1fr}
+  body.jdc-focus aside{display:none}
+  body.jdc-focus main{margin:0 auto}
+  body.jdc-focus #jdc-focus-toggle{left:0}
+}
+</style>
+<button id="jdc-focus-toggle" type="button"></button>
+<script>
+(function(){
+  var b=document.getElementById('jdc-focus-toggle'),KEY='jdc.focus',on=false;
+  try{on=localStorage.getItem(KEY)==='1';}catch(e){}
+  function apply(){document.body.classList.toggle('jdc-focus',on);b.textContent=on?'»':'«';b.title=on?'展开侧栏（\\）':'收起侧栏，专注阅读（\\）';b.setAttribute('aria-label',b.title);}
+  function toggle(){on=!on;try{localStorage.setItem(KEY,on?'1':'0');}catch(e){}apply();}
+  apply();
+  b.addEventListener('click',toggle);
+  document.addEventListener('keydown',function(e){if(e.key==='\\'&&!e.ctrlKey&&!e.metaKey&&!e.altKey){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable))return;e.preventDefault();toggle();}});
+})();
+</script>
 </body>
 </html>
