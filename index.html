@@ -108,6 +108,42 @@
   .content blockquote{margin:16px 0;padding:10px 18px;border-left:3px solid var(--gold);background:var(--gold-soft);border-radius:0 10px 10px 0;color:var(--tx2);font-size:16px}
   .content a{color:var(--blue)}
   .content strong{color:var(--head)}
+
+  /* ---------- click-word gloss ---------- */
+  .chip-hint{border-color:rgba(224,90,53,.4);color:var(--verm2);background:var(--verm-soft)}
+  .chip-toggle{cursor:pointer;border-color:var(--line-ink);color:var(--gold2);background:var(--card);transition:.15s}
+  .chip-toggle:hover{border-color:var(--gold);background:var(--gold-soft)}
+  .chip-toggle[aria-pressed="false"]{color:var(--tx2);border-color:var(--line)}
+  .content .w{cursor:pointer;border-radius:4px;padding:0 1px;margin:0 -1px;border-bottom:1px dotted transparent;transition:color .12s,background .12s,border-color .12s}
+  .content .w:hover{color:var(--gold2);background:rgba(217,164,65,.10);border-bottom-color:rgba(217,164,65,.55)}
+  .content .w.key{color:var(--verm2);font-weight:700;border-bottom:1px dashed rgba(224,90,53,.5)}
+  .content .w.key:hover{color:#ff8159;background:var(--verm-soft);border-bottom-color:var(--verm2)}
+  .content .w:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+  .content.mark-off .w.key{color:inherit;font-weight:inherit;border-bottom-color:transparent}
+  .content.mark-off .w.key:hover{color:var(--gold2);background:rgba(217,164,65,.10)}
+  .pop{position:fixed;z-index:1200;width:min(370px,calc(100vw - 24px));background:linear-gradient(180deg,var(--card2),var(--card));
+    border:1px solid var(--line-ink);border-radius:14px;box-shadow:var(--shadow-lg);
+    opacity:0;pointer-events:none;transform:translateY(6px) scale(.98);transition:opacity .16s,transform .16s}
+  .pop.show{opacity:1;pointer-events:auto;transform:none}
+  .pop .p-close{position:absolute;top:8px;right:8px;width:26px;height:26px;border:none;border-radius:8px;background:transparent;color:var(--tx2);font-size:13px}
+  .pop .p-close:hover{background:var(--ink3);color:var(--head)}
+  .pop .p-head{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding:14px 40px 10px 16px;
+    background:linear-gradient(180deg,#232e4d,#1a2238);border-bottom:1px solid var(--line-ink);border-radius:14px 14px 0 0}
+  .pop .p-word{font-family:var(--serif);font-size:21px;font-weight:700;color:var(--head);line-height:1.2}
+  .pop .p-ph{color:var(--tx2);font-size:13px}
+  .pop .p-body{padding:12px 16px 4px}
+  .pop .p-pos{display:inline-block;font-size:11.5px;color:var(--gold2);background:var(--gold-soft);border:1px solid rgba(217,164,65,.35);border-radius:999px;padding:1px 10px;margin-bottom:8px}
+  .pop .p-zh{font-family:var(--zh-serif);font-size:16.5px;color:var(--tx);line-height:1.65}
+  .pop .p-ex{margin:10px 0 6px;padding:8px 12px;border-left:3px solid var(--teal);background:var(--teal-soft);border-radius:0 8px 8px 0;
+    font-family:var(--serif);font-style:italic;font-size:13.5px;color:#cdeee6;line-height:1.65}
+  .pop .p-src{margin:6px 0 4px;font-size:11.5px;color:var(--tx2)}
+  .pop .p-none{color:var(--tx2);font-size:13.5px;line-height:1.7}
+  .pop .p-foot{display:flex;align-items:center;gap:10px;flex-wrap:wrap;padding:10px 16px 12px;border-top:1px solid var(--line);margin-top:8px}
+  .pop .p-spk,.pop .p-copy{border:1px solid var(--line-ink);background:rgba(255,255,255,.04);color:var(--gold2);border-radius:999px;padding:5px 14px;font-size:12.5px;transition:.15s}
+  .pop .p-spk:hover,.pop .p-copy:hover{border-color:var(--gold);background:var(--gold-soft)}
+  .pop .p-units{font-size:12px;color:var(--tx2)}
+  .pop .p-units a{color:var(--blue);margin:0 2px}
+  .pop .p-units a:hover{color:var(--verm2)}
   .foot{margin-top:44px;padding-top:18px;border-top:1px solid var(--line);color:var(--tx2);font-size:12.5px;text-align:center}
   .foot a{color:var(--gold2)}
 
@@ -201,7 +237,8 @@
 marked.setOptions({ gfm:true, breaks:false });
 const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('');
 const ZH_TITLES = ['物质世界','生机之城','金钱与市场','身体与健康','心智与情绪','法律与秩序','自然世界','食物与农业','旅行与探索','战争与和平','艺术与工艺','音乐与表演','文字与故事','新闻与媒体','实验室科学','太空与宇宙','数字时代','工作与职业','教育与学习','家庭与社会','罪案与谜团','体育与竞技','天气与气候','海洋与船只','建筑与工程','时尚与外表','信仰与仪式','权力与政治','时间与变迁','人类的故事'];
-const state = { articles:[], current:null, tab:'all', mode:'articles', vocab:{}, vocabSel:'ALL', craft:null, craftSel:0 };
+const state = { articles:[], current:null, tab:'all', mode:'articles', vocab:{}, vocabSel:'ALL', craft:null, craftSel:0, artMap:{}, mark:true };
+try{ state.mark = localStorage.getItem('ed-mark')!=='0'; }catch(e){}
 
 function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
 function render(md){ return DOMPurify.sanitize(marked.parse(md||'')); }
@@ -217,6 +254,185 @@ function splitSections(body){
   return {e,vocab,trans};
 }
 function closeSidebar(){ document.getElementById('sidebar').classList.remove('open'); document.getElementById('scrim').classList.remove('show'); }
+
+/* ---------- 点词显释义 ---------- */
+const RD = { dict:null, promise:null };
+function ensureDict(){
+  if(RD.dict) return Promise.resolve(RD.dict);
+  if(!RD.promise) RD.promise=fetch('data/reader-dict.json',{cache:'no-cache'}).then(r=>r.json()).then(d=>{RD.dict=d;return d;});
+  return RD.promise;
+}
+function candidates(raw){
+  const w=raw.toLowerCase().replace(/^[^a-z']+|[^a-z']+$/g,'');
+  const c=new Set([w]);
+  if(/['’]s$/.test(w)) c.add(w.slice(0,-2));
+  if(w.endsWith('ies')) c.add(w.slice(0,-3)+'y');
+  if(w.endsWith('ves')){ c.add(w.slice(0,-3)+'f'); c.add(w.slice(0,-3)+'fe'); }
+  if(w.endsWith('es')) c.add(w.slice(0,-2));
+  if(w.endsWith('s')&&!w.endsWith('ss')) c.add(w.slice(0,-1));
+  if(w.endsWith('ied')) c.add(w.slice(0,-3)+'y');
+  if(w.endsWith('ed')){ c.add(w.slice(0,-2)); c.add(w.slice(0,-1));
+    if(w.length>4&&w[w.length-3]===w[w.length-4]) c.add(w.slice(0,-3)); }
+  if(w.endsWith('ing')){ c.add(w.slice(0,-3)); c.add(w.slice(0,-3)+'e');
+    if(w.length>5&&w[w.length-4]===w[w.length-5]) c.add(w.slice(0,-4)); }
+  if(w.endsWith('er')){ c.add(w.slice(0,-2)); c.add(w.slice(0,-1)); }
+  if(w.endsWith('est')){ c.add(w.slice(0,-3)); c.add(w.slice(0,-2)); }
+  if(w.endsWith('ly')) c.add(w.slice(0,-2));
+  return c;
+}
+function parseVocabTable(md){
+  const map={};
+  (md||'').split('\n').forEach(line=>{
+    const m=line.match(/^\|([^|]+)\|([^|]+)\|([^|]+)\|([^|]+)\|([^|]*)\|([^|]*)\|\s*$/);
+    if(!m) return;
+    const w=m[1].trim();
+    if(!w||w==='单词'||/^[-: ]+$/.test(w)) return;
+    map[w.toLowerCase()]={w:w,ph:m[2].trim(),pos:m[3].trim(),zh:m[4].trim(),ex:m[5].trim(),src:m[6].trim()};
+  });
+  return map;
+}
+function lookupWord(raw){
+  for(const c of candidates(raw)){ if(state.artMap&&state.artMap[c]) return Object.assign({local:true},state.artMap[c]); }
+  if(RD.dict) for(const c of candidates(raw)){ if(RD.dict[c]) return RD.dict[c]; }
+  return null;
+}
+function makeWordSpan(tok){
+  const s=document.createElement('span');
+  s.className='w'; s.dataset.w=tok; s.textContent=tok;
+  if(state.artMap){ for(const c of candidates(tok)){ if(state.artMap[c]){
+    s.classList.add('key'); s.tabIndex=0; s.setAttribute('role','button');
+    s.setAttribute('aria-label','查看 '+tok+' 的释义'); break; } } }
+  return s;
+}
+function enhanceContent(){
+  const root=document.getElementById('content')||document.querySelector('main .content');
+  if(!root) return;
+  root.classList.toggle('mark-off',!state.mark);
+  root.querySelectorAll('table tr').forEach(tr=>{
+    const td=tr.querySelector('td'); if(!td||td.querySelector('.w')) return;
+    const t=td.textContent.trim();
+    if(!t||!/[A-Za-z]/.test(t)||t.length>40) return;
+    td.innerHTML='<span class="w key" data-w="'+esc(t)+'" tabindex="0" role="button" aria-label="查看 '+esc(t)+' 的释义">'+esc(t)+'</span>';
+  });
+  root.querySelectorAll('p,blockquote,li').forEach(b=>{
+    const walker=document.createTreeWalker(b,NodeFilter.SHOW_TEXT,{acceptNode(n){
+      if(n.parentElement.closest('a,code,.w')) return NodeFilter.FILTER_REJECT;
+      return /[A-Za-z]/.test(n.data)?NodeFilter.FILTER_ACCEPT:NodeFilter.FILTER_REJECT;
+    }});
+    const nodes=[]; while(walker.nextNode()) nodes.push(walker.currentNode);
+    nodes.forEach(node=>{
+      const parts=node.data.split(/([A-Za-z][A-Za-z']*)/);
+      if(parts.length<2) return;
+      const frag=document.createDocumentFragment();
+      parts.forEach((p,i)=>{
+        if(i%2) frag.appendChild(makeWordSpan(p));
+        else if(p) frag.appendChild(document.createTextNode(p));
+      });
+      node.parentNode.replaceChild(frag,node);
+    });
+  });
+}
+let popEl=null,popAnchor=null;
+function ensurePop(){
+  if(popEl) return popEl;
+  popEl=document.createElement('div'); popEl.className='pop'; popEl.setAttribute('role','dialog');
+  document.body.appendChild(popEl);
+  document.addEventListener('pointerdown',e=>{
+    if(popEl.classList.contains('show')&&!popEl.contains(e.target)&&!(popAnchor&&popAnchor.contains(e.target))) hidePop();
+  });
+  document.addEventListener('keydown',e=>{ if(e.key==='Escape') hidePop(); });
+  window.addEventListener('scroll',()=>{ if(popEl.classList.contains('show')) positionPop(); },{passive:true});
+  window.addEventListener('resize',hidePop);
+  return popEl;
+}
+function positionPop(){
+  if(!popEl||!popAnchor||!popAnchor.isConnected){ hidePop(); return; }
+  const r=popAnchor.getBoundingClientRect();
+  const pw=popEl.offsetWidth,ph=popEl.offsetHeight;
+  let x=r.left+r.width/2-pw/2;
+  x=Math.max(10,Math.min(x,window.innerWidth-pw-10));
+  let y=r.bottom+10;
+  if(y+ph>window.innerHeight-10) y=r.top-ph-10;
+  if(y<10) y=Math.max(10,Math.min(r.bottom+10,window.innerHeight-ph-10));
+  popEl.style.left=x+'px'; popEl.style.top=y+'px';
+}
+function hidePop(){ if(popEl){ popEl.classList.remove('show'); popAnchor=null; } }
+function wordPopHTML(entry,clicked){
+  const head='<button class="p-close" aria-label="关闭">✕</button>'+
+    '<div class="p-head"><span class="p-word">'+esc(entry?entry.w:clicked)+'</span>'+
+    (entry&&entry.ph?'<span class="p-ph">'+esc(entry.ph)+'</span>':'')+'</div>';
+  if(!entry){
+    return head+'<div class="p-body"><div class="p-none">本站词库未收录该词。<br>可朗读跟读，或复制后到词典 App 查询。</div></div>'+
+      '<div class="p-foot"><button class="p-spk" data-w="'+esc(clicked)+'">🔊 朗读</button><button class="p-copy">⧉ 复制单词</button></div>';
+  }
+  const units=(entry.units||[]).filter(n=>n>0).slice(0,4)
+    .map(n=>'<a href="craft/unit-'+String(n).padStart(2,'0')+'.html">U'+n+'</a>').join(' · ');
+  return head+'<div class="p-body">'+
+    (entry.pos?'<span class="p-pos">'+esc(entry.pos)+'</span>':'')+
+    '<div class="p-zh">'+esc(entry.zh||'（未收录）')+'</div>'+
+    (entry.ex?'<div class="p-ex">'+esc(entry.ex)+'</div>':'')+
+    (entry.src?'<div class="p-src">出处 · '+esc(entry.src)+'</div>':'')+
+    '</div><div class="p-foot"><button class="p-spk" data-w="'+esc(entry.w||clicked)+'">🔊 朗读</button>'+
+    (units?'<span class="p-units">词匠见于 '+units+'</span>':'')+'</div>';
+}
+function openWordPop(anchor){
+  const raw=anchor.dataset.w||anchor.textContent;
+  ensureDict().then(()=>{
+    const el=ensurePop(); popAnchor=anchor;
+    el.innerHTML=wordPopHTML(lookupWord(raw),raw);
+    el.classList.add('show'); positionPop();
+    const spk=el.querySelector('.p-spk'); if(spk) spk.onclick=()=>speak(spk.dataset.w);
+    const cp=el.querySelector('.p-copy'); if(cp) cp.onclick=()=>copyWord(cp,raw);
+    const cl=el.querySelector('.p-close'); if(cl) cl.onclick=hidePop;
+  });
+}
+function copyWord(btn,word){
+  const ok=()=>{ btn.textContent='✓ 已复制'; setTimeout(()=>{btn.textContent='⧉ 复制单词';},1200); };
+  const fail=()=>{ btn.textContent='复制失败'; setTimeout(()=>{btn.textContent='⧉ 复制单词';},1200); };
+  if(navigator.clipboard&&window.isSecureContext){ navigator.clipboard.writeText(word).then(ok,fail); }
+  else{
+    const ta=document.createElement('textarea'); ta.value=word;
+    ta.style.position='fixed'; ta.style.opacity='0'; document.body.appendChild(ta); ta.select();
+    try{ document.execCommand('copy')?ok():fail(); }catch(e){ fail(); }
+    ta.remove();
+  }
+}
+let voice=null;
+function pickVoice(){
+  if(!('speechSynthesis' in window)) return null;
+  const vs=speechSynthesis.getVoices();
+  voice=vs.find(v=>/en[-_]GB/i.test(v.lang)&&/female|google|natural/i.test(v.name))||
+        vs.find(v=>/en[-_]GB/i.test(v.lang))||vs.find(v=>/^en/i.test(v.lang))||null;
+  return voice;
+}
+if('speechSynthesis' in window){ pickVoice(); speechSynthesis.onvoiceschanged=pickVoice; }
+function speak(word){
+  if(!('speechSynthesis' in window)) return;
+  speechSynthesis.cancel();
+  const u=new SpeechSynthesisUtterance(word);
+  u.lang='en-GB'; u.rate=0.88;
+  if(voice||pickVoice()) u.voice=voice;
+  speechSynthesis.speak(u);
+}
+document.addEventListener('click',e=>{
+  const w=e.target.closest('.content .w');
+  if(w){ e.preventDefault(); openWordPop(w); }
+});
+document.addEventListener('keydown',e=>{
+  if((e.key==='Enter'||e.key===' ')&&e.target.classList&&e.target.classList.contains('w')){ e.preventDefault(); openWordPop(e.target); }
+});
+function markToggleBtn(){
+  const b=document.getElementById('markToggle'); if(!b) return;
+  const paintBtn=()=>{ b.setAttribute('aria-pressed',String(state.mark)); b.textContent=state.mark?'● 关键词标记 开':'○ 关键词标记 关'; };
+  paintBtn();
+  b.onclick=()=>{
+    state.mark=!state.mark;
+    try{ localStorage.setItem('ed-mark',state.mark?'1':'0'); }catch(e){}
+    paintBtn();
+    const root=document.getElementById('content')||document.querySelector('main .content');
+    if(root) root.classList.toggle('mark-off',!state.mark);
+  };
+}
 
 /* ---------- 文章模式 ---------- */
 async function loadManifest(){
@@ -241,9 +457,12 @@ async function selectArticle(file){
   let body=stripFrontMatter(await (await fetch(file,{cache:'no-cache'})).text());
   body=body.replace(/^#\s+[^\n]*\n+/,'');
   const sec=splitSections(body); state.sec=sec; state.art=art;
+  state.artMap=parseVocabTable(sec.vocab);
   const tabs=[['all','全部'],['english','原文'],['vocab','词汇'],['trans','翻译']];
   document.getElementById('reader').innerHTML=
-    '<div class="meta-bar"><span class="chip">'+art.date+'</span><span class="chip">'+esc(art.category)+'</span><span class="chip">'+(art.word_count||'')+' 词</span></div>'+
+    '<div class="meta-bar"><span class="chip">'+art.date+'</span><span class="chip">'+esc(art.category)+'</span><span class="chip">'+(art.word_count||'')+' 词</span>'+
+    '<span class="chip chip-hint">点词显释义 · 朱红关键词 '+Object.keys(state.artMap).length+'</span>'+
+    '<button class="chip chip-toggle" id="markToggle" aria-pressed="true"></button></div>'+
     '<div class="article-title">'+esc(art.title)+'</div>'+
     '<div class="article-sub">'+esc(art.subtitle||'')+'</div>'+
     '<div class="tabs" id="tabs">'+tabs.map(t=>'<button class="tab" data-k="'+t[0]+'">'+t[1]+'</button>').join('')+'</div>'+
@@ -251,6 +470,7 @@ async function selectArticle(file){
     '<div class="foot">文章来自 <a href="https://github.com/kinghihido/english-daily" target="_blank" rel="noopener">kinghihido/english-daily</a> · 每日精读，公版经典 · 生词自动归入<a href="#" id="toVocab">单词本</a></div>';
   document.querySelectorAll('#tabs .tab').forEach(b=>b.onclick=()=>{state.tab=b.dataset.k;paint();});
   const tv=document.getElementById('toVocab'); if(tv) tv.onclick=e=>{e.preventDefault();setMode('vocab');};
+  markToggleBtn();
   paint();
 }
 function paint(){
@@ -261,6 +481,7 @@ function paint(){
   else if(state.tab==='trans') md=s.trans||'_（本文无译文）_';
   document.getElementById('content').innerHTML=render(md);
   document.querySelectorAll('#tabs .tab').forEach(b=>b.classList.toggle('active',b.dataset.k===state.tab));
+  enhanceContent();
   window.scrollTo({top:0});
 }
 
@@ -270,13 +491,17 @@ async function loadVocab(){
     try{ const r=await fetch('vocab/'+L+'.md',{cache:'no-cache'}); if(r.ok) state.vocab[L]=await r.text(); }catch(e){}
   }));
 }
+function letterCount(L){
+  let n=0;
+  (state.vocab[L]||'').split('\n').forEach(l=>{ if(l.startsWith('| ')&&!l.includes('单词')&&!/^\|[\s\-|]+\|$/.test(l)) n++; });
+  return n;
+}
 function vocabCount(){
-  let n=0; LETTERS.forEach(L=>{ if(!state.vocab[L])return;
-    state.vocab[L].split('\n').forEach(l=>{ if(l.startsWith('| ')&&!l.includes('单词')&&!/^\|[\s\-|]+\|$/.test(l)) n++; }); });
+  let n=0; LETTERS.forEach(L=>{ n+=letterCount(L); });
   return n;
 }
 function renderVocabSidebar(){
-  const exist=LETTERS.filter(L=>state.vocab[L]);
+  const exist=LETTERS.filter(L=>letterCount(L)>0);
   const sb=document.getElementById('sidebar');
   sb.innerHTML='<div class="sec">单词本 · 按字母</div>'+
     '<div class="article-item '+(state.vocabSel==='ALL'?'active':'')+'" data-l="ALL"><div class="t">全部字母</div><div class="m">已收录 '+vocabCount()+' 词</div></div>'+
@@ -284,14 +509,16 @@ function renderVocabSidebar(){
   sb.querySelectorAll('.article-item').forEach(d=>d.onclick=()=>{ state.vocabSel=d.dataset.l; renderVocabSidebar(); renderVocab(state.vocabSel); closeSidebar(); });
 }
 function renderVocab(letter){
-  const order=letter==='ALL'?LETTERS.filter(L=>state.vocab[L]):[letter];
+  const order=letter==='ALL'?LETTERS.filter(L=>letterCount(L)>0):[letter];
   let md=''; order.forEach(L=>md+=(state.vocab[L]||'')+'\n\n');
   document.getElementById('reader').innerHTML=
-    '<div class="meta-bar"><span class="chip">单词本</span><span class="chip">已收录 '+vocabCount()+' 个</span><span class="chip">按字母 A–Z 归档</span></div>'+
+    '<div class="meta-bar"><span class="chip">单词本</span><span class="chip">已收录 '+vocabCount()+' 个</span><span class="chip">按字母 A–Z 归档</span>'+
+    '<span class="chip chip-hint">点词显释义 · 点单词看音标例句</span></div>'+
     '<div class="article-title">📒 单词积累</div>'+
     '<div class="article-sub">每日精读的生词自动归入对应字母；重复词不重复收录。系统背词请用「词汇教材」。</div>'+
     '<div class="content">'+render(md)+'</div>'+
     '<div class="foot">单词由每日英文精读自动归档自各篇文章。</div>';
+  enhanceContent();
   window.scrollTo({top:0});
 }
 
