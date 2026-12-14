@@ -631,5 +631,15 @@ loadManifest().then(()=>{ if(state.mode==='articles'){ buildList(); if(state.art
   document.addEventListener('keydown',function(e){if(e.key==='\\'&&!e.ctrlKey&&!e.metaKey&&!e.altKey){var t=e.target;if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable))return;e.preventDefault();toggle();}});
 })();
 </script>
+<style>
+#jdc-home{position:fixed;left:18px;bottom:18px;width:44px;height:44px;border-radius:50%;background:#c73e1d;color:#f5ead8;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 0 0 1px rgba(255,255,255,.16);z-index:830;transition:transform .18s ease,filter .18s ease,box-shadow .18s ease,left .25s ease;text-decoration:none}
+#jdc-home:hover{transform:translateY(-2px);filter:brightness(1.1);box-shadow:0 10px 24px rgba(0,0,0,.34),inset 0 0 0 1px rgba(255,255,255,.22)}
+#jdc-home:active{transform:scale(.94)}
+#jdc-home:focus-visible{outline:2px solid #f5ead8;outline-offset:3px}
+#jdc-home svg{width:20px;height:20px;display:block}
+@media(min-width:821px){#jdc-home{left:318px}body.jdc-focus #jdc-home{left:18px}}
+@media print{#jdc-home{display:none}}
+</style>
+<a id="jdc-home" href="https://kinghihido.github.io/jidacheng/" title="返回集大成者 · 个人档案总台" aria-label="返回集大成者 · 个人档案总台"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11.5 12 4l9 7.5"/><path d="M5.5 10.5V20h13v-9.5"/><path d="M10 20v-5h4v5"/></svg></a>
 </body>
 </html>
