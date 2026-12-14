@@ -31,3 +31,6 @@
 | wake | /weɪk/ | n. | 尾流；余波（in the wake of 紧随其后） | what foul dust floated in the wake of his dreams | gatsby-ch1 (2026-11-30) |
 | wrought | /rɔːt/ | adj./v. | 做成的；制作（work 的旧式过去式） | if they had all wrought separately and independently | wealth-of-nations-ch1 (2026-12-02) |
 | whisker | /ˈwɪskə(r)/ | n. | 腮须，连鬓胡子 | cutting a pink path through his long, curly whiskers | anna-karenina-ch1 (2026-12-13) |
+| worm | /wɜːm/ | v. | 费力探出，慢慢弄清 | striving to understand them and worm the meaning out of them | don-quixote-ch1 (2026-12-14) |
+| whit | /wɪt/ | n. | 一点点，丝毫（常用于否定） | he was not a whit behind him | don-quixote-ch1 (2026-12-14) |
+| wooing | /ˈwuːɪŋ/ | n. | 求爱，追求 | wounds, wooings, loves, agonies | don-quixote-ch1 (2026-12-14) |

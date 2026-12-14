@@ -66,3 +66,4 @@
 | repent | /rɪˈpent/ | v. | 悔悟，懊悔 | persuading himself that he repented of his conduct | anna-karenina-ch1 (2026-12-13) |
 | reconciliation | /ˌrekənsɪliˈeɪʃn/ | n. | 和解，言归于好 | might bring about a reconciliation between husband and wife | anna-karenina-ch1 (2026-12-13) |
 | rustle | /ˈrʌsl/ | n. | 沙沙声，窸窣声 | hearing the rustle of a woman's dress at the door | anna-karenina-ch1 (2026-12-13) |
+| renown | /rɪˈnaʊn/ | n. | 名望，声望 | he was to reap eternal renown and fame | don-quixote-ch1 (2026-12-14) |

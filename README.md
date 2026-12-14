@@ -1,17 +1,11 @@
-# 英语学习 · 每日精读 & WORDCRAFT 词匠
+# 每日英文精读 · Daily English Reading
 
-> 合并站：每天一篇约 2000 词的**公有领域经典文本**（演讲 / 小说片段 / 散文），配**关键词积累**与**全文翻译**；另有 **A–Z 单词本**与 **WORDCRAFT 三十单元主题式六级词汇教材**。全站统一**深色阅读主题**。
+> 每天一篇约 2000 词的**公有领域经典文本**（演讲 / 小说片段 / 散文），配**关键词积累**与**全文翻译**。地道、时效弱、无版权风险。
 
 🌐 **在线阅读（网页版）**：https://kinghihido.github.io/english-daily/
 仓库与网页双端同步发布，网页自动读取 `articles/` 下的最新文章，无需手动更新。
 
 这个仓库由自动化任务每日维护：挑选一篇有料、有读头的英文文章，整理出生词表（含音标、词性、释义与例句），并给出完整中文翻译，帮助在英语环境中"输入 + 积累"同步进行。
-
-## 三个栏目（网页顶部切换）
-
-1. **📖 精读文章** —— 每日公版经典 + 关键词 + 全文翻译（原文 / 词汇 / 翻译分页）。**点词显释义**：本篇关键词以朱红加粗标出，点任意英文单词即弹释义卡（音标 / 词性 / 中文 / 原文例句 / 出处 / 英式朗读）；词库 = 本篇词表 + 单词本 + WORDCRAFT 词典（`data/reader-dict.json`，由 `tools/build_reader_dict.py` 合并生成）。
-2. **📒 单词本** —— 生词按 A–Z 长期沉淀（见下）。
-3. **📕 词汇教材** —— WORDCRAFT 三十单元六级词汇课，独立子应用位于 [`craft/`](craft/)，点加粗朱红单词即显汉语释义与发音，含词族图谱、遮盖自测与十题小测。原 `kinghihido/wordcraft` 仓库已改为跳转页指向 `craft/`。
 
 ## 栏目结构
 
@@ -29,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-14 | [Don Quixote — Chapter I (Opening): The Gentleman of La Mancha](articles/2026-12-14-don-quixote-ch1.md) | 小说 · Novel / Spanish Classic · Satire · The First Modern Novel (Public Domain) |
 | 2026-12-13 | [Anna Karenina — Chapter 1 (Opening): Happy Families Are All Alike](articles/2026-12-13-anna-karenina-ch1.md) | 小说 · Novel / Russian Classic · Psychological Realism (Public Domain) |
 | 2026-12-04 | [The Prince — Chapters I–III (Opening): Of Hereditary, Mixed & New Princedoms](articles/2026-12-04-the-prince-ch1-3.md) | 政治思想 · Political Treatise / Renaissance (Public Domain) |
 | 2026-12-03 | [The Republic — Book I (Opening): Socrates, Cephalus & the Question of Justice](articles/2026-12-03-the-republic-book1.md) | 哲学 · Philosophy / Classical Dialogue (Public Domain) |

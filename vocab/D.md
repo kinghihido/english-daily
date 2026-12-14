@@ -78,3 +78,5 @@
 | dovetail | /ˈdʌvteɪl/ | n. | 燕尾榫；（喻）可接续的契合处 | one change always leaves a dovetail into which another will fit | the-prince-ch1-3 (2026-12-04) |
 | dressing-gown | /ˈdresɪŋ ɡaʊn/ | n. | 晨衣，睡袍 | where his dressing-gown always hung in his bedroom | anna-karenina-ch1 (2026-12-13) |
 | disconsolate | /dɪsˈkɒnsələt/ | adj. | 惆怅的，闷闷不乐的 | he asked disconsolately | anna-karenina-ch1 (2026-12-13) |
+| doublet | /ˈdʌblət/ | n. | 男式紧身上衣（旧式） | The rest of it went in a doublet of fine cloth | don-quixote-ch1 (2026-12-14) |
+| disconcert | /ˌdɪskənˈsɜːt/ | v. | 使窘迫，使慌乱 | disconcerted him somewhat | don-quixote-ch1 (2026-12-14) |

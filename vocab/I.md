@@ -88,3 +88,4 @@
 | idiotic | /ˌɪdiˈɒtɪk/ | adj. | 愚蠢的，傻乎乎的 | assumed its habitual, good-humored, and therefore idiotic smile | anna-karenina-ch1 (2026-12-13) |
 | indulgent | /ɪnˈdʌldʒənt/ | adj. | 宽容的，迁就的 | ought from a sense of fairness to take an indulgent view | anna-karenina-ch1 (2026-12-13) |
 | inquiring | /ɪnˈkwaɪərɪŋ/ | adj. | 探询的，关切打听的 | glancing with inquiring sympathy at his master | anna-karenina-ch1 (2026-12-13) |
+| infatuation | /ɪnˌfætʃuˈeɪʃn/ | n. | 迷恋，痴迷 | to such a pitch did his eagerness and infatuation go | don-quixote-ch1 (2026-12-14) |

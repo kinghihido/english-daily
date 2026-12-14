@@ -69,3 +69,4 @@
 | exert | /ɪɡˈzɜːt/ | v. | 尽力，发挥 | when they exerted themselves | wealth-of-nations-ch1 (2026-12-02) |
 | efface | /ɪˈfeɪs/ | v. | 抹去，消除 | will efface the memories and causes which lead to innovation | the-prince-ch1-3 (2026-12-04) |
 | expedient | /ɪkˈspiːdiənt/ | n. | 权宜之计，有效办法 | Another excellent expedient is to send colonies | the-prince-ch1-3 (2026-12-04) |
+| enchantment | /ɪnˈtʃɑːntmənt/ | n. | 魔法，魅力 | full of enchantments, quarrels, battles, challenges | don-quixote-ch1 (2026-12-14) |

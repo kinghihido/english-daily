@@ -58,3 +58,5 @@
 | frontier | /ˈfrʌntɪə(r)/ | n. | 边境，边疆 | a Duke Lodovico should raise alarms on the frontiers | the-prince-ch1-3 (2026-12-04) |
 | foresight | /ˈfɔːsaɪt/ | n. | 远见，先见 | the fruits of their own valour and foresight | the-prince-ch1-3 (2026-12-04) |
 | fuss | /fʌs/ | v. | 小题大做，瞎操心 | forever fussing and worrying over household details | anna-karenina-ch1 (2026-12-13) |
+| finikin | /ˈfɪnɪkɪn/ | adj. | 过分讲究的，爱挑剔的 | was no finikin knight, nor lachrymose like his brother | don-quixote-ch1 (2026-12-14) |
+| forthwith | /ˌfɔːθˈwɪθ/ | adv. | 立刻，即刻 | he set himself forthwith to put his scheme into execution | don-quixote-ch1 (2026-12-14) |

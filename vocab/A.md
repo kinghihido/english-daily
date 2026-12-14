@@ -82,3 +82,8 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | abode | /əˈbəʊd/ | n. | 住所，居所 | the Province in which you take up your abode | the-prince-ch1-3 (2026-12-04) |
 | acute | /əˈkjuːt/ | adj. | 剧烈的；敏锐的 | the acutely painful sensations caused him by this quarrel | anna-karenina-ch1 (2026-12-13) |
 | ally | /ˈælaɪ/ | n. | 盟友，支持者 | even the nurse, Darya Alexandrovna's chief ally | anna-karenina-ch1 (2026-12-13) |
+| ardour | /ˈɑːdə(r)/ | n. | 热情，热切 | with such ardour and avidity that he almost entirely neglected | don-quixote-ch1 (2026-12-14) |
+| avidity | /əˈvɪdəti/ | n. | 贪婪；酷爱 | with such ardour and avidity that he almost entirely neglected | don-quixote-ch1 (2026-12-14) |
+| agony | /ˈæɡəni/ | n. | 极度痛苦，煎熬 | wounds, wooings, loves, agonies | don-quixote-ch1 (2026-12-14) |
+| artifice | /ˈɑːtɪfɪs/ | n. | 巧计，伎俩 | availing himself of the artifice of Hercules | don-quixote-ch1 (2026-12-14) |
+| affable | /ˈæfəbl/ | adj. | 和蔼可亲的，友善的 | he alone was affable and well-bred | don-quixote-ch1 (2026-12-14) |

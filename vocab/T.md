@@ -47,3 +47,4 @@
 | tenure | /ˈtenjə(r)/ | n. | 保有（权）；任期 | this will tend to make his tenure more secure and lasting | the-prince-ch1-3 (2026-12-04) |
 | truthful | /ˈtruːθfl/ | adj. | 诚实的，对自己不撒谎的 | was a truthful man in his relations with himself | anna-karenina-ch1 (2026-12-13) |
 | topsy-turvy | /ˌtɒpsi ˈtɜːvi/ | adj./adv. | 乱七八糟的（地），颠三倒四的（地） | everything in the house is topsy-turvy | anna-karenina-ch1 (2026-12-13) |
+| tillage | /ˈtɪlɪdʒ/ | n. | 耕作，耕地 | he sold many an acre of tillageland to buy books | don-quixote-ch1 (2026-12-14) |

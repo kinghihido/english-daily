@@ -112,3 +112,7 @@
 | sensation | /senˈseɪʃn/ | n. | 感觉，感受；轰动 | the acutely painful sensations caused him by this quarrel | anna-karenina-ch1 (2026-12-13) |
 | sly | /slaɪ/ | adj. | 狡黠的，会意地使眼色的 | he added with a sly smile | anna-karenina-ch1 (2026-12-13) |
 | sleek | /sliːk/ | adj. | 光滑的，油亮的 | checking for a minute the sleek, plump hand of the barber | anna-karenina-ch1 (2026-12-13) |
+| seam | /siːm/ | n. | 缝合线，伤疤 | his face and body covered all over with seams and scars | don-quixote-ch1 (2026-12-14) |
+| sally | /ˈsæli/ | v./n. | 出击，突袭；远行 | saw him sallying forth from his castle | don-quixote-ch1 (2026-12-14) |
+| scour | /ˈskaʊə(r)/ | v. | 擦洗，擦亮；搜寻 | He scoured and polished it as best he could | don-quixote-ch1 (2026-12-14) |
+| sonorous | /ˈsɒnərəs/ | adj. | 响亮的，洪亮的（名字） | lofty, sonorous, and significant of his condition | don-quixote-ch1 (2026-12-14) |

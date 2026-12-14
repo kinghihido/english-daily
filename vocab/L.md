@@ -34,3 +34,5 @@
 | luncheon | /ˈlʌntʃən/ | n. | 午餐（正式或旧式说法） | a fat wicker luncheon-basket | wind-in-the-willows-ch1 (2026-11-27) |
 | levity | /ˈlevəti/ | n. | 轻浮，不正经的玩笑 | a hostile levity | gatsby-ch1 (2026-11-30) |
 | leverage | /ˈlevərɪdʒ/ | n. | 杠杆作用；巨大力量 | a body capable of enormous leverage—a cruel body | gatsby-ch1 (2026-11-30) |
+| lucidity | /luːˈsɪdəti/ | n. | （文风）清晰，明晰 | for their lucidity of style and complicated conceits | don-quixote-ch1 (2026-12-14) |
+| lachrymose | /ˈlækrɪməʊs/ | adj. | 爱哭的，泪汪汪的 | nor lachrymose like his brother | don-quixote-ch1 (2026-12-14) |

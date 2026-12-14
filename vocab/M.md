@@ -43,3 +43,5 @@
 | manufactory | /ˌmænjuˈfæktəri/ | n. | 制造厂，工场 | I have seen a small manufactory of this kind | wealth-of-nations-ch1 (2026-12-02) |
 | merit | /ˈmerɪt/ | n. | 功绩，长处 | famous, not for his own merits | the-republic-book1 (2026-12-03) |
 | morocco | /məˈrɒkəʊ/ | n. | 摩洛哥皮（染色山羊皮） | worked for him by his wife on gold-colored morocco | anna-karenina-ch1 (2026-12-13) |
+| mildew | /ˈmɪldjuː/ | n. | 霉，霉斑 | lying forgotten in a corner eaten with rust and covered with mildew | don-quixote-ch1 (2026-12-14) |
+| morion | /ˈmɒriən/ | n. | 无檐盔（一种开口头盔） | nothing but a simple morion | don-quixote-ch1 (2026-12-14) |

@@ -109,3 +109,10 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | coachman | /ˈkəʊtʃmən/ | n. | 马车夫 | the kitchen-maid, and the coachman had given warning | anna-karenina-ch1 (2026-12-13) |
 | characteristic | /ˌkærəktəˈrɪstɪk/ | adj. | 特有的，典型的 | broke out with her characteristic heat into a flood of cruel words | anna-karenina-ch1 (2026-12-13) |
 | conceive | /kənˈsiːv/ | v. | 设想，以为；构想 | he had vaguely conceived that his wife must long ago have suspected him | anna-karenina-ch1 (2026-12-13) |
+| coursing | /ˈkɔːsɪŋ/ | n. | 追猎，放狗追猎（猎犬运动） | a lean hack, and a greyhound for coursing | don-quixote-ch1 (2026-12-14) |
+| chivalry | /ˈʃɪvəlri/ | n. | 骑士制度；骑士小说 | gave himself up to reading books of chivalry | don-quixote-ch1 (2026-12-14) |
+| conceit | /kənˈsiːt/ | n. | 奇思妙喻；巧智 | complicated conceits were as pearls in his sight | don-quixote-ch1 (2026-12-14) |
+| courtship | /ˈkɔːtʃɪp/ | n. | 求爱，求婚 | when in his reading he came upon courtships and cartels | don-quixote-ch1 (2026-12-14) |
+| cartel | /kɑːˈtel/ | n. | 挑战书，战书 | he came upon courtships and cartels | don-quixote-ch1 (2026-12-14) |
+| curate | /ˈkjʊərət/ | n. | 助理牧师，副牧师 | many an argument with the curate of his village | don-quixote-ch1 (2026-12-14) |
+| cleave | /kliːv/ | v. | 劈开，砍开 | cleave him asunder to the waist | don-quixote-ch1 (2026-12-14) |

@@ -95,3 +95,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | ponder | /ˈpɒndə(r)/ | v. | 沉思，琢磨 | he pondered with a smile | anna-karenina-ch1 (2026-12-13) |
 | peep | /piːp/ | v. | 窥见，微微透出 | a gleam of light peeping in beside one of the serge curtains | anna-karenina-ch1 (2026-12-13) |
 | pockmarked | /ˈpɒkmɑːkt/ | adj. | 有麻点的，坑坑洼洼的 | the stern, pockmarked face of Matrona Philimonovna | anna-karenina-ch1 (2026-12-13) |
+| pore | /pɔː(r)/ | v. | 细读，凝视（pore over 钻研） | poring over them from sunset to sunrise | don-quixote-ch1 (2026-12-14) |
+| peril | /ˈperəl/ | n. | 危险，险境 | exposing himself to peril and danger | don-quixote-ch1 (2026-12-14) |
+| pasteboard | /ˈpeɪstbɔːd/ | n. | 纸板，硬纸板 | he contrived a kind of half-helmet of pasteboard | don-quixote-ch1 (2026-12-14) |
