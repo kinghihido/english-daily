@@ -98,3 +98,9 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | pore | /pɔː(r)/ | v. | 细读，凝视（pore over 钻研） | poring over them from sunset to sunrise | don-quixote-ch1 (2026-12-14) |
 | peril | /ˈperəl/ | n. | 危险，险境 | exposing himself to peril and danger | don-quixote-ch1 (2026-12-14) |
 | pasteboard | /ˈpeɪstbɔːd/ | n. | 纸板，硬纸板 | he contrived a kind of half-helmet of pasteboard | don-quixote-ch1 (2026-12-14) |
+| phenomenon | /fəˈnɒmɪnən/ | n. | 现象；非凡的人（物） | a mysterious and puzzling phenomenon | 20000-leagues-ch1 (2026-12-15) |
+| puzzling | /ˈpʌzlɪŋ/ | adj. | 令人困惑的，费解的 | a mysterious and puzzling phenomenon | 20000-leagues-ch1 (2026-12-15) |
+| phosphorescent | /ˌfɒsfəˈresnt/ | adj. | 发磷光的，发出冷光的 | occasionally phosphorescent, and infinitely larger | 20000-leagues-ch1 (2026-12-15) |
+| parody | /ˈpærədi/ | v./n. | 戏仿，拙劣模仿 | These satirical writers parodied a remark of Linnæus | 20000-leagues-ch1 (2026-12-15) |
+| prodigious | /prəˈdɪdʒəs/ | adj. | 巨大的；惊人的 | after having been driven with prodigious strength | 20000-leagues-ch1 (2026-12-15) |
+| peremptorily | /pəˈremptərəli/ | adv. | 断然地，不容置疑地 | The public demanded peremptorily that the seas should be relieved | 20000-leagues-ch1 (2026-12-15) |

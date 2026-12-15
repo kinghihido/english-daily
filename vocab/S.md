@@ -116,3 +116,10 @@
 | sally | /ˈsæli/ | v./n. | 出击，突袭；远行 | saw him sallying forth from his castle | don-quixote-ch1 (2026-12-14) |
 | scour | /ˈskaʊə(r)/ | v. | 擦洗，擦亮；搜寻 | He scoured and polished it as best he could | don-quixote-ch1 (2026-12-14) |
 | sonorous | /ˈsɒnərəs/ | adj. | 响亮的，洪亮的（名字） | lofty, sonorous, and significant of his condition | don-quixote-ch1 (2026-12-14) |
+| signalise | /ˈsɪɡnəlaɪz/ | v. | 标志，使显著（英式拼法；美式 signalize） | The year 1866 was signalised by a remarkable incident | 20000-leagues-ch1 (2026-12-15) |
+| spindle | /ˈspɪndl/ | n. | 纺锤，锭子（spindle-shaped 纺锤形的） | a long object, spindle-shaped, occasionally phosphorescent | 20000-leagues-ch1 (2026-12-15) |
+| supernatural | /ˌsuːpəˈnætʃrəl/ | adj. | 超自然的，神奇的 | by this supernatural apparition | 20000-leagues-ch1 (2026-12-15) |
+| simultaneous | /ˌsɪmlˈteɪniəs/ | adj. | 同时发生的，同步的 | In these simultaneous observations they thought themselves justified | 20000-leagues-ch1 (2026-12-15) |
+| savant | /ˈsævənt/ | n. | 学者，专家（尤指科学界） | in the societies of savants and the scientific journals | 20000-leagues-ch1 (2026-12-15) |
+| satirical | /səˈtɪrɪkl/ | adj. | 讽刺的，挖苦的 | an article in a well-known satirical journal | 20000-leagues-ch1 (2026-12-15) |
+| starboard | /ˈstɑːbəd/ | n./adj. | 右舷（的） | struck on her starboard quarter a rock | 20000-leagues-ch1 (2026-12-15) |

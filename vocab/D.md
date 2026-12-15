@@ -80,3 +80,4 @@
 | disconsolate | /dɪsˈkɒnsələt/ | adj. | 惆怅的，闷闷不乐的 | he asked disconsolately | anna-karenina-ch1 (2026-12-13) |
 | doublet | /ˈdʌblət/ | n. | 男式紧身上衣（旧式） | The rest of it went in a doublet of fine cloth | don-quixote-ch1 (2026-12-14) |
 | disconcert | /ˌdɪskənˈsɜːt/ | v. | 使窘迫，使慌乱 | disconcerted him somewhat | don-quixote-ch1 (2026-12-14) |
+| delirious | /dɪˈlɪriəs/ | adj. | 神志不清的；狂热的 | lucubrations of delirious sailors | 20000-leagues-ch1 (2026-12-15) |

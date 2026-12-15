@@ -48,3 +48,5 @@
 | truthful | /ˈtruːθfl/ | adj. | 诚实的，对自己不撒谎的 | was a truthful man in his relations with himself | anna-karenina-ch1 (2026-12-13) |
 | topsy-turvy | /ˌtɒpsi ˈtɜːvi/ | adj./adv. | 乱七八糟的（地），颠三倒四的（地） | everything in the house is topsy-turvy | anna-karenina-ch1 (2026-12-13) |
 | tillage | /ˈtɪlɪdʒ/ | n. | 耕作，耕地 | he sold many an acre of tillageland to buy books | don-quixote-ch1 (2026-12-14) |
+| transatlantic | /ˌtrænzætˈlæntɪk/ | adj. | 横渡大西洋的 | fresh observations made on board the transatlantic ship Pereire | 20000-leagues-ch1 (2026-12-15) |
+| tentacle | /ˈtentəkl/ | n. | 触手，触须 | the immense kraken whose tentacles could entangle a ship | 20000-leagues-ch1 (2026-12-15) |

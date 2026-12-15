@@ -36,3 +36,5 @@
 | leverage | /ˈlevərɪdʒ/ | n. | 杠杆作用；巨大力量 | a body capable of enormous leverage—a cruel body | gatsby-ch1 (2026-11-30) |
 | lucidity | /luːˈsɪdəti/ | n. | （文风）清晰，明晰 | for their lucidity of style and complicated conceits | don-quixote-ch1 (2026-12-14) |
 | lachrymose | /ˈlækrɪməʊs/ | adj. | 爱哭的，泪汪汪的 | nor lachrymose like his brother | don-quixote-ch1 (2026-12-14) |
+| locomotion | /ˌləʊkəˈməʊʃn/ | n. | 运动，移动（能力） | its surprising power of locomotion | 20000-leagues-ch1 (2026-12-15) |
+| lucubration | /ˌluːkjuːˈbreɪʃn/ | n. | 苦思冥想的产物；学究式的著述（常含贬义） | other lucubrations of delirious sailors | 20000-leagues-ch1 (2026-12-15) |

@@ -70,3 +70,4 @@
 | efface | /ɪˈfeɪs/ | v. | 抹去，消除 | will efface the memories and causes which lead to innovation | the-prince-ch1-3 (2026-12-04) |
 | expedient | /ɪkˈspiːdiənt/ | n. | 权宜之计，有效办法 | Another excellent expedient is to send colonies | the-prince-ch1-3 (2026-12-04) |
 | enchantment | /ɪnˈtʃɑːntmənt/ | n. | 魔法，魅力 | full of enchantments, quarrels, battles, challenges | don-quixote-ch1 (2026-12-14) |
+| eruption | /ɪˈrʌpʃn/ | n. | 喷发；爆发 | submitted to the intermittent eruption of a geyser | 20000-leagues-ch1 (2026-12-15) |

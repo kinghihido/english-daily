@@ -87,3 +87,4 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | agony | /ˈæɡəni/ | n. | 极度痛苦，煎熬 | wounds, wooings, loves, agonies | don-quixote-ch1 (2026-12-14) |
 | artifice | /ˈɑːtɪfɪs/ | n. | 巧计，伎俩 | availing himself of the artifice of Hercules | don-quixote-ch1 (2026-12-14) |
 | affable | /ˈæfəbl/ | adj. | 和蔼可亲的，友善的 | he alone was affable and well-bred | don-quixote-ch1 (2026-12-14) |
+| abyss | /əˈbɪs/ | n. | 深渊，无底洞 | hurry it into the abyss of the ocean | 20000-leagues-ch1 (2026-12-15) |

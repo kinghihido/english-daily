@@ -31,3 +31,4 @@
 | vexation | /vekˈseɪʃn/ | n. | 烦恼，烦扰 | the numberless vexations attendant on a new acquisition | the-prince-ch1-3 (2026-12-04) |
 | vigorously | /ˈvɪɡərəsli/ | adv. | 用力地，精神饱满地 | he vigorously embraced the pillow on the other side | anna-karenina-ch1 (2026-12-13) |
 | veracious | /vəˈreɪʃəs/ | adj. | 真实的，确实的 | the authors of this veracious history | don-quixote-ch1 (2026-12-14) |
+| velocity | /vəˈlɒsəti/ | n. | 速度，速率 | transport itself from one place to another with surprising velocity | 20000-leagues-ch1 (2026-12-15) |

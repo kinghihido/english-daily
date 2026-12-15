@@ -45,3 +45,4 @@
 | morocco | /məˈrɒkəʊ/ | n. | 摩洛哥皮（染色山羊皮） | worked for him by his wife on gold-colored morocco | anna-karenina-ch1 (2026-12-13) |
 | mildew | /ˈmɪldjuː/ | n. | 霉，霉斑 | lying forgotten in a corner eaten with rust and covered with mildew | don-quixote-ch1 (2026-12-14) |
 | morion | /ˈmɒriən/ | n. | 无檐盔（一种开口头盔） | nothing but a simple morion | don-quixote-ch1 (2026-12-14) |
+| maritime | /ˈmærɪtaɪm/ | adj. | 海的，海上的；航海的 | rumours which agitated the maritime population | 20000-leagues-ch1 (2026-12-15) |

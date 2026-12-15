@@ -116,3 +116,8 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | cartel | /kɑːˈtel/ | n. | 挑战书，战书 | he came upon courtships and cartels | don-quixote-ch1 (2026-12-14) |
 | curate | /ˈkjʊərət/ | n. | 助理牧师，副牧师 | many an argument with the curate of his village | don-quixote-ch1 (2026-12-14) |
 | cleave | /kliːv/ | v. | 劈开，砍开 | cleave him asunder to the waist | don-quixote-ch1 (2026-12-14) |
+| cetacean | /sɪˈteɪʃn/ | n./adj. | 鲸类（动物）的 | If it was a cetacean, it surpassed in size all those | 20000-leagues-ch1 (2026-12-15) |
+| collision | /kəˈlɪʒn/ | n. | 碰撞，相撞 | a collision which occurred between the Etna and the monster | 20000-leagues-ch1 (2026-12-15) |
+| caricature | /ˌkærɪkəˈtʃʊə(r)/ | n. | 漫画；讽刺画；滑稽模仿 | There appeared in the papers caricatures of every gigantic creature | 20000-leagues-ch1 (2026-12-15) |
+| controversy | /ˈkɒntrəvɜːsi/ | n. | 争论，论战 | the interminable controversy between the credulous and the incredulous | 20000-leagues-ch1 (2026-12-15) |
+| compartment | /kəmˈpɑːtmənt/ | n. | 隔舱，隔间 | divided into seven compartments by strong partitions | 20000-leagues-ch1 (2026-12-15) |

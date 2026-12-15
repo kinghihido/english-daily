@@ -89,3 +89,6 @@
 | indulgent | /ɪnˈdʌldʒənt/ | adj. | 宽容的，迁就的 | ought from a sense of fairness to take an indulgent view | anna-karenina-ch1 (2026-12-13) |
 | inquiring | /ɪnˈkwaɪərɪŋ/ | adj. | 探询的，关切打听的 | glancing with inquiring sympathy at his master | anna-karenina-ch1 (2026-12-13) |
 | infatuation | /ɪnˌfætʃuˈeɪʃn/ | n. | 迷恋，痴迷 | to such a pitch did his eagerness and infatuation go | don-quixote-ch1 (2026-12-14) |
+| ichthyologist | /ˌɪkθiˈɒlədʒɪst/ | n. | 鱼类学家 | all dimensions admitted by the ichthyologists of the day | 20000-leagues-ch1 (2026-12-15) |
+| intermittent | /ˌɪntəˈmɪtnt/ | adj. | 间歇的，断断续续的 | the intermittent eruption of a geyser | 20000-leagues-ch1 (2026-12-15) |
+| inexhaustible | /ˌɪɡzˈhɔːstəbl/ | adj. | 无穷无尽的，用之不竭的 | replied keenly and with inexhaustible zest | 20000-leagues-ch1 (2026-12-15) |

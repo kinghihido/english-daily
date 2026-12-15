@@ -67,3 +67,4 @@
 | reconciliation | /ˌrekənsɪliˈeɪʃn/ | n. | 和解，言归于好 | might bring about a reconciliation between husband and wife | anna-karenina-ch1 (2026-12-13) |
 | rustle | /ˈrʌsl/ | n. | 沙沙声，窸窣声 | hearing the rustle of a woman's dress at the door | anna-karenina-ch1 (2026-12-13) |
 | renown | /rɪˈnaʊn/ | n. | 名望，声望 | he was to reap eternal renown and fame | don-quixote-ch1 (2026-12-14) |
+| resuscitate | /rɪˈsʌsɪteɪt/ | v. | 使复活，使苏醒；重新唤起 | The legends of ancient times were even resuscitated | 20000-leagues-ch1 (2026-12-15) |
