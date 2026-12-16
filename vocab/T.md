@@ -50,3 +50,5 @@
 | tillage | /ˈtɪlɪdʒ/ | n. | 耕作，耕地 | he sold many an acre of tillageland to buy books | don-quixote-ch1 (2026-12-14) |
 | transatlantic | /ˌtrænzætˈlæntɪk/ | adj. | 横渡大西洋的 | fresh observations made on board the transatlantic ship Pereire | 20000-leagues-ch1 (2026-12-15) |
 | tentacle | /ˈtentəkl/ | n. | 触手，触须 | the immense kraken whose tentacles could entangle a ship | 20000-leagues-ch1 (2026-12-15) |
+| testimony | /ˈtestɪməni/ | n. | 证词，证明；见证 | the wise man gave his testimony to this | robinson-crusoe-ch1 (2026-12-16) |
+| temperance | /ˈtempərəns/ | n. | 节制，克己；适度 | that temperance, moderation, quietness, health | robinson-crusoe-ch1 (2026-12-16) |

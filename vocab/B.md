@@ -59,3 +59,5 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | buckler | /ˈbʌklə(r)/ | n. | 小圆盾，盾牌 | an old buckler, a lean hack, and a greyhound | don-quixote-ch1 (2026-12-14) |
 | bill-hook | /ˈbɪl hʊk/ | n. | 镰刀，钩刀（砍灌木用） | who used to saddle the hack as well as handle the bill-hook | don-quixote-ch1 (2026-12-14) |
 | blemish | /ˈblemɪʃ/ | n. | 瑕疵，缺点 | more blemishes than the steed of Gonela | don-quixote-ch1 (2026-12-14) |
+| befall | /bɪˈfɔːl/ | v. | 降临，发生于（多指坏事） | tending directly to the life of misery which was to befall me | robinson-crusoe-ch1 (2026-12-16) |
+| blessing | /ˈblesɪŋ/ | n. | 福气，恩赐；祝福 | were the blessings attending the middle station of life | robinson-crusoe-ch1 (2026-12-16) |

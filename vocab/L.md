@@ -38,3 +38,5 @@
 | lachrymose | /ˈlækrɪməʊs/ | adj. | 爱哭的，泪汪汪的 | nor lachrymose like his brother | don-quixote-ch1 (2026-12-14) |
 | locomotion | /ˌləʊkəˈməʊʃn/ | n. | 运动，移动（能力） | its surprising power of locomotion | 20000-leagues-ch1 (2026-12-15) |
 | lucubration | /ˌluːkjuːˈbreɪʃn/ | n. | 苦思冥想的产物；学究式的著述（常含贬义） | other lucubrations of delirious sailors | 20000-leagues-ch1 (2026-12-15) |
+| lieutenant-colonel | /ˌleftˈtenənt ˈkɜːnl/ | n. | 陆军中校 | one of whom was lieutenant-colonel to an English regiment of foot | robinson-crusoe-ch1 (2026-12-16) |
+| lament | /ləˈment/ | v./n. | 哀叹，悲悼；挽歌 | kings have frequently lamented the miserable consequence | robinson-crusoe-ch1 (2026-12-16) |

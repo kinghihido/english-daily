@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-16 | [Robinson Crusoe — Chapter I: Start in Life (Opening)](articles/2026-12-16-robinson-crusoe-ch1.md) | 小说 · Novel / Adventure · Castaway · First English Novel (Public Domain) |
 | 2026-12-15 | [Twenty Thousand Leagues under the Sea — Chapter I: A Shifting Reef](articles/2026-12-15-20000-leagues-ch1.md) | 小说 · Novel / Science Fiction · Undersea Adventure (Public Domain) |
 | 2026-12-14 | [Don Quixote — Chapter I (Opening): The Gentleman of La Mancha](articles/2026-12-14-don-quixote-ch1.md) | 小说 · Novel / Spanish Classic · Satire · The First Modern Novel (Public Domain) |
 | 2026-12-13 | [Anna Karenina — Chapter 1 (Opening): Happy Families Are All Alike](articles/2026-12-13-anna-karenina-ch1.md) | 小说 · Novel / Russian Classic · Psychological Realism (Public Domain) |

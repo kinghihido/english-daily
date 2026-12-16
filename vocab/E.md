@@ -71,3 +71,8 @@
 | expedient | /ɪkˈspiːdiənt/ | n. | 权宜之计，有效办法 | Another excellent expedient is to send colonies | the-prince-ch1-3 (2026-12-04) |
 | enchantment | /ɪnˈtʃɑːntmənt/ | n. | 魔法，魅力 | full of enchantments, quarrels, battles, challenges | don-quixote-ch1 (2026-12-14) |
 | eruption | /ɪˈrʌpʃn/ | n. | 喷发；爆发 | submitted to the intermittent eruption of a geyser | 20000-leagues-ch1 (2026-12-15) |
+| entreaty | /ɪˈtriːti/ | n. | 恳求，祈求 | against all the entreaties and persuasions of my mother | robinson-crusoe-ch1 (2026-12-16) |
+| expostulate | /ɪkˈspɒstʃuleɪt/ | v. | 规劝，抗辩，劝诫 | expostulated very warmly with me upon this subject | robinson-crusoe-ch1 (2026-12-16) |
+| enterprise | /ˈentəpraɪz/ | n. | 事业，企业；进取心 | to rise by enterprise, and make themselves famous | robinson-crusoe-ch1 (2026-12-16) |
+| extreme | /ɪkˈstriːm/ | n./adj. | 极端（的事物）；极度的 | wished they had been placed in the middle of the two extremes | robinson-crusoe-ch1 (2026-12-16) |
+| elopement | /ɪˈləʊpmənt/ | n. | 私奔，出走 | without any purpose of making an elopement at that time | robinson-crusoe-ch1 (2026-12-16) |

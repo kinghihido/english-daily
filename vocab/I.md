@@ -92,3 +92,5 @@
 | ichthyologist | /ˌɪkθiˈɒlədʒɪst/ | n. | 鱼类学家 | all dimensions admitted by the ichthyologists of the day | 20000-leagues-ch1 (2026-12-15) |
 | intermittent | /ˌɪntəˈmɪtnt/ | adj. | 间歇的，断断续续的 | the intermittent eruption of a geyser | 20000-leagues-ch1 (2026-12-15) |
 | inexhaustible | /ˌɪɡzˈhɔːstəbl/ | adj. | 无穷无尽的，用之不竭的 | replied keenly and with inexhaustible zest | 20000-leagues-ch1 (2026-12-15) |
+| insufficient | /ˌɪnsəˈfɪʃnt/ | adj. | 不足的，不够的 | mean or insufficient diet on the other hand | robinson-crusoe-ch1 (2026-12-16) |
+| importunity | /ˌɪmpɔːˈtjuːnəti/ | n. | 纠缠，强求，一再请求 | to prevent any of my father's further importunities | robinson-crusoe-ch1 (2026-12-16) |

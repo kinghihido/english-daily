@@ -81,3 +81,6 @@
 | doublet | /ˈdʌblət/ | n. | 男式紧身上衣（旧式） | The rest of it went in a doublet of fine cloth | don-quixote-ch1 (2026-12-14) |
 | disconcert | /ˌdɪskənˈsɜːt/ | v. | 使窘迫，使慌乱 | disconcerted him somewhat | don-quixote-ch1 (2026-12-14) |
 | delirious | /dɪˈlɪriəs/ | adj. | 神志不清的；狂热的 | lucubrations of delirious sailors | 20000-leagues-ch1 (2026-12-15) |
+| desperate | /ˈdespərət/ | adj. | 绝望的；铤而走险的；极度渴望的 | it was men of desperate fortunes on one hand | robinson-crusoe-ch1 (2026-12-16) |
+| diversion | /daɪˈvɜːʃn/ | n. | 消遣，娱乐；转移 | all agreeable diversions, and all desirable pleasures | robinson-crusoe-ch1 (2026-12-16) |
+| destruction | /dɪˈstrʌkʃn/ | n. | 毁灭，破坏 | she would not have so much hand in my destruction | robinson-crusoe-ch1 (2026-12-16) |

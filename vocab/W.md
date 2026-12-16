@@ -34,3 +34,4 @@
 | worm | /wɜːm/ | v. | 费力探出，慢慢弄清 | striving to understand them and worm the meaning out of them | don-quixote-ch1 (2026-12-14) |
 | whit | /wɪt/ | n. | 一点点，丝毫（常用于否定） | he was not a whit behind him | don-quixote-ch1 (2026-12-14) |
 | wooing | /ˈwuːɪŋ/ | n. | 求爱，追求 | wounds, wooings, loves, agonies | don-quixote-ch1 (2026-12-14) |
+| wretch | /retʃ/ | n. | 可怜人，苦命人；恶棍 | he will be the most miserable wretch that ever was born | robinson-crusoe-ch1 (2026-12-16) |

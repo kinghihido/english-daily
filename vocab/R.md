@@ -68,3 +68,6 @@
 | rustle | /ˈrʌsl/ | n. | 沙沙声，窸窣声 | hearing the rustle of a woman's dress at the door | anna-karenina-ch1 (2026-12-13) |
 | renown | /rɪˈnaʊn/ | n. | 名望，声望 | he was to reap eternal renown and fame | don-quixote-ch1 (2026-12-14) |
 | resuscitate | /rɪˈsʌsɪteɪt/ | v. | 使复活，使苏醒；重新唤起 | The legends of ancient times were even resuscitated | 20000-leagues-ch1 (2026-12-15) |
+| regiment | /ˈredʒɪmənt/ | n. | （军）团 | an English regiment of foot in Flanders | robinson-crusoe-ch1 (2026-12-16) |
+| rambling | /ˈræmblɪŋ/ | adj. | 漫无边际的，东拉西扯的；（思想）游移的 | my head began to be filled very early with rambling thoughts | robinson-crusoe-ch1 (2026-12-16) |
+| ruin | /ˈruːɪn/ | v./n. | 毁坏，毁灭；废墟 | if I would ruin myself, there was no help for me | robinson-crusoe-ch1 (2026-12-16) |

@@ -61,3 +61,4 @@
 | finikin | /ˈfɪnɪkɪn/ | adj. | 过分讲究的，爱挑剔的 | was no finikin knight, nor lachrymose like his brother | don-quixote-ch1 (2026-12-14) |
 | forthwith | /ˌfɔːθˈwɪθ/ | adv. | 立刻，即刻 | he set himself forthwith to put his scheme into execution | don-quixote-ch1 (2026-12-14) |
 | frigate | /ˈfrɪɡət/ | n. | 护卫舰，巡防舰 | a procès verbal directed by the officers of the French frigate Normandie | 20000-leagues-ch1 (2026-12-15) |
+| frightful | /ˈfraɪtfl/ | adj. | 可怕的，惊人的 | the wind began to blow and the sea to rise in a most frightful manner | robinson-crusoe-ch1 (2026-12-16) |

@@ -32,3 +32,6 @@
 | vigorously | /ˈvɪɡərəsli/ | adv. | 用力地，精神饱满地 | he vigorously embraced the pillow on the other side | anna-karenina-ch1 (2026-12-13) |
 | veracious | /vəˈreɪʃəs/ | adj. | 真实的，确实的 | the authors of this veracious history | don-quixote-ch1 (2026-12-14) |
 | velocity | /vəˈlɒsəti/ | n. | 速度，速率 | transport itself from one place to another with surprising velocity | 20000-leagues-ch1 (2026-12-15) |
+| viz | /vɪz/ | adv. | 即，也就是（viz. 即 videlicet 之缩写） | by this one thing—viz. that this was the state of life | robinson-crusoe-ch1 (2026-12-16) |
+| vicissitude | /vɪˈsɪsɪtjuːd/ | n. | 变迁，世事沧桑 | was not exposed to so many vicissitudes as the higher | robinson-crusoe-ch1 (2026-12-16) |
+| vicious | /ˈvɪʃəs/ | adj. | 邪恶的；恶性的；恶劣的 | as those were who, by vicious living, luxury | robinson-crusoe-ch1 (2026-12-16) |

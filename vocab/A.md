@@ -88,3 +88,5 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | artifice | /ˈɑːtɪfɪs/ | n. | 巧计，伎俩 | availing himself of the artifice of Hercules | don-quixote-ch1 (2026-12-14) |
 | affable | /ˈæfəbl/ | adj. | 和蔼可亲的，友善的 | he alone was affable and well-bred | don-quixote-ch1 (2026-12-14) |
 | abyss | /əˈbɪs/ | n. | 深渊，无底洞 | hurry it into the abyss of the ocean | 20000-leagues-ch1 (2026-12-15) |
+| aspiring | /əˈspaɪərɪŋ/ | adj. | 有抱负的，渴望成功的 | or of aspiring, superior fortunes on the other | robinson-crusoe-ch1 (2026-12-16) |
+| allurement | /əˈljʊəmənt/ | n. | 诱惑，诱惑物 | with the common allurement of seafaring men | robinson-crusoe-ch1 (2026-12-16) |

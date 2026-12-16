@@ -121,3 +121,7 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | caricature | /ˌkærɪkəˈtʃʊə(r)/ | n. | 漫画；讽刺画；滑稽模仿 | There appeared in the papers caricatures of every gigantic creature | 20000-leagues-ch1 (2026-12-15) |
 | controversy | /ˈkɒntrəvɜːsi/ | n. | 争论，论战 | the interminable controversy between the credulous and the incredulous | 20000-leagues-ch1 (2026-12-15) |
 | compartment | /kəmˈpɑːtmənt/ | n. | 隔舱，隔间 | divided into seven compartments by strong partitions | 20000-leagues-ch1 (2026-12-15) |
+| corruption | /kəˈrʌpʃn/ | n. | 讹变，讹误；（语言）变形 | by the usual corruption of words in England | robinson-crusoe-ch1 (2026-12-16) |
+| competent | /ˈkɒmpɪtənt/ | adj. | 足够的，胜任的；合格的 | had given me a competent share of learning | robinson-crusoe-ch1 (2026-12-16) |
+| counsel | /ˈkaʊnsl/ | n./v. | 忠告，劝诫；建议 | gave me serious and excellent counsel against what he foresaw | robinson-crusoe-ch1 (2026-12-16) |
+| chamber | /ˈtʃeɪmbə(r)/ | n. | 房间，寝室；（议）院 | He called me one morning into his chamber | robinson-crusoe-ch1 (2026-12-16) |

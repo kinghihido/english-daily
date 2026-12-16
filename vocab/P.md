@@ -104,3 +104,5 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | parody | /ˈpærədi/ | v./n. | 戏仿，拙劣模仿 | These satirical writers parodied a remark of Linnæus | 20000-leagues-ch1 (2026-12-15) |
 | prodigious | /prəˈdɪdʒəs/ | adj. | 巨大的；惊人的 | after having been driven with prodigious strength | 20000-leagues-ch1 (2026-12-15) |
 | peremptorily | /pəˈremptərəli/ | adv. | 断然地，不容置疑地 | The public demanded peremptorily that the seas should be relieved | 20000-leagues-ch1 (2026-12-15) |
+| precipitate | /prɪˈsɪpɪteɪt/ | v./adj. | 使仓促发生；仓促的 | nor to precipitate myself into miseries | robinson-crusoe-ch1 (2026-12-16) |
+| passion | /ˈpæʃn/ | n. | 强烈情感；激情；盛怒 | This put my mother into a great passion | robinson-crusoe-ch1 (2026-12-16) |

@@ -16,3 +16,4 @@
 | nailer | /ˈneɪlə(r)/ | n. | 制钉匠 | whose sole or principal business has not been that of a nailer | wealth-of-nations-ch1 (2026-12-02) |
 | novelty | /ˈnɒvlti/ | n. | 新奇事物，新鲜事 | That is a novelty. | the-republic-book1 (2026-12-03) |
 | nautical | /ˈnɔːtɪkl/ | adj. | 航海的，海上的 | separated by a distance of more than seven hundred nautical leagues | 20000-leagues-ch1 (2026-12-15) |
+| necessary | /ˈnesəsri/ | n./adj. | 必需品；必要的 | by hard labour, want of necessaries | robinson-crusoe-ch1 (2026-12-16) |

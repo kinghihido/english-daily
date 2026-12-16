@@ -32,3 +32,4 @@
 | unmolested | /ˌʌnməˈlestɪd/ | adj. | 未受骚扰的 | All others being left unmolested | the-prince-ch1-3 (2026-12-04) |
 | unfaithful | /ʌnˈfeɪθfl/ | adj. | 不忠的，有外遇的 | suspected him of being unfaithful to her | anna-karenina-ch1 (2026-12-13) |
 | undeniable | /ˌʌndɪˈnaɪəbl/ | adj. | 不可否认的，确凿的 | that it did exist was an undeniable fact | 20000-leagues-ch1 (2026-12-15) |
+| undertaking | /ˌʌndəˈteɪkɪŋ/ | n. | 事业，任务；承诺 | famous in undertakings of a nature out of the common road | robinson-crusoe-ch1 (2026-12-16) |
