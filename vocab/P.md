@@ -106,3 +106,9 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | peremptorily | /pəˈremptərəli/ | adv. | 断然地，不容置疑地 | The public demanded peremptorily that the seas should be relieved | 20000-leagues-ch1 (2026-12-15) |
 | precipitate | /prɪˈsɪpɪteɪt/ | v./adj. | 使仓促发生；仓促的 | nor to precipitate myself into miseries | robinson-crusoe-ch1 (2026-12-16) |
 | passion | /ˈpæʃn/ | n. | 强烈情感；激情；盛怒 | This put my mother into a great passion | robinson-crusoe-ch1 (2026-12-16) |
+| proceedings | /prəˈsiːdɪŋz/ | n. | （活动等）进程，所做的事 | by coming to see what are our proceedings here | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| preserve | /prɪˈzɜːv/ | v. | 保存，保藏；保护 | It shews you how well candles may be preserved | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| pulverise | /ˈpʌlvəraɪz/ | v. | 碾成粉末，粉碎 | you may almost scrape off and pulverise the drops which fall from it | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| paraffin | /ˈpærəfɪn/ | n. | 石蜡 | In the same way are made these candles of stearin and of paraffin | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| plaited | /ˈplætɪd/ | adj. | 编织的，搓成的 | Here is one—a plaited wick, which does not require snuffing | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| peg | /peɡ/ | n./v. | 木钉，栓；用钉固定 | where it is pegged in—the little peg holding the cotton tight | chemical-history-of-a-candle-lecture1 (2026-12-17) |

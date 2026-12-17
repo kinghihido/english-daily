@@ -37,3 +37,4 @@
 | gleam | /ɡliːm/ | n. | 微光，一线光 | noticing a gleam of light peeping in | anna-karenina-ch1 (2026-12-13) |
 | geyser | /ˈɡaɪzə(r)/ | n. | 间歇泉 | the intermittent eruption of a geyser | 20000-leagues-ch1 (2026-12-15) |
 | gout | /ɡaʊt/ | n. | 痛风 | where he was confined by the gout | robinson-crusoe-ch1 (2026-12-16) |
+| greasy | /ˈɡriːsi/ | adj. | 油腻的，油脂的 | is not now a greasy thing like an ordinary tallow candle | chemical-history-of-a-candle-lecture1 (2026-12-17) |

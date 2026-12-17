@@ -33,3 +33,4 @@
 | unfaithful | /ʌnˈfeɪθfl/ | adj. | 不忠的，有外遇的 | suspected him of being unfaithful to her | anna-karenina-ch1 (2026-12-13) |
 | undeniable | /ˌʌndɪˈnaɪəbl/ | adj. | 不可否认的，确凿的 | that it did exist was an undeniable fact | 20000-leagues-ch1 (2026-12-15) |
 | undertaking | /ˌʌndəˈteɪkɪŋ/ | n. | 事业，任务；承诺 | famous in undertakings of a nature out of the common road | robinson-crusoe-ch1 (2026-12-16) |
+| utility | /juːˈtɪləti/ | n. | 实用，效用 | we are obliged to sacrifice a little in utility | chemical-history-of-a-candle-lecture1 (2026-12-17) |

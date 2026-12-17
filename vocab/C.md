@@ -125,3 +125,4 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | competent | /ˈkɒmpɪtənt/ | adj. | 足够的，胜任的；合格的 | had given me a competent share of learning | robinson-crusoe-ch1 (2026-12-16) |
 | counsel | /ˈkaʊnsl/ | n./v. | 忠告，劝诫；建议 | gave me serious and excellent counsel against what he foresaw | robinson-crusoe-ch1 (2026-12-16) |
 | chamber | /ˈtʃeɪmbə(r)/ | n. | 房间，寝室；（议）院 | He called me one morning into his chamber | robinson-crusoe-ch1 (2026-12-16) |
+| cast | /kɑːst/ | v./n. | 浇铸，铸造；投掷 | Candles cannot always be cast. | chemical-history-of-a-candle-lecture1 (2026-12-17) |

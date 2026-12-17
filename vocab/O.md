@@ -27,3 +27,4 @@
 | offering | /ˈɒfərɪŋ/ | n. | 祭品，供品 | offerings due to the gods | the-republic-book1 (2026-12-03) |
 | onslaught | /ˈɒnsnlɔːt/ | n. | 猛攻，突击 | overthrow him in one onslaught | don-quixote-ch1 (2026-12-14) |
 | obstinate | /ˈɒbstɪnət/ | adj. | 固执的，顽固的 | I continued obstinately deaf to all proposals | robinson-crusoe-ch1 (2026-12-16) |
+| ornament | /ˈɔːnəmənt/ | v./n. | 装饰，点缀；装饰品 | which are ornamented with designs upon them | chemical-history-of-a-candle-lecture1 (2026-12-17) |

@@ -123,3 +123,9 @@
 | savant | /ˈsævənt/ | n. | 学者，专家（尤指科学界） | in the societies of savants and the scientific journals | 20000-leagues-ch1 (2026-12-15) |
 | satirical | /səˈtɪrɪkl/ | adj. | 讽刺的，挖苦的 | an article in a well-known satirical journal | 20000-leagues-ch1 (2026-12-15) |
 | starboard | /ˈstɑːbəd/ | n./adj. | 右舷（的） | struck on her starboard quarter a rock | 20000-leagues-ch1 (2026-12-15) |
+| splinter | /ˈsplɪntə(r)/ | n./v. | 细条，木刺；裂成碎片 | they make splinters of it, and torches | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| suet | /ˈsuːɪt/ | n. | （牛、羊的）板油 | And, first, there is the suet—the fat of the ox | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| soil | /sɔɪl/ | v. | 弄脏，玷污 | without soiling anything | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| snuff | /snʌf/ | v./n. | 剪烛花，掐灭（烛火） | a plaited wick, which does not require snuffing | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| shrink | /ʃrɪŋk/ | v. | 收缩，缩小；退缩 | what with their form and their own shrinking, they only need a little shaking | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| specimen | /ˈspesɪmən/ | n. | 样品，标本 | I shew you these specimens sent to me from kind friends on all sides | chemical-history-of-a-candle-lecture1 (2026-12-17) |

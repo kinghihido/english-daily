@@ -84,3 +84,5 @@
 | desperate | /ˈdespərət/ | adj. | 绝望的；铤而走险的；极度渴望的 | it was men of desperate fortunes on one hand | robinson-crusoe-ch1 (2026-12-16) |
 | diversion | /daɪˈvɜːʃn/ | n. | 消遣，娱乐；转移 | all agreeable diversions, and all desirable pleasures | robinson-crusoe-ch1 (2026-12-16) |
 | destruction | /dɪˈstrʌkʃn/ | n. | 毁灭，破坏 | she would not have so much hand in my destruction | robinson-crusoe-ch1 (2026-12-16) |
+| deter | /dɪˈtɜː(r)/ | v. | 阻止，使打消念头 | yet that shall not deter me from speaking in the same familiar way | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| decompose | /ˌdiːkəmˈpəʊz/ | v. | 分解；使腐烂 | and then the soap is decomposed by sulphuric acid | chemical-history-of-a-candle-lecture1 (2026-12-17) |

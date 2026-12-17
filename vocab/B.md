@@ -61,3 +61,6 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | blemish | /ˈblemɪʃ/ | n. | 瑕疵，缺点 | more blemishes than the steed of Gonela | don-quixote-ch1 (2026-12-14) |
 | befall | /bɪˈfɔːl/ | v. | 降临，发生于（多指坏事） | tending directly to the life of misery which was to befall me | robinson-crusoe-ch1 (2026-12-16) |
 | blessing | /ˈblesɪŋ/ | n. | 福气，恩赐；祝福 | were the blessings attending the middle station of life | robinson-crusoe-ch1 (2026-12-16) |
+| bog | /bɒɡ/ | n. | 沼泽，泥炭沼 | taken out of some of the bogs in Ireland | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| beforehand | /bɪˈfɔːhænd/ | adv. | 预先，事先 | how things turn up which one would not expect beforehand | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| bouquet | /buˈkeɪ/ | n. | 花束；芳香 | and a bouquet of flowers beneath | chemical-history-of-a-candle-lecture1 (2026-12-17) |

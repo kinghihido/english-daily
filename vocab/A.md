@@ -90,3 +90,6 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | abyss | /əˈbɪs/ | n. | 深渊，无底洞 | hurry it into the abyss of the ocean | 20000-leagues-ch1 (2026-12-15) |
 | aspiring | /əˈspaɪərɪŋ/ | adj. | 有抱负的，渴望成功的 | or of aspiring, superior fortunes on the other | robinson-crusoe-ch1 (2026-12-16) |
 | allurement | /əˈljʊəmənt/ | n. | 诱惑，诱惑物 | with the common allurement of seafaring men | robinson-crusoe-ch1 (2026-12-16) |
+| abundant | /əˈbʌndənt/ | adj. | 丰富的，大量的 | so abundant is the interest that attaches itself to the subject | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| accumulation | /əˌkjuːmjəˈleɪʃn/ | n. | 堆积，累积；堆积物 | until there is an accumulation of tallow round the cotton | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| aperture | /ˈæpətʃə(r)/ | n. | 孔，开口 | stopping the aperture, so that nothing fluid shall run out | chemical-history-of-a-candle-lecture1 (2026-12-17) |

@@ -52,3 +52,5 @@
 | tentacle | /ˈtentəkl/ | n. | 触手，触须 | the immense kraken whose tentacles could entangle a ship | 20000-leagues-ch1 (2026-12-15) |
 | testimony | /ˈtestɪməni/ | n. | 证词，证明；见证 | the wise man gave his testimony to this | robinson-crusoe-ch1 (2026-12-16) |
 | temperance | /ˈtempərəns/ | n. | 节制，克己；适度 | that temperance, moderation, quietness, health | robinson-crusoe-ch1 (2026-12-16) |
+| timber | /ˈtɪmbə(r)/ | n. | 木材，木料 | I have here some bits of timber, branches of trees | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| tumble | /ˈtʌmbl/ | v. | 掉落，翻滚；暴跌 | you have only to upset them, when out they tumble | chemical-history-of-a-candle-lecture1 (2026-12-17) |

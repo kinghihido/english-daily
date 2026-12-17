@@ -35,3 +35,4 @@
 | viz | /vɪz/ | adv. | 即，也就是（viz. 即 videlicet 之缩写） | by this one thing—viz. that this was the state of life | robinson-crusoe-ch1 (2026-12-16) |
 | vicissitude | /vɪˈsɪsɪtjuːd/ | n. | 变迁，世事沧桑 | was not exposed to so many vicissitudes as the higher | robinson-crusoe-ch1 (2026-12-16) |
 | vicious | /ˈvɪʃəs/ | adj. | 邪恶的；恶性的；恶劣的 | as those were who, by vicious living, luxury | robinson-crusoe-ch1 (2026-12-16) |
+| vessel | /ˈvesl/ | n. | 容器，器皿；船 | a solid substance with no vessel to contain it | chemical-history-of-a-candle-lecture1 (2026-12-17) |

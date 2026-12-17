@@ -76,3 +76,6 @@
 | enterprise | /ˈentəpraɪz/ | n. | 事业，企业；进取心 | to rise by enterprise, and make themselves famous | robinson-crusoe-ch1 (2026-12-16) |
 | extreme | /ɪkˈstriːm/ | n./adj. | 极端（的事物）；极度的 | wished they had been placed in the middle of the two extremes | robinson-crusoe-ch1 (2026-12-16) |
 | elopement | /ɪˈləʊpmənt/ | n. | 私奔，出走 | without any purpose of making an elopement at that time | robinson-crusoe-ch1 (2026-12-16) |
+| esteem | /ɪˈstiːm/ | v./n. | 尊重，看重；敬重 | to those whom I esteem nearest to me on this occasion | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| excess | /ɪkˈses/ | n./adj. | 过量，多余；额外的 | the excess of tallow is poured off at one corner | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| extinguish | /ɪkˈstɪŋɡwɪʃ/ | v. | 熄灭，扑灭 | it gets extinguished, but it goes on burning in the part above | chemical-history-of-a-candle-lecture1 (2026-12-17) |

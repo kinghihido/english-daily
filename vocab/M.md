@@ -47,3 +47,5 @@
 | morion | /ˈmɒriən/ | n. | 无檐盔（一种开口头盔） | nothing but a simple morion | don-quixote-ch1 (2026-12-14) |
 | maritime | /ˈmærɪtaɪm/ | adj. | 海的，海上的；航海的 | rumours which agitated the maritime population | 20000-leagues-ch1 (2026-12-15) |
 | moderation | /ˌmɒdəˈreɪʃn/ | n. | 适度，节制 | temperance, moderation, quietness, health | robinson-crusoe-ch1 (2026-12-16) |
+| manufacture | /ˌmænjuˈfæktʃə(r)/ | n./v. | 制造，制造业 | We must not, however, take up more time about the mere manufacture | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| mould | /məʊld/ | n./v. | 模子；模制，塑造 | Here is a frame, with a number of moulds fastened in it | chemical-history-of-a-candle-lecture1 (2026-12-17) |
