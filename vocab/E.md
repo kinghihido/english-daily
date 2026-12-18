@@ -79,3 +79,6 @@
 | esteem | /ɪˈstiːm/ | v./n. | 尊重，看重；敬重 | to those whom I esteem nearest to me on this occasion | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | excess | /ɪkˈses/ | n./adj. | 过量，多余；额外的 | the excess of tallow is poured off at one corner | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | extinguish | /ɪkˈstɪŋɡwɪʃ/ | v. | 熄灭，扑灭 | it gets extinguished, but it goes on burning in the part above | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| estuary | /ˈestʃuəri/ | n. | 河口，入海口 | his work was not out there in the luminous estuary | heart-of-darkness-ch1 (2026-12-18) |
+| exquisite | /ɪkˈskwɪzɪt/ | adj. | 极美的，精致的 | a serenity of still and exquisite brilliance | heart-of-darkness-ch1 (2026-12-18) |
+| evoke | /ɪˈvəʊk/ | v. | 唤起，引起（回忆、情感） | than to evoke the great spirit of the past upon the lower reaches of the Thames | heart-of-darkness-ch1 (2026-12-18) |

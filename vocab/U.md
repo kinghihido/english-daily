@@ -34,3 +34,5 @@
 | undeniable | /ˌʌndɪˈnaɪəbl/ | adj. | 不可否认的，确凿的 | that it did exist was an undeniable fact | 20000-leagues-ch1 (2026-12-15) |
 | undertaking | /ˌʌndəˈteɪkɪŋ/ | n. | 事业，任务；承诺 | famous in undertakings of a nature out of the common road | robinson-crusoe-ch1 (2026-12-16) |
 | utility | /juːˈtɪləti/ | n. | 实用，效用 | we are obliged to sacrifice a little in utility | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| unruffled | /ʌnˈrʌfld/ | adj. | 平静如镜的；不慌不乱的 | The old river in its broad reach rested unruffled at the decline of day | heart-of-darkness-ch1 (2026-12-18) |
+| unselfish | /ʌnˈselfɪʃ/ | adj. | 无私的，不自私的 | and an unselfish belief in the idea | heart-of-darkness-ch1 (2026-12-18) |

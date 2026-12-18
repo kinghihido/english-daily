@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-18 | [Heart of Darkness — Chapter I (Opening): The Dark Places of the Earth](articles/2026-12-18-heart-of-darkness-ch1.md) | 小说 · Novel / Modernist Frame Narrative · Colonial Critique (Public Domain) |
 | 2026-12-17 | [The Chemical History of a Candle — Lecture I: The Flame (Opening)](articles/2026-12-17-chemical-history-of-a-candle-lecture1.md) | 科普 · Science Lecture / Popular Science · Chemistry (Public Domain) |
 | 2026-12-16 | [Robinson Crusoe — Chapter I: Start in Life (Opening)](articles/2026-12-16-robinson-crusoe-ch1.md) | 小说 · Novel / Adventure · Castaway · First English Novel (Public Domain) |
 | 2026-12-15 | [Twenty Thousand Leagues under the Sea — Chapter I: A Shifting Reef](articles/2026-12-15-20000-leagues-ch1.md) | 小说 · Novel / Science Fiction · Undersea Adventure (Public Domain) |

@@ -41,3 +41,5 @@
 | lieutenant-colonel | /ˌleftˈtenənt ˈkɜːnl/ | n. | 陆军中校 | one of whom was lieutenant-colonel to an English regiment of foot | robinson-crusoe-ch1 (2026-12-16) |
 | lament | /ləˈment/ | v./n. | 哀叹，悲悼；挽歌 | kings have frequently lamented the miserable consequence | robinson-crusoe-ch1 (2026-12-16) |
 | luxury | /ˈlʌkʃəri/ | n. | 奢侈品，奢华 | for there is such a thing as luxury in candles | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| luminous | /ˈluːmɪnəs/ | adj. | 发亮的，明亮的 | in the luminous space the tanned sails of the barges | heart-of-darkness-ch1 (2026-12-18) |
+| lurid | /ˈlʊərɪd/ | adj. | 火红的，怵目惊心的 | a lurid glare under the stars | heart-of-darkness-ch1 (2026-12-18) |

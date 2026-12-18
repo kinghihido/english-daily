@@ -93,3 +93,5 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | abundant | /əˈbʌndənt/ | adj. | 丰富的，大量的 | so abundant is the interest that attaches itself to the subject | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | accumulation | /əˌkjuːmjəˈleɪʃn/ | n. | 堆积，累积；堆积物 | until there is an accumulation of tallow round the cotton | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | aperture | /ˈæpətʃə(r)/ | n. | 孔，开口 | stopping the aperture, so that nothing fluid shall run out | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| abiding | /əˈbaɪdɪŋ/ | adj. | 持久的，长存的 | in the august light of abiding memories | heart-of-darkness-ch1 (2026-12-18) |
+| aggravated | /ˈæɡrəveɪtɪd/ | adj. | 加重的，加剧的（此处：大规模升级的） | It was just robbery with violence, aggravated murder on a great scale | heart-of-darkness-ch1 (2026-12-18) |

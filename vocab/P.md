@@ -112,3 +112,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | paraffin | /ˈpærəfɪn/ | n. | 石蜡 | In the same way are made these candles of stearin and of paraffin | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | plaited | /ˈplætɪd/ | adj. | 编织的，搓成的 | Here is one—a plaited wick, which does not require snuffing | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | peg | /peɡ/ | n./v. | 木钉，栓；用钉固定 | where it is pegged in—the little peg holding the cotton tight | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| personified | /pəˈsɒnɪfaɪd/ | adj. | 是……的化身，体现……的 | He resembled a pilot, which to a seaman is trustworthiness personified | heart-of-darkness-ch1 (2026-12-18) |
+| placid | /ˈplæsɪd/ | adj. | 平静的，淡然的 | fit for nothing but placid staring | heart-of-darkness-ch1 (2026-12-18) |
+| profound | /prəˈfaʊnd/ | adj. | 深沉的，深刻的 | the serenity became less brilliant but more profound | heart-of-darkness-ch1 (2026-12-18) |

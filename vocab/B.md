@@ -64,3 +64,6 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bog | /bɒɡ/ | n. | 沼泽，泥炭沼 | taken out of some of the bogs in Ireland | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | beforehand | /bɪˈfɔːhænd/ | adv. | 预先，事先 | how things turn up which one would not expect beforehand | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | bouquet | /buˈkeɪ/ | n. | 花束；芳香 | and a bouquet of flowers beneath | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| barge | /bɑːdʒ/ | n. | 驳船，平底货船 | the tanned sails of the barges drifting up with the tide | heart-of-darkness-ch1 (2026-12-18) |
+| brooding | /ˈbruːdɪŋ/ | adj. | 盘旋不散的；沉思的 | a brooding gloom in sunshine, a lurid glare under the stars | heart-of-darkness-ch1 (2026-12-18) |
+| benign | /bɪˈnaɪn/ | adj. | 和煦的；仁慈的，无害的 | the sky, without a speck, was a benign immensity of unstained light | heart-of-darkness-ch1 (2026-12-18) |

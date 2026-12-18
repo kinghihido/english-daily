@@ -3,3 +3,5 @@
 | 单词 | 音标 | 词性 | 释义 | 例句 | 出处 |
 |---|---|---|---|---|---|
 | yelp | /jelp/ | v. | （狗）吠叫，尖叫 | who yelped fearful promises at Toots and Ysabel | call-of-the-wild (2026-11-21) |
+| yawl | /jɔːl/ | n. | 小帆船，单桅快艇 | The Nellie, a cruising yawl, swung to her anchor | heart-of-darkness-ch1 (2026-12-18) |
+| yarn | /jɑːn/ | n. | （水手的）漫谈，故事，闲扯 | it had the effect of making us tolerant of each other's yarns | heart-of-darkness-ch1 (2026-12-18) |

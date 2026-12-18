@@ -129,3 +129,8 @@
 | snuff | /snʌf/ | v./n. | 剪烛花，掐灭（烛火） | a plaited wick, which does not require snuffing | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | shrink | /ʃrɪŋk/ | v. | 收缩，缩小；退缩 | what with their form and their own shrinking, they only need a little shaking | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | specimen | /ˈspesɪmən/ | n. | 样品，标本 | I shew you these specimens sent to me from kind friends on all sides | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| sprit | /sprɪt/ | n. | 斜桁，撑帆杆 | with gleams of varnished sprits | heart-of-darkness-ch1 (2026-12-18) |
+| serenity | /səˈrenəti/ | n. | 宁静，平和 | The day was ending in a serenity of still and exquisite brilliance | heart-of-darkness-ch1 (2026-12-18) |
+| somber | /ˈsɒmbə(r)/ | adj. | 阴沉的，忧郁的 | Only the gloom to the west ... became more somber every minute | heart-of-darkness-ch1 (2026-12-18) |
+| sedentary | /ˈsedntri/ | adj. | 久坐的，不流动的 | most seamen lead, if one may so express it, a sedentary life | heart-of-darkness-ch1 (2026-12-18) |
+| sentimental | /ˌsentɪˈmentl/ | adj. | 感情用事的，多愁善感的；仅是姿态的 | not a sentimental pretense but an idea | heart-of-darkness-ch1 (2026-12-18) |

@@ -9,3 +9,4 @@
 | knit | /nɪt/ | v. | 皱（眉）；编织 | he knitted his brows | anna-karenina-ch1 (2026-12-13) |
 | knight-errant | /ˌnaɪt ˈerənt/ | n. | 游侠骑士 | that he should make a knight-errant of himself | don-quixote-ch1 (2026-12-14) |
 | keel | /kiːl/ | n. | 龙骨（船底主梁） | it was found that part of her keel was broken | 20000-leagues-ch1 (2026-12-15) |
+| kernel | /ˈkɜːnl/ | n. | 果仁；（事物的）核心 | the meaning of an episode was not inside like a kernel but outside | heart-of-darkness-ch1 (2026-12-18) |

@@ -71,3 +71,5 @@
 | regiment | /ˈredʒɪmənt/ | n. | （军）团 | an English regiment of foot in Flanders | robinson-crusoe-ch1 (2026-12-16) |
 | rambling | /ˈræmblɪŋ/ | adj. | 漫无边际的，东拉西扯的；（思想）游移的 | my head began to be filled very early with rambling thoughts | robinson-crusoe-ch1 (2026-12-16) |
 | ruin | /ˈruːɪn/ | v./n. | 毁坏，毁灭；废墟 | if I would ruin myself, there was no help for me | robinson-crusoe-ch1 (2026-12-16) |
+| reverence | /ˈrevərəns/ | n. | 崇敬，敬畏 | who has, as the phrase goes, followed the sea with reverence and affection | heart-of-darkness-ch1 (2026-12-18) |
+| redeem | /rɪˈdiːm/ | v. | 弥补，救赎，挽回 | What redeems it is the idea only | heart-of-darkness-ch1 (2026-12-18) |

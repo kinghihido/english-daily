@@ -54,3 +54,5 @@
 | temperance | /ˈtempərəns/ | n. | 节制，克己；适度 | that temperance, moderation, quietness, health | robinson-crusoe-ch1 (2026-12-16) |
 | timber | /ˈtɪmbə(r)/ | n. | 木材，木料 | I have here some bits of timber, branches of trees | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | tumble | /ˈtʌmbl/ | v. | 掉落，翻滚；暴跌 | you have only to upset them, when out they tumble | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| tanned | /tænd/ | adj. | 晒成褐色的；鞣过的 | the tanned sails of the barges drifting up with the tide | heart-of-darkness-ch1 (2026-12-18) |
+| trireme | /ˈtraɪriːm/ | n. | 三层桨战船（古希腊罗马） | a commander of a fine--what d'ye call 'em?--trireme in the Mediterranean | heart-of-darkness-ch1 (2026-12-18) |

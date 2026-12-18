@@ -49,3 +49,5 @@
 | moderation | /ˌmɒdəˈreɪʃn/ | n. | 适度，节制 | temperance, moderation, quietness, health | robinson-crusoe-ch1 (2026-12-16) |
 | manufacture | /ˌmænjuˈfæktʃə(r)/ | n./v. | 制造，制造业 | We must not, however, take up more time about the mere manufacture | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | mould | /məʊld/ | n./v. | 模子；模制，塑造 | Here is a frame, with a number of moulds fastened in it | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| mournful | /ˈmɔːnfl/ | adj. | 哀伤的，阴郁的 | seemed condensed into a mournful gloom | heart-of-darkness-ch1 (2026-12-18) |
+| meditative | /ˈmedɪtətɪv/ | adj. | 沉思的，若有所思的 | We felt meditative, and fit for nothing but placid staring | heart-of-darkness-ch1 (2026-12-18) |

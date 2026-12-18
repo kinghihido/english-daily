@@ -96,3 +96,8 @@
 | importunity | /ˌɪmpɔːˈtjuːnəti/ | n. | 纠缠，强求，一再请求 | to prevent any of my father's further importunities | robinson-crusoe-ch1 (2026-12-16) |
 | illustration | /ˌɪləˈstreɪʃn/ | n. | 例证，说明；插图 | one of the most beautiful illustrations of the general nature of a candle | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | impurity | /ɪmˈpjʊərəti/ | n. | 杂质，不纯 | how beautifully the impurities are carried out by the oily part | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| imperceptible | /ˌɪmpəˈseptəbl/ | adj. | 觉察不到的，极其细微的 | in its curved and imperceptible fall, the sun sank low | heart-of-darkness-ch1 (2026-12-18) |
+| interloper | /ˈɪntələʊpə(r)/ | n. | 闯入者，擅自进入者 | captains, admirals, the dark interlopers of the Eastern trade | heart-of-darkness-ch1 (2026-12-18) |
+| inscrutable | /ɪnˈskruːtəbl/ | adj. | 高深莫测的，不可理解的 | the mistress of his existence and as inscrutable as Destiny | heart-of-darkness-ch1 (2026-12-18) |
+| initiation | /ɪˌnɪʃiˈeɪʃn/ | n. | 入门，入会；传授奥秘 | There's no initiation either into such mysteries | heart-of-darkness-ch1 (2026-12-18) |
+| incomprehensible | /ˌɪnkəmˈprihensəbl/ | adj. | 无法理解的，不可思议的 | He has to live in the midst of the incomprehensible | heart-of-darkness-ch1 (2026-12-18) |

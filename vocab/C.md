@@ -126,3 +126,4 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | counsel | /ˈkaʊnsl/ | n./v. | 忠告，劝诫；建议 | gave me serious and excellent counsel against what he foresaw | robinson-crusoe-ch1 (2026-12-16) |
 | chamber | /ˈtʃeɪmbə(r)/ | n. | 房间，寝室；（议）院 | He called me one morning into his chamber | robinson-crusoe-ch1 (2026-12-16) |
 | cast | /kɑːst/ | v./n. | 浇铸，铸造；投掷 | Candles cannot always be cast. | chemical-history-of-a-candle-lecture1 (2026-12-17) |
+| cushion | /ˈkʊʃn/ | n. | 垫子，靠垫 | the only cushion on deck, and was lying on the only rug | heart-of-darkness-ch1 (2026-12-18) |
