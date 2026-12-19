@@ -82,3 +82,4 @@
 | estuary | /ˈestʃuəri/ | n. | 河口，入海口 | his work was not out there in the luminous estuary | heart-of-darkness-ch1 (2026-12-18) |
 | exquisite | /ɪkˈskwɪzɪt/ | adj. | 极美的，精致的 | a serenity of still and exquisite brilliance | heart-of-darkness-ch1 (2026-12-18) |
 | evoke | /ɪˈvəʊk/ | v. | 唤起，引起（回忆、情感） | than to evoke the great spirit of the past upon the lower reaches of the Thames | heart-of-darkness-ch1 (2026-12-18) |
+| embassy | /ˈembəsi/ | n. | 使节，使者；使团（此处指神派去的传信使） | since we had warned him by the embassy of Hermes the keen-sighted | odyssey-book1 (2026-12-19) |

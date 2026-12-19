@@ -46,3 +46,7 @@
 | household | /ˈhaʊshəʊld/ | n. | 家庭，一家子（人） | all the members of their family and household | anna-karenina-ch1 (2026-12-13) |
 | hack | /hæk/ | n. | 驽马，老弱劣马 | to saddle the hack as well as handle the bill-hook | don-quixote-ch1 (2026-12-14) |
 | haze | /heɪz/ | n. | 薄雾，烟霭 | A haze rested on the low shores | heart-of-darkness-ch1 (2026-12-18) |
+| hecatomb | /ˈhekətuːm/ | n. | 百牲祭（古希腊向神献祭上百头牲畜的大祭） | There he looked to receive his hecatomb of bulls and rams | odyssey-book1 (2026-12-19) |
+| hapless | /ˈhæpləs/ | adj. | 不幸的，倒霉的 | my heart is rent for wise Odysseus, that hapless one | odyssey-book1 (2026-12-19) |
+| habitation | /ˌhæbɪˈteɪʃn/ | n. | 住处，居所 | a woodland isle, and therein a goddess hath her habitation | odyssey-book1 (2026-12-19) |
+| henchmen | /ˈhentʃmən/ | n. | 随从，侍从，亲信 | And of the henchmen and the ready squires, some were mixing for them wine | odyssey-book1 (2026-12-19) |

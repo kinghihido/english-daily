@@ -36,3 +36,4 @@
 | utility | /juːˈtɪləti/ | n. | 实用，效用 | we are obliged to sacrifice a little in utility | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | unruffled | /ʌnˈrʌfld/ | adj. | 平静如镜的；不慌不乱的 | The old river in its broad reach rested unruffled at the decline of day | heart-of-darkness-ch1 (2026-12-18) |
 | unselfish | /ʌnˈselfɪʃ/ | adj. | 无私的，不自私的 | and an unselfish belief in the idea | heart-of-darkness-ch1 (2026-12-18) |
+| unerring | /ʌnˈɜːrɪŋ/ | adj. | 万无一失的，准确无误的 | declare to the lady of the braided tresses our unerring counsel | odyssey-book1 (2026-12-19) |

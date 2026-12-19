@@ -134,3 +134,11 @@
 | somber | /ˈsɒmbə(r)/ | adj. | 阴沉的，忧郁的 | Only the gloom to the west ... became more somber every minute | heart-of-darkness-ch1 (2026-12-18) |
 | sedentary | /ˈsedntri/ | adj. | 久坐的，不流动的 | most seamen lead, if one may so express it, a sedentary life | heart-of-darkness-ch1 (2026-12-18) |
 | sentimental | /ˌsentɪˈmentl/ | adj. | 感情用事的，多愁善感的；仅是姿态的 | not a sentimental pretense but an idea | heart-of-darkness-ch1 (2026-12-18) |
+| sacked | /sækt/ | v. | 洗劫，劫掠（sack 的过去式/过去分词） | who wandered far and wide, after he had sacked the sacred citadel of Troy | odyssey-book1 (2026-12-19) |
+| sundered | /ˈsʌndəd/ | adj./v. | 被分开的，劈开的（sunder 的过去分词） | the Ethiopians that are sundered in twain, the uttermost of men | odyssey-book1 (2026-12-19) |
+| seagirt | /ˈsiːɡɜːt/ | adj. | 环海的，四面环海的（sea + girt） | who far from his friends this long while suffereth affliction in a seagirt isle | odyssey-book1 (2026-12-19) |
+| slaughter | /ˈslɔːtə(r)/ | v./n. | 屠杀，宰杀 | speak out to all the wooers who slaughter continually the sheep | odyssey-book1 (2026-12-19) |
+| shambling | /ˈʃæmblɪŋ/ | adj. | 蹒跚的，拖沓的 | his kine with trailing feet and shambling gait | odyssey-book1 (2026-12-19) |
+| sire | /ˈsaɪə(r)/ | n. | 父亲；陛下（对长辈/君王的尊称） | the daughter of the mighty sire | odyssey-book1 (2026-12-19) |
+| semblance | /ˈsembləns/ | n. | 外貌，伪装，假象 | in the semblance of a stranger, Mentes the captain of the Taphians | odyssey-book1 (2026-12-19) |
+| squires | /ˈskwaɪəz/ | n. | 侍从，乡绅（squire 的复数） | some were mixing for them wine and water in bowls | odyssey-book1 (2026-12-19) |

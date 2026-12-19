@@ -73,3 +73,4 @@
 | ruin | /ˈruːɪn/ | v./n. | 毁坏，毁灭；废墟 | if I would ruin myself, there was no help for me | robinson-crusoe-ch1 (2026-12-16) |
 | reverence | /ˈrevərəns/ | n. | 崇敬，敬畏 | who has, as the phrase goes, followed the sea with reverence and affection | heart-of-darkness-ch1 (2026-12-18) |
 | redeem | /rɪˈdiːm/ | v. | 弥补，救赎，挽回 | What redeems it is the idea only | heart-of-darkness-ch1 (2026-12-18) |
+| raged | /reɪdʒd/ | v. | 暴怒，肆虐（rage 的过去式） | who raged continually against godlike Odysseus | odyssey-book1 (2026-12-19) |

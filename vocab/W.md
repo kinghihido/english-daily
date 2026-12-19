@@ -35,3 +35,7 @@
 | whit | /wɪt/ | n. | 一点点，丝毫（常用于否定） | he was not a whit behind him | don-quixote-ch1 (2026-12-14) |
 | wooing | /ˈwuːɪŋ/ | n. | 求爱，追求 | wounds, wooings, loves, agonies | don-quixote-ch1 (2026-12-14) |
 | wretch | /retʃ/ | n. | 可怜人，苦命人；恶棍 | he will be the most miserable wretch that ever was born | robinson-crusoe-ch1 (2026-12-16) |
+| woo | /wuː/ | v. | 求爱，追求；试图获得 | that he should neither kill the man, nor woo his wife | odyssey-book1 (2026-12-19) |
+| wherefore | /ˈweəfɔː(r)/ | adv. | 为什么，因此（古语，why / for which reason） | Wherefore wast thou then so wroth with him, O Zeus? | odyssey-book1 (2026-12-19) |
+| wroth | /rəʊθ/ | adj. | 愤怒的，震怒的（古语） | wroth continually with quenchless anger for the Cyclops' sake | odyssey-book1 (2026-12-19) |
+| wax | /wæks/ | v. | 变成，渐渐成为（古语，wax not old 即「不老」） | her lovely golden sandals that wax not old | odyssey-book1 (2026-12-19) |

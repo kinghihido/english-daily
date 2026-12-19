@@ -65,3 +65,4 @@
 | fuse | /fjuːz/ | v. | 熔化，熔合 | the tallow resumes its natural condition as soon as it is fused | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | fluted | /ˈfluːtɪd/ | adj. | 有凹槽的，带波纹的 | Here is a fluted pillar most beautifully shaped | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | fascination | /ˌfæsɪˈneɪʃn/ | n. | 着迷，魅力 | And it has a fascination, too, that goes to work upon him | heart-of-darkness-ch1 (2026-12-18) |
+| forgetfulness | /fəˈɡetflnəs/ | n. | 遗忘，忘却 | she is wooing him to forgetfulness of Ithaca | odyssey-book1 (2026-12-19) |

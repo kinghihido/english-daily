@@ -95,3 +95,4 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | aperture | /ˈæpətʃə(r)/ | n. | 孔，开口 | stopping the aperture, so that nothing fluid shall run out | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | abiding | /əˈbaɪdɪŋ/ | adj. | 持久的，长存的 | in the august light of abiding memories | heart-of-darkness-ch1 (2026-12-18) |
 | aggravated | /ˈæɡrəveɪtɪd/ | adj. | 加重的，加剧的（此处：大规模升级的） | It was just robbery with violence, aggravated murder on a great scale | heart-of-darkness-ch1 (2026-12-18) |
+| avenged | /əˈvendʒd/ | v. | 报仇，复仇（avenge 的过去分词） | For the son of Atreus shall be avenged at the hand of Orestes | odyssey-book1 (2026-12-19) |

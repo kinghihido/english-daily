@@ -67,3 +67,5 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | barge | /bɑːdʒ/ | n. | 驳船，平底货船 | the tanned sails of the barges drifting up with the tide | heart-of-darkness-ch1 (2026-12-18) |
 | brooding | /ˈbruːdɪŋ/ | adj. | 盘旋不散的；沉思的 | a brooding gloom in sunshine, a lurid glare under the stars | heart-of-darkness-ch1 (2026-12-18) |
 | benign | /bɪˈnaɪn/ | adj. | 和煦的；仁慈的，无害的 | the sky, without a speck, was a benign immensity of unstained light | heart-of-darkness-ch1 (2026-12-18) |
+| bethought | /bɪˈθɔːt/ | v. | 想起，考虑到（bethink 的过去式） | for he bethought him in his heart of noble Aegisthus | odyssey-book1 (2026-12-19) |
+| braided | /ˈbreɪdɪd/ | adj. | 编成辫的，有辫纹的 | let him declare to the lady of the braided tresses our unerring counsel | odyssey-book1 (2026-12-19) |

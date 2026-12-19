@@ -56,3 +56,6 @@
 | tumble | /ˈtʌmbl/ | v. | 掉落，翻滚；暴跌 | you have only to upset them, when out they tumble | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | tanned | /tænd/ | adj. | 晒成褐色的；鞣过的 | the tanned sails of the barges drifting up with the tide | heart-of-darkness-ch1 (2026-12-18) |
 | trireme | /ˈtraɪriːm/ | n. | 三层桨战船（古希腊罗马） | a commander of a fine--what d'ye call 'em?--trireme in the Mediterranean | heart-of-darkness-ch1 (2026-12-18) |
+| twain | /tweɪn/ | n./adj. | 二，两（古语，two 的古体） | the Ethiopians that are sundered in twain | odyssey-book1 (2026-12-19) |
+| thronging | /ˈθrɒŋɪŋ/ | adj. | 成群的，拥挤的（throng 的现在分词） | who slaughter continually the sheep of his thronging flocks | odyssey-book1 (2026-12-19) |
+| tidings | /ˈtaɪdɪŋz/ | n. | 消息，音信 | to seek tidings of his dear father's return | odyssey-book1 (2026-12-19) |

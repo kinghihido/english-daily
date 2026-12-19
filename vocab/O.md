@@ -30,3 +30,4 @@
 | ornament | /ˈɔːnəmənt/ | v./n. | 装饰，点缀；装饰品 | which are ornamented with designs upon them | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | offing | /ˈɒfɪŋ/ | n. | 近海，视野所及的远处水面 | In the offing the sea and the sky were welded together without a joint | heart-of-darkness-ch1 (2026-12-18) |
 | ominously | /ˈɒmɪnəsli/ | adv. | 不祥地，预示凶兆地 | the place of the monstrous town was still marked ominously on the sky | heart-of-darkness-ch1 (2026-12-18) |
+| ordained | /ɔːˈdeɪnd/ | v. | 命定，规定（ordain 的过去分词） | wherein the gods had ordained that he should return home to Ithaca | odyssey-book1 (2026-12-19) |

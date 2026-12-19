@@ -88,3 +88,6 @@
 | decompose | /ˌdiːkəmˈpəʊz/ | v. | 分解；使腐烂 | and then the soap is decomposed by sulphuric acid | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | diaphanous | /daɪˈæfənəs/ | adj. | 轻薄透明的，如纱的 | draping the low shores in diaphanous folds | heart-of-darkness-ch1 (2026-12-18) |
 | detestable | /dɪˈtestəbl/ | adj. | 可憎的，令人厌恶的 | the incomprehensible, which is also detestable | heart-of-darkness-ch1 (2026-12-18) |
+| devoured | /dɪˈvaʊəd/ | v. | 吞食，贪婪地吃（devour 的过去式） | who devoured the oxen of Helios Hyperion | odyssey-book1 (2026-12-19) |
+| doughty | /ˈdaʊti/ | adj. | 勇敢的，强悍的 | And she seized her doughty spear, shod with sharp bronze | odyssey-book1 (2026-12-19) |
+| descry | /dɪˈskraɪ/ | v. | 望见，看出，辨认出（古语） | And godlike Telemachus was far the first to descry her | odyssey-book1 (2026-12-19) |
