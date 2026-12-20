@@ -117,3 +117,5 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | profound | /prəˈfaʊnd/ | adj. | 深沉的，深刻的 | the serenity became less brilliant but more profound | heart-of-darkness-ch1 (2026-12-18) |
 | perished | /ˈperɪʃt/ | v. | 死亡，灭亡（perish 的过去式） | through the blindness of their own hearts they perished, fools | odyssey-book1 (2026-12-19) |
 | prevailed | /prɪˈveɪld/ | v. | 占上风，获胜；说服（prevail 的过去式） | yet he prevailed not on the heart of Aegisthus | odyssey-book1 (2026-12-19) |
+| patriarchal | /ˌpeɪtriˈɑːrkl/ | adj. | 宗法的，父权制的；族长时代的 | the idea of the old patriarchal life is awakened around me | werther-book1 (2026-12-20) |
+| perfume | /ˈpɜːfjuːm/ | n. | 芳香，香气 | to float about in this ocean of perfume | werther-book1 (2026-12-20) |

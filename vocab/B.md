@@ -69,3 +69,6 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | benign | /bɪˈnaɪn/ | adj. | 和煦的；仁慈的，无害的 | the sky, without a speck, was a benign immensity of unstained light | heart-of-darkness-ch1 (2026-12-18) |
 | bethought | /bɪˈθɔːt/ | v. | 想起，考虑到（bethink 的过去式） | for he bethought him in his heart of noble Aegisthus | odyssey-book1 (2026-12-19) |
 | braided | /ˈbreɪdɪd/ | adj. | 编成辫的，有辫纹的 | let him declare to the lady of the braided tresses our unerring counsel | odyssey-book1 (2026-12-19) |
+| bounteous | /ˈbaʊntiəs/ | adj. | 慷慨的，丰饶的 | the young spring cheers with its bounteous promises my oftentimes misgiving heart | werther-book1 (2026-12-20) |
+| beneficent | /bɪˈnefɪsnt/ | adj. | 仁慈的，行善的 | fountains and streams were guarded by beneficent spirits | werther-book1 (2026-12-20) |
+| blameless | /ˈbleɪmləs/ | adj. | 无可指摘的，无罪的 | And yet am I wholly blameless? | werther-book1 (2026-12-20) |

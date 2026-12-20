@@ -129,3 +129,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | cushion | /ˈkʊʃn/ | n. | 垫子，靠垫 | the only cushion on deck, and was lying on the only rug | heart-of-darkness-ch1 (2026-12-18) |
 | citadel | /ˈsɪtədl/ | n. | 城堡，要塞（尤指山巅的） | after he had sacked the sacred citadel of Troy | odyssey-book1 (2026-12-19) |
 | craving | /ˈkreɪvɪŋ/ | v./adj. | 渴望，渴求（crave 的现在分词） | Odysseus only, craving for his wife and for his homeward path | odyssey-book1 (2026-12-19) |
+| conception | /kənˈsepʃn/ | n. | 构想，概念；想象力 | Oh, would I could describe these conceptions | werther-book1 (2026-12-20) |
+| charming | /ˈtʃɑːrmɪŋ/ | adj. | 迷人的，可爱的 | which here intersect each other with the most charming variety | werther-book1 (2026-12-20) |
+| confess | /kənˈfes/ | v. | 坦白，承认 | But need I confess this to you, my dear friend | werther-book1 (2026-12-20) |

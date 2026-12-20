@@ -66,3 +66,6 @@
 | fluted | /ˈfluːtɪd/ | adj. | 有凹槽的，带波纹的 | Here is a fluted pillar most beautifully shaped | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | fascination | /ˌfæsɪˈneɪʃn/ | n. | 着迷，魅力 | And it has a fascination, too, that goes to work upon him | heart-of-darkness-ch1 (2026-12-18) |
 | forgetfulness | /fəˈɡetflnəs/ | n. | 遗忘，忘却 | she is wooing him to forgetfulness of Ithaca | odyssey-book1 (2026-12-19) |
+| feeble | /ˈfiːbl/ | adj. | 虚弱的，微弱的 | a passion for me was engendered in her feeble heart | werther-book1 (2026-12-20) |
+| frank | /fræŋk/ | adj. | 坦率的，直率的 | a certain young V—, a frank, open fellow | werther-book1 (2026-12-20) |
+| fancy | /ˈfænsi/ | n./v. | 想象，幻想；喜爱 | the warm, celestial fancy in my own heart | werther-book1 (2026-12-20) |

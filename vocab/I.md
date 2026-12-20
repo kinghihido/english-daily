@@ -101,3 +101,8 @@
 | inscrutable | /ɪnˈskruːtəbl/ | adj. | 高深莫测的，不可理解的 | the mistress of his existence and as inscrutable as Destiny | heart-of-darkness-ch1 (2026-12-18) |
 | initiation | /ɪˌnɪʃiˈeɪʃn/ | n. | 入门，入会；传授奥秘 | There's no initiation either into such mysteries | heart-of-darkness-ch1 (2026-12-18) |
 | incomprehensible | /ˌɪnkəmˈprihensəbl/ | adj. | 无法理解的，不可思议的 | He has to live in the midst of the incomprehensible | heart-of-darkness-ch1 (2026-12-18) |
+| inexpressible | /ˌɪnɪkˈspresəbl/ | adj. | 难以言表的，说不出的 | you find an inexpressible beauty of nature | werther-book1 (2026-12-20) |
+| indescribable | /ˌɪndɪˈskraɪbəbl/ | adj. | 无法形容的 | the countless indescribable forms of the insects and flies | werther-book1 (2026-12-20) |
+| impenetrable | /ɪmˈpenɪtrəbl/ | adj. | 穿不透的，密集的；难以理解的 | the meridian sun strikes the upper surface of the impenetrable foliage | werther-book1 (2026-12-20) |
+| infinite | /ˈɪnfɪnət/ | adj. | 无限的，无穷的 | as my soul is the mirror of the infinite God | werther-book1 (2026-12-20) |
+| inquire | /ɪnˈkwaɪə(r)/ | v. | 询问，打听 | inquired in a friendly tone about their various trifles | werther-book1 (2026-12-20) |

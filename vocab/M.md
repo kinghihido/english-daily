@@ -51,3 +51,5 @@
 | mould | /məʊld/ | n./v. | 模子；模制，塑造 | Here is a frame, with a number of moulds fastened in it | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | mournful | /ˈmɔːnfl/ | adj. | 哀伤的，阴郁的 | seemed condensed into a mournful gloom | heart-of-darkness-ch1 (2026-12-18) |
 | meditative | /ˈmedɪtətɪv/ | adj. | 沉思的，若有所思的 | We felt meditative, and fit for nothing but placid staring | heart-of-darkness-ch1 (2026-12-18) |
+| misgiving | /mɪsˈɡɪvɪŋ/ | n. | 疑虑，担忧 | my oftentimes misgiving heart | werther-book1 (2026-12-20) |
+| melancholy | /ˈmelənkəli/ | n./adj. | 忧郁，伤感；忧郁的 | from sweet melancholy to violent passions | werther-book1 (2026-12-20) |

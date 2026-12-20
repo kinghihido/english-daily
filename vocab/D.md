@@ -91,3 +91,5 @@
 | devoured | /dɪˈvaʊəd/ | v. | 吞食，贪婪地吃（devour 的过去式） | who devoured the oxen of Helios Hyperion | odyssey-book1 (2026-12-19) |
 | doughty | /ˈdaʊti/ | adj. | 勇敢的，强悍的 | And she seized her doughty spear, shod with sharp bronze | odyssey-book1 (2026-12-19) |
 | descry | /dɪˈskraɪ/ | v. | 望见，看出，辨认出（古语） | And godlike Telemachus was far the first to descry her | odyssey-book1 (2026-12-19) |
+| dispense | /dɪˈspens/ | v. | 给予，分配；（命运）施与 | every petty vexation which fortune may dispense | werther-book1 (2026-12-20) |
+| delightful | /dɪˈlaɪtfl/ | adj. | 令人愉快的，极好的 | it is a most delightful thing to see him in the midst of his children | werther-book1 (2026-12-20) |

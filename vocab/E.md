@@ -83,3 +83,7 @@
 | exquisite | /ɪkˈskwɪzɪt/ | adj. | 极美的，精致的 | a serenity of still and exquisite brilliance | heart-of-darkness-ch1 (2026-12-18) |
 | evoke | /ɪˈvəʊk/ | v. | 唤起，引起（回忆、情感） | than to evoke the great spirit of the past upon the lower reaches of the Thames | heart-of-darkness-ch1 (2026-12-18) |
 | embassy | /ˈembəsi/ | n. | 使节，使者；使团（此处指神派去的传信使） | since we had warned him by the embassy of Hermes the keen-sighted | odyssey-book1 (2026-12-19) |
+| equanimity | /ˌekwəˈnɪməti/ | n. | 平静，沉着（尤指面对顺逆境时的平常心） | instead of bearing their present lot with equanimity | werther-book1 (2026-12-20) |
+| engendered | /ɪnˈdʒendəd/ | v. | 造成，引起（engender 的过去分词） | a passion for me was engendered in her feeble heart | werther-book1 (2026-12-20) |
+| eternity | /ɪˈtɜːnəti/ | n. | 永恒，无穷 | as it floats around us in an eternity of bliss | werther-book1 (2026-12-20) |
+| exertion | /ɪɡˈzɜːʃn/ | n. | 努力，用力 | they use every exertion to get rid of it | werther-book1 (2026-12-20) |

@@ -74,3 +74,5 @@
 | reverence | /ˈrevərəns/ | n. | 崇敬，敬畏 | who has, as the phrase goes, followed the sea with reverence and affection | heart-of-darkness-ch1 (2026-12-18) |
 | redeem | /rɪˈdiːm/ | v. | 弥补，救赎，挽回 | What redeems it is the idea only | heart-of-darkness-ch1 (2026-12-18) |
 | raged | /reɪdʒd/ | v. | 暴怒，肆虐（rage 的过去式） | who raged continually against godlike Odysseus | odyssey-book1 (2026-12-19) |
+| ruminate | /ˈruːmɪneɪt/ | v. | 沉思，反复思量（ruminate on/over） | continue to ruminate on every petty vexation which fortune may dispense | werther-book1 (2026-12-20) |
+| repose | /rɪˈpəʊz/ | n./v. | 休息，安憩 | never really enjoyed cool repose at the side of a fountain | werther-book1 (2026-12-20) |

@@ -142,3 +142,6 @@
 | sire | /ˈsaɪə(r)/ | n. | 父亲；陛下（对长辈/君王的尊称） | the daughter of the mighty sire | odyssey-book1 (2026-12-19) |
 | semblance | /ˈsembləns/ | n. | 外貌，伪装，假象 | in the semblance of a stranger, Mentes the captain of the Taphians | odyssey-book1 (2026-12-19) |
 | squires | /ˈskwaɪəz/ | n. | 侍从，乡绅（squire 的复数） | some were mixing for them wine and water in bowls | odyssey-book1 (2026-12-19) |
+| sanctuary | /ˈsæŋktʃuəri/ | n. | 圣所，庇护所；内殿 | a few stray gleams steal into the inner sanctuary | werther-book1 (2026-12-20) |
+| sincerity | /sɪnˈserəti/ | n. | 真诚，诚挚 | with genuine freedom and sincerity, round a well-covered table | werther-book1 (2026-12-20) |
+| solitude | /ˈsɒlɪtjuːd/ | n. | 独处，孤独 | Solitude in this terrestrial paradise is a genial balm to my mind | werther-book1 (2026-12-20) |

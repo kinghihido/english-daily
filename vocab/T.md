@@ -59,3 +59,4 @@
 | twain | /tweɪn/ | n./adj. | 二，两（古语，two 的古体） | the Ethiopians that are sundered in twain | odyssey-book1 (2026-12-19) |
 | thronging | /ˈθrɒŋɪŋ/ | adj. | 成群的，拥挤的（throng 的现在分词） | who slaughter continually the sheep of his thronging flocks | odyssey-book1 (2026-12-19) |
 | tidings | /ˈtaɪdɪŋz/ | n. | 消息，音信 | to seek tidings of his dear father's return | odyssey-book1 (2026-12-19) |
+| terrestrial | /təˈrestriəl/ | adj. | 尘世的，人间的；陆地的 | Solitude in this terrestrial paradise is a genial balm to my mind | werther-book1 (2026-12-20) |
