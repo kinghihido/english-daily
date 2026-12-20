@@ -87,3 +87,6 @@
 | engendered | /ɪnˈdʒendəd/ | v. | 造成，引起（engender 的过去分词） | a passion for me was engendered in her feeble heart | werther-book1 (2026-12-20) |
 | eternity | /ɪˈtɜːnəti/ | n. | 永恒，无穷 | as it floats around us in an eternity of bliss | werther-book1 (2026-12-20) |
 | exertion | /ɪɡˈzɜːʃn/ | n. | 努力，用力 | they use every exertion to get rid of it | werther-book1 (2026-12-20) |
+| elaborate | /ɪˈlæbərət/ | adj. | 精心制作的，详尽的 | he drew a loud and elaborate plan of a very brilliant campaign | red-badge-of-courage (2026-12-21) |
+| expectancy | /ɪkˈspektənsi/ | n. | 期待，盼望 | the light of excitement and expectancy in his eyes | red-badge-of-courage (2026-12-21) |
+| enthusiast | /ɪnˈθuːziæst/ | n. | 狂热者，热心人 | as some enthusiast jerked the rope frantically | red-badge-of-courage (2026-12-21) |

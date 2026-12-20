@@ -93,3 +93,6 @@
 | descry | /dɪˈskraɪ/ | v. | 望见，看出，辨认出（古语） | And godlike Telemachus was far the first to descry her | odyssey-book1 (2026-12-19) |
 | dispense | /dɪˈspens/ | v. | 给予，分配；（命运）施与 | every petty vexation which fortune may dispense | werther-book1 (2026-12-20) |
 | delightful | /dɪˈlaɪtfl/ | adj. | 令人愉快的，极好的 | it is a most delightful thing to see him in the midst of his children | werther-book1 (2026-12-20) |
+| diffidently | /ˈdɪfɪdəntli/ | adv. | 羞怯地，缺乏自信地 | he had said to her diffidently | red-badge-of-courage (2026-12-21) |
+| doggedly | /ˈdɔːɡɪdli/ | adv. | 固执地，顽强地 | She had doggedly peeled potatoes | red-badge-of-courage (2026-12-21) |
+| distrust | /dɪsˈtrʌst/ | n./v. | 怀疑，不信任 | looked upon the war in his own country with distrust | red-badge-of-courage (2026-12-21) |

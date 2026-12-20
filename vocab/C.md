@@ -132,3 +132,7 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | conception | /kənˈsepʃn/ | n. | 构想，概念；想象力 | Oh, would I could describe these conceptions | werther-book1 (2026-12-20) |
 | charming | /ˈtʃɑːrmɪŋ/ | adj. | 迷人的，可爱的 | which here intersect each other with the most charming variety | werther-book1 (2026-12-20) |
 | confess | /kənˈfes/ | v. | 坦白，承认 | But need I confess this to you, my dear friend | werther-book1 (2026-12-20) |
+| clamor | /ˈklæmər/ | v./n. | 喧嚷，吵闹；强烈要求 | They clamored at each other | red-badge-of-courage (2026-12-21) |
+| crimson | /ˈkrɪmzn/ | adj./n. | 深红色的，猩红的 | He had regarded battles as crimson blotches on the pages of the past. | red-badge-of-courage (2026-12-21) |
+| contempt | /kənˈtempt/ | n. | 轻蔑，鄙视 | look with some contempt upon the quality of his war ardor | red-badge-of-courage (2026-12-21) |
+| clangoring | /ˈklæŋɡərɪŋ/ | n. | 叮当的响声，铿锵声 | the winds had carried to him the clangoring of the church bell | red-badge-of-courage (2026-12-21) |

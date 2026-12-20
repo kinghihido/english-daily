@@ -69,3 +69,6 @@
 | feeble | /ˈfiːbl/ | adj. | 虚弱的，微弱的 | a passion for me was engendered in her feeble heart | werther-book1 (2026-12-20) |
 | frank | /fræŋk/ | adj. | 坦率的，直率的 | a certain young V—, a frank, open fellow | werther-book1 (2026-12-20) |
 | fancy | /ˈfænsi/ | n./v. | 想象，幻想；喜爱 | the warm, celestial fancy in my own heart | werther-book1 (2026-12-20) |
+| futile | /ˈfjuːtl/ | adj. | 徒劳的，无效的 | numbers making futile bids for the popular attention | red-badge-of-courage (2026-12-21) |
+| flimsy | /ˈflɪmzi/ | adj. | 脆弱的，不结实的；站不住脚的 | this flimsy chimney of clay and sticks | red-badge-of-courage (2026-12-21) |
+| frantically | /ˈfræntɪkli/ | adv. | 发疯似地，狂乱地 | some enthusiast jerked the rope frantically | red-badge-of-courage (2026-12-21) |

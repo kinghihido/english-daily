@@ -102,3 +102,8 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | agreeable | /əˈɡriːəbl/ | adj. | 令人愉快的，宜人的 | her sister afforded me an agreeable entertainment | werther-book1 (2026-12-20) |
 | absorbed | /əbˈzɔːbd/ | adj. | 全神贯注的，出神的 | so absorbed in the exquisite sense of mere tranquil existence | werther-book1 (2026-12-20) |
 | amongst | /əˈmʌŋst/ | prep. | 在……之中（among 的变体，多用于英式/书面语） | there would be far less suffering amongst mankind | werther-book1 (2026-12-20) |
+| assemblage | /əˈsemblɪdʒ/ | n. | 人群，集会；集合 | A corporal began to swear before the assemblage. | red-badge-of-courage (2026-12-21) |
+| assail | /əˈseɪl/ | v. | 抨击，责难；袭击 | He was continually assailed by questions. | red-badge-of-courage (2026-12-21) |
+| ablaze | /əˈbleɪz/ | adj. | 着火的，燃烧的；发亮的 | made endless threats to set ablaze the whole establishment | red-badge-of-courage (2026-12-21) |
+| ardor | /ˈɑːrdər/ | n. | 热情，狂热 | look with some contempt upon the quality of his war ardor | red-badge-of-courage (2026-12-21) |
+| adieu | /əˈdjuː/ | n. | 告别，辞别（法语借词） | he had gone to the seminary to bid adieu to many schoolmates | red-badge-of-courage (2026-12-21) |

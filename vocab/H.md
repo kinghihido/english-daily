@@ -50,3 +50,6 @@
 | hapless | /ˈhæpləs/ | adj. | 不幸的，倒霉的 | my heart is rent for wise Odysseus, that hapless one | odyssey-book1 (2026-12-19) |
 | habitation | /ˌhæbɪˈteɪʃn/ | n. | 住处，居所 | a woodland isle, and therein a goddess hath her habitation | odyssey-book1 (2026-12-19) |
 | henchmen | /ˈhentʃmən/ | n. | 随从，侍从，亲信 | And of the henchmen and the ready squires, some were mixing for them wine | odyssey-book1 (2026-12-19) |
+| hostile | /ˈhɒstaɪl/ | adj. | 敌对的，有敌意的 | the red, eyelike gleam of hostile camp-fires | red-badge-of-courage (2026-12-21) |
+| herald | /ˈherəld/ | n. | 传令官；先驱，预告者 | He adopted the important air of a herald in red and gold. | red-badge-of-courage (2026-12-21) |
+| hilarious | /hɪˈleriəs/ | adj. | 欢闹的，极其可笑的 | with the hilarious encouragement of twoscore soldiers | red-badge-of-courage (2026-12-21) |

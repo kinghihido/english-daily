@@ -119,3 +119,7 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | prevailed | /prɪˈveɪld/ | v. | 占上风，获胜；说服（prevail 的过去式） | yet he prevailed not on the heart of Aegisthus | odyssey-book1 (2026-12-19) |
 | patriarchal | /ˌpeɪtriˈɑːrkl/ | adj. | 宗法的，父权制的；族长时代的 | the idea of the old patriarchal life is awakened around me | werther-book1 (2026-12-20) |
 | perfume | /ˈpɜːfjuːm/ | n. | 芳香，香气 | to float about in this ocean of perfume | werther-book1 (2026-12-20) |
+| pompously | /ˈpɒmpəsli/ | adv. | 傲慢地，浮夸地，装腔作势地 | he said pompously to a group in the company street | red-badge-of-courage (2026-12-21) |
+| prowess | /ˈpraʊes/ | n. | 英勇，威力；高超的本领 | secure in the shadow of his eagle-eyed prowess | red-badge-of-courage (2026-12-21) |
+| patriotism | /ˈpeɪtriətɪzəm/ | n. | 爱国主义，爱国精神 | his war ardor and patriotism | red-badge-of-courage (2026-12-21) |
+| prolonged | /prəˈlɔːŋd/ | adj. | 持久的，长时间的 | made him shiver in a prolonged ecstasy of excitement | red-badge-of-courage (2026-12-21) |

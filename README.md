@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-21 | [The Red Badge of Courage — Chapter I (Opening): The Army on the Hills](articles/2026-12-21-red-badge-of-courage-ch1.md) | 小说 · Novel / Psychological Realism · Literary Impressionism · Civil War (Public Domain) |
 | 2026-12-20 | [The Sorrows of Young Werther — Book I, Letters of May 4–17 (Opening)](articles/2026-12-20-werther-book1.md) | 小说 · Novel / Epistolary · Romanticism · Sturm und Drang (Public Domain) |
 | 2026-12-19 | [The Odyssey — Book I (Opening): The Invocation & The Council of Gods](articles/2026-12-19-odyssey-book1.md) | 史诗 · Epic / Ancient Greek Narrative Poetry in Prose (Public Domain) |
 | 2026-12-18 | [Heart of Darkness — Chapter I (Opening): The Dark Places of the Earth](articles/2026-12-18-heart-of-darkness-ch1.md) | 小说 · Novel / Modernist Frame Narrative · Colonial Critique (Public Domain) |

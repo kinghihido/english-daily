@@ -72,3 +72,4 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bounteous | /ˈbaʊntiəs/ | adj. | 慷慨的，丰饶的 | the young spring cheers with its bounteous promises my oftentimes misgiving heart | werther-book1 (2026-12-20) |
 | beneficent | /bɪˈnefɪsnt/ | adj. | 仁慈的，行善的 | fountains and streams were guarded by beneficent spirits | werther-book1 (2026-12-20) |
 | blameless | /ˈbleɪmləs/ | adj. | 无可指摘的，无罪的 | And yet am I wholly blameless? | werther-book1 (2026-12-20) |
+| bustle | /ˈbʌsl/ | v./n. | 忙碌，奔忙；喧闹 | the soldier who had fetched the rumor bustled about with much importance | red-badge-of-courage (2026-12-21) |

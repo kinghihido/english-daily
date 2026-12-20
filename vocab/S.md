@@ -145,3 +145,6 @@
 | sanctuary | /ˈsæŋktʃuəri/ | n. | 圣所，庇护所；内殿 | a few stray gleams steal into the inner sanctuary | werther-book1 (2026-12-20) |
 | sincerity | /sɪnˈserəti/ | n. | 真诚，诚挚 | with genuine freedom and sincerity, round a well-covered table | werther-book1 (2026-12-20) |
 | solitude | /ˈsɒlɪtjuːd/ | n. | 独处，孤独 | Solitude in this terrestrial paradise is a genial balm to my mind | werther-book1 (2026-12-20) |
+| shirking | /ˈʃɜːrkɪŋ/ | n./v. | 逃避，推卸（责任） | yeh must never do no shirking, child, on my account | red-badge-of-courage (2026-12-21) |
+| strut | /strʌt/ | v. | 昂首阔步，大摇大摆地走 | They had strutted. | red-badge-of-courage (2026-12-21) |
+| seminary | /ˈsemɪneri/ | n. | 学校，神学院；学院 | he had gone to the seminary to bid adieu | red-badge-of-courage (2026-12-21) |

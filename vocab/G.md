@@ -40,3 +40,4 @@
 | greasy | /ˈɡriːsi/ | adj. | 油腻的，油脂的 | is not now a greasy thing like an ordinary tallow candle | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | gloom | /ɡluːm/ | n. | 阴暗，阴郁；愁云 | brooding motionless over the biggest, and the greatest, town on earth | heart-of-darkness-ch1 (2026-12-18) |
 | guileful | /ˈɡaɪlfl/ | adj. | 狡诈的，诡计多端的 | ever with soft and guileful tales she is wooing him to forgetfulness | odyssey-book1 (2026-12-19) |
+| gulf | /ɡʌlf/ | n. | 鸿沟，隔阂；海湾 | He had felt the gulf now between them | red-badge-of-courage (2026-12-21) |

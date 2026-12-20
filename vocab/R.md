@@ -76,3 +76,7 @@
 | raged | /reɪdʒd/ | v. | 暴怒，肆虐（rage 的过去式） | who raged continually against godlike Odysseus | odyssey-book1 (2026-12-19) |
 | ruminate | /ˈruːmɪneɪt/ | v. | 沉思，反复思量（ruminate on/over） | continue to ruminate on every petty vexation which fortune may dispense | werther-book1 (2026-12-20) |
 | repose | /rɪˈpəʊz/ | n./v. | 休息，安憩 | never really enjoyed cool repose at the side of a fountain | werther-book1 (2026-12-20) |
+| reluctantly | /rɪˈlʌktəntli/ | adv. | 不情愿地，勉强地 | The cold passed reluctantly from the earth | red-badge-of-courage (2026-12-21) |
+| resolutely | /ˈrezəluːtli/ | adv. | 坚决地，毅然地 | went resolutely to wash a shirt | red-badge-of-courage (2026-12-21) |
+| refrain | /rɪˈfreɪn/ | v. | 克制，避免（refrain from） | he had refrained from adding extensively to the comfort of his environment | red-badge-of-courage (2026-12-21) |
+| rebellion | /rɪˈbeljən/ | n. | 反抗，叛乱 | he had made firm rebellion against this yellow light | red-badge-of-courage (2026-12-21) |
