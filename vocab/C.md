@@ -136,3 +136,5 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | crimson | /ˈkrɪmzn/ | adj./n. | 深红色的，猩红的 | He had regarded battles as crimson blotches on the pages of the past. | red-badge-of-courage (2026-12-21) |
 | contempt | /kənˈtempt/ | n. | 轻蔑，鄙视 | look with some contempt upon the quality of his war ardor | red-badge-of-courage (2026-12-21) |
 | clangoring | /ˈklæŋɡərɪŋ/ | n. | 叮当的响声，铿锵声 | the winds had carried to him the clangoring of the church bell | red-badge-of-courage (2026-12-21) |
+| come round | /kʌm raʊnd/ | phr.v. | 苏醒，恢复知觉 | towards the middle of the night he came round | the-fighting-cricket (2026-12-22) |
+| chirp | /tʃɜːp/ | v./n. | 唧唧叫，虫鸣 | until suddenly he heard the chirping of a cricket outside the house door | the-fighting-cricket (2026-12-22) |

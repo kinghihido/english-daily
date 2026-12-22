@@ -43,3 +43,4 @@
 | luxury | /ˈlʌkʃəri/ | n. | 奢侈品，奢华 | for there is such a thing as luxury in candles | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | luminous | /ˈluːmɪnəs/ | adj. | 发亮的，明亮的 | in the luminous space the tanned sails of the barges | heart-of-darkness-ch1 (2026-12-18) |
 | lurid | /ˈlʊərɪd/ | adj. | 火红的，怵目惊心的 | a lurid glare under the stars | heart-of-darkness-ch1 (2026-12-18) |
+| levy | /ˈlevi/ | n. | 征税；征敛（常指强制征收） | levies of crickets being exacted from the people as a tax | the-fighting-cricket (2026-12-22) |

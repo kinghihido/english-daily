@@ -148,3 +148,5 @@
 | shirking | /ˈʃɜːrkɪŋ/ | n./v. | 逃避，推卸（责任） | yeh must never do no shirking, child, on my account | red-badge-of-courage (2026-12-21) |
 | strut | /strʌt/ | v. | 昂首阔步，大摇大摆地走 | They had strutted. | red-badge-of-courage (2026-12-21) |
 | seminary | /ˈsemɪneri/ | n. | 学校，神学院；学院 | he had gone to the seminary to bid adieu | red-badge-of-courage (2026-12-21) |
+| stiff and stark | /stɪf ənd stɑːk/ | phr. | 僵直不动的（多指死尸或冻僵） | there he lay stiff and stark, until suddenly he heard the chirping of a cricket | the-fighting-cricket (2026-12-22) |
+| snap up | /snæp ʌp/ | phr.v. | 一把攫住，抢着吞下 | In another moment it would have been snapped up | the-fighting-cricket (2026-12-22) |

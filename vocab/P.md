@@ -123,3 +123,5 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | prowess | /ˈpraʊes/ | n. | 英勇，威力；高超的本领 | secure in the shadow of his eagle-eyed prowess | red-badge-of-courage (2026-12-21) |
 | patriotism | /ˈpeɪtriətɪzəm/ | n. | 爱国主义，爱国精神 | his war ardor and patriotism | red-badge-of-courage (2026-12-21) |
 | prolonged | /prəˈlɔːŋd/ | adj. | 持久的，长时间的 | made him shiver in a prolonged ecstasy of excitement | red-badge-of-courage (2026-12-21) |
+| prostrate | /ˈprɒstreɪt/ | v. | 俯伏，拜倒（prostrate oneself） | prostrated themselves twice, while the soothsayer stood by the side | the-fighting-cricket (2026-12-22) |
+| petitioner | /pəˈtɪʃənə(r)/ | n. | 求告者，请愿人 | the soothsayer said that the petitioner’s desire would be accomplished | the-fighting-cricket (2026-12-22) |

@@ -61,3 +61,7 @@
 | tidings | /ˈtaɪdɪŋz/ | n. | 消息，音信 | to seek tidings of his dear father's return | odyssey-book1 (2026-12-19) |
 | terrestrial | /təˈrestriəl/ | adj. | 尘世的，人间的；陆地的 | Solitude in this terrestrial paradise is a genial balm to my mind | werther-book1 (2026-12-20) |
 | thoroughfare | /ˈθɜːrəfer/ | n. | 大道，通衢；通行 | growing from long troughs of liquid mud to proper thoroughfares | red-badge-of-courage (2026-12-21) |
+| tumble-down | /ˈtʌmbldaʊn/ | adj. | 摇摇欲坠的，破败的 | he searched about in tumble-down walls, in bushes, under stones, and in holes | the-fighting-cricket (2026-12-22) |
+| trifle | /ˈtraɪfl/ | n. | 少许，一点点（钱/物） | Ch‘êng’s wife, putting together a trifle of money | the-fighting-cricket (2026-12-22) |
+| tend | /tend/ | v. | 照料，看护 | Ch‘êng tended it most lovingly, waiting for the time when the magistrate should call | the-fighting-cricket (2026-12-22) |
+| thatched | /θætʃt/ | adj. | 茅草盖顶的 | as they sat facing each other in silence in their thatched and smokeless hut | the-fighting-cricket (2026-12-22) |

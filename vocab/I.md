@@ -106,3 +106,7 @@
 | impenetrable | /ɪmˈpenɪtrəbl/ | adj. | 穿不透的，密集的；难以理解的 | the meridian sun strikes the upper surface of the impenetrable foliage | werther-book1 (2026-12-20) |
 | infinite | /ˈɪnfɪnət/ | adj. | 无限的，无穷的 | as my soul is the mirror of the infinite God | werther-book1 (2026-12-20) |
 | inquire | /ɪnˈkwaɪə(r)/ | v. | 询问，打听 | inquired in a friendly tone about their various trifles | werther-book1 (2026-12-20) |
+| in vogue | /ɪn vəʊɡ/ | phr. | 流行，风行一时 | cricket fighting was very much in vogue at court | the-fighting-cricket (2026-12-22) |
+| incense | /ˈɪnsens/ | n. | 香，熏香 | placing some money on the altar, burnt her incense and prostrated herself | the-fighting-cricket (2026-12-22) |
+| in high glee | /ɪn haɪ ɡliː/ | phr. | 兴高采烈地 | he returned home in high glee to receive the congratulations of his family | the-fighting-cricket (2026-12-22) |
+| intellect | /ˈɪntəlekt/ | n. | 智力，神智 | A few months afterwards Ch‘êng’s son recovered his intellect | the-fighting-cricket (2026-12-22) |

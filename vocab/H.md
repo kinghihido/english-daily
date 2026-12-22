@@ -53,3 +53,6 @@
 | hostile | /ˈhɒstaɪl/ | adj. | 敌对的，有敌意的 | the red, eyelike gleam of hostile camp-fires | red-badge-of-courage (2026-12-21) |
 | herald | /ˈherəld/ | n. | 传令官；先驱，预告者 | He adopted the important air of a herald in red and gold. | red-badge-of-courage (2026-12-21) |
 | hilarious | /hɪˈleriəs/ | adj. | 欢闹的，极其可笑的 | with the hilarious encouragement of twoscore soldiers | red-badge-of-courage (2026-12-21) |
+| hump-backed | /ˈhʌmpbækt/ | adj. | 驼背的 | a hump-backed fortune-teller of great skill arrived at the village | the-fighting-cricket (2026-12-22) |
+| hard by | /hɑːd baɪ/ | phr. | 紧挨着，就在近旁 | Hard by was a frog, which seemed to be engaged in putting itself into various kinds of attitudes. | the-fighting-cricket (2026-12-22) |
+| handsomely | /ˈhænsəmli/ | adv. | 丰厚地，慷慨地 | The Governor, too, rewarded Ch‘êng handsomely | the-fighting-cricket (2026-12-22) |

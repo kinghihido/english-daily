@@ -73,3 +73,7 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | beneficent | /bɪˈnefɪsnt/ | adj. | 仁慈的，行善的 | fountains and streams were guarded by beneficent spirits | werther-book1 (2026-12-20) |
 | blameless | /ˈbleɪmləs/ | adj. | 无可指摘的，无罪的 | And yet am I wholly blameless? | werther-book1 (2026-12-20) |
 | bustle | /ˈbʌsl/ | v./n. | 忙碌，奔忙；喧闹 | the soldier who had fetched the rumor bustled about with much importance | red-badge-of-courage (2026-12-21) |
+| bramble | /ˈbræmbl/ | n. | 荆棘，野蔷薇丛 | He then saw one of the insects he wanted sitting at the root of a bramble | the-fighting-cricket (2026-12-22) |
+| bout | /baʊt/ | n. | 一回，一局（较量/争斗） | a young fellow of the village, who had a fine cricket which used to win every bout it fought | the-fighting-cricket (2026-12-22) |
+| by dint of | /baɪ dɪnt əv/ | phr. | 凭借，靠……之力 | By dint of tickling it was roused at last | the-fighting-cricket (2026-12-22) |
+| bristle | /ˈbrɪsl/ | n. | 短硬毛，鬃毛 | even though tickled with a pig’s bristle | the-fighting-cricket (2026-12-22) |

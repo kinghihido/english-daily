@@ -107,3 +107,8 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | ablaze | /əˈbleɪz/ | adj. | 着火的，燃烧的；发亮的 | made endless threats to set ablaze the whole establishment | red-badge-of-courage (2026-12-21) |
 | ardor | /ˈɑːrdər/ | n. | 热情，狂热 | look with some contempt upon the quality of his war ardor | red-badge-of-courage (2026-12-21) |
 | adieu | /əˈdjuː/ | n. | 告别，辞别（法语借词） | he had gone to the seminary to bid adieu to many schoolmates | red-badge-of-courage (2026-12-21) |
+| at one's wits' end | /ət wɪts end/ | phr. | 智穷才尽，一筹莫展 | Ch‘êng, not daring to make a like call upon his neighbours, was at his wits’ end | the-fighting-cricket (2026-12-22) |
+| altar | /ˈɔːltə(r)/ | n. | 祭坛，香案 | an altar being arranged outside at which the fortune-seekers burnt incense | the-fighting-cricket (2026-12-22) |
+| awe | /ɔː/ | n. | 敬畏，惊惧 | all standing there in awe waiting for the answer | the-fighting-cricket (2026-12-22) |
+| a grain of mustard-seed | /ə ɡreɪn əv ˈmʌstədsiːd/ | phr. | 一粒芥籽（喻极微小之物） | He might as well have been looking for a needle or a grain of mustard-seed | the-fighting-cricket (2026-12-22) |
+| adversary | /ˈædvəsəri/ | n. | 对手，敌手 | then it fell upon its adversary with such fury | the-fighting-cricket (2026-12-22) |

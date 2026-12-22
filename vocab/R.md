@@ -80,3 +80,5 @@
 | resolutely | /ˈrezəluːtli/ | adv. | 坚决地，毅然地 | went resolutely to wash a shirt | red-badge-of-courage (2026-12-21) |
 | refrain | /rɪˈfreɪn/ | v. | 克制，避免（refrain from） | he had refrained from adding extensively to the comfort of his environment | red-badge-of-courage (2026-12-21) |
 | rebellion | /rɪˈbeljən/ | n. | 反抗，叛乱 | he had made firm rebellion against this yellow light | red-badge-of-courage (2026-12-21) |
+| rear | /rɪə(r)/ | v. | 饲养，培育 | people who had nothing else to do to catch and rear them for this purpose | the-fighting-cricket (2026-12-22) |
+| rouse | /raʊz/ | v. | 唤醒，激起 | By dint of tickling it was roused at last | the-fighting-cricket (2026-12-22) |

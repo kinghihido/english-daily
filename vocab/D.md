@@ -96,3 +96,4 @@
 | diffidently | /ˈdɪfɪdəntli/ | adv. | 羞怯地，缺乏自信地 | he had said to her diffidently | red-badge-of-courage (2026-12-21) |
 | doggedly | /ˈdɔːɡɪdli/ | adv. | 固执地，顽强地 | She had doggedly peeled potatoes | red-badge-of-courage (2026-12-21) |
 | distrust | /dɪsˈtrʌst/ | n./v. | 怀疑，不信任 | looked upon the war in his own country with distrust | red-badge-of-courage (2026-12-21) |
+| dame | /deɪm/ | n. | 夫人，老太太（旧时尊称） | fair young girls and white-headed dames crowding in from all quarters | the-fighting-cricket (2026-12-22) |

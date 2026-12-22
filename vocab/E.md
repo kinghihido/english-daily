@@ -90,3 +90,5 @@
 | elaborate | /ɪˈlæbərət/ | adj. | 精心制作的，详尽的 | he drew a loud and elaborate plan of a very brilliant campaign | red-badge-of-courage (2026-12-21) |
 | expectancy | /ɪkˈspektənsi/ | n. | 期待，盼望 | the light of excitement and expectancy in his eyes | red-badge-of-courage (2026-12-21) |
 | enthusiast | /ɪnˈθuːziæst/ | n. | 狂热者，热心人 | as some enthusiast jerked the rope frantically | red-badge-of-courage (2026-12-21) |
+| exact | /ɪɡˈzækt/ | v. | 强求，勒索，索取 | levies of crickets being exacted from the people as a tax | the-fighting-cricket (2026-12-22) |
+| espy | /ɪˈspaɪ/ | v. | 瞥见，发现（es-pied 为过去式） | looking carefully about, he espied it once more, no longer the same in appearance | the-fighting-cricket (2026-12-22) |
