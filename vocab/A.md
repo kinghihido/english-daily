@@ -112,3 +112,7 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | awe | /ɔː/ | n. | 敬畏，惊惧 | all standing there in awe waiting for the answer | the-fighting-cricket (2026-12-22) |
 | a grain of mustard-seed | /ə ɡreɪn əv ˈmʌstədsiːd/ | phr. | 一粒芥籽（喻极微小之物） | He might as well have been looking for a needle or a grain of mustard-seed | the-fighting-cricket (2026-12-22) |
 | adversary | /ˈædvəsəri/ | n. | 对手，敌手 | then it fell upon its adversary with such fury | the-fighting-cricket (2026-12-22) |
+| aestheticism | /ˌiːsˈθetɪsɪzəm/ | n. | 唯美主义，审美主义 | the full enjoyment of aestheticism in the tea-room itself | the-book-of-tea (2026-12-23) |
+| anteroom | /ˈæntiruːm/ | n. | 前厅，预备室 | an anteroom (midsuya) where the tea utensils are washed | the-book-of-tea (2026-12-23) |
+| alcove | /ˈælkəʊv/ | n. | 壁龛，凹室 | except for a central alcove in which | the-book-of-tea (2026-12-23) |
+| allegory | /ˈæləɡəri/ | n. | 寓言，象征 | an allegory based on the theory of the non-existence of space | the-book-of-tea (2026-12-23) |

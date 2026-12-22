@@ -38,3 +38,4 @@
 | vessel | /ˈvesl/ | n. | 容器，器皿；船 | a solid substance with no vessel to contain it | chemical-history-of-a-candle-lecture1 (2026-12-17) |
 | varnished | /ˈvɑːnɪʃt/ | adj. | 上过漆的，油亮的 | with gleams of varnished sprits | heart-of-darkness-ch1 (2026-12-18) |
 | vanquish | /ˈvæŋkwɪʃ/ | v. | 击败，征服 | all of which it vanquished without exception | the-fighting-cricket (2026-12-22) |
+| verdure | /ˈvɜːdʒə(r)/ | n. | 青翠，新绿 | shining with a fresh verdure | the-book-of-tea (2026-12-23) |

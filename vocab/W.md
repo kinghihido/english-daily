@@ -41,3 +41,4 @@
 | wax | /wæks/ | v. | 变成，渐渐成为（古语，wax not old 即「不老」） | her lovely golden sandals that wax not old | odyssey-book1 (2026-12-19) |
 | wreathe | /riːð/ | v. | 缭绕，盘绕；（烟）袅袅上升 | the smoke ... wreathed into the room | red-badge-of-courage (2026-12-21) |
 | without exception | /wɪˈðaʊt ɪkˈsepʃn/ | phr. | 毫无例外 | all of which it vanquished without exception | the-fighting-cricket (2026-12-22) |
+| waning | /ˈweɪnɪŋ/ | adj. | 渐弱的，将尽的 | In the waning light | the-book-of-tea (2026-12-23) |

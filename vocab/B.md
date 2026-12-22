@@ -77,3 +77,5 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bout | /baʊt/ | n. | 一回，一局（较量/争斗） | a young fellow of the village, who had a fine cricket which used to win every bout it fought | the-fighting-cricket (2026-12-22) |
 | by dint of | /baɪ dɪnt əv/ | phr. | 凭借，靠……之力 | By dint of tickling it was roused at last | the-fighting-cricket (2026-12-22) |
 | bristle | /ˈbrɪsl/ | n. | 短硬毛，鬃毛 | even though tickled with a pig’s bristle | the-fighting-cricket (2026-12-22) |
+| barren | /ˈbærən/ | adj. | 空荡的，寸草不生的 | appears to foreigners almost barren | the-book-of-tea (2026-12-23) |
+| brocade | /brəʊˈkeɪd/ | n. | 锦缎，织锦 | scraps of the brocade of autumn! | the-book-of-tea (2026-12-23) |

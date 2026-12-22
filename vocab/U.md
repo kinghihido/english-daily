@@ -38,3 +38,5 @@
 | unselfish | /ʌnˈselfɪʃ/ | adj. | 无私的，不自私的 | and an unselfish belief in the idea | heart-of-darkness-ch1 (2026-12-18) |
 | unerring | /ʌnˈɜːrɪŋ/ | adj. | 万无一失的，准确无误的 | declare to the lady of the braided tresses our unerring counsel | odyssey-book1 (2026-12-19) |
 | unavailing | /ˌʌnəˈveɪlɪŋ/ | adj. | 徒劳的，无效的 | Instantaneously the cricket made a spring forward and was gone; and all efforts to catch it again were unavailing. | the-fighting-cricket (2026-12-22) |
+| unobtrusive | /ˌʌnəbˈtruːsɪv/ | adj. | 不显眼的，素净的 | garments of unobtrusive colors | the-book-of-tea (2026-12-23) |
+| unscrupulous | /ʌnˈskruːpjələs/ | adj. | 毫无顾忌的，蛮横的 | with the unscrupulous zeal of the Dutch housewife | the-book-of-tea (2026-12-23) |

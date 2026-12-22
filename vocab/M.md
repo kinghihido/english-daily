@@ -55,3 +55,5 @@
 | melancholy | /ˈmelənkəli/ | n./adj. | 忧郁，伤感；忧郁的 | from sweet melancholy to violent passions | werther-book1 (2026-12-20) |
 | mingle | /ˈmɪŋɡl/ | v. | 混合；交往，参与 | he was about to mingle in one of those great affairs | red-badge-of-courage (2026-12-21) |
 | magistrate | /ˈmædʒɪstreɪt/ | n. | 地方行政官，县令 | the magistrate of Hua-yin, wishing to make friends with the Governor | the-fighting-cricket (2026-12-22) |
+| mother-of-pearl | /ˌmʌðər əv ˈpɜːl/ | n. | 珍珠母，螺钿 | inlaid with mirrors and mother-of-pearl | the-book-of-tea (2026-12-23) |
+| mellow | /ˈmeləʊ/ | adj. | 柔和的，温润醇厚的 | bathing in the sweet unconsciousness of a mellow spiritual light | the-book-of-tea (2026-12-23) |

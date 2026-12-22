@@ -33,3 +33,5 @@
 | ordained | /ɔːˈdeɪnd/ | v. | 命定，规定（ordain 的过去分词） | wherein the gods had ordained that he should return home to Ithaca | odyssey-book1 (2026-12-19) |
 | oblique | /əˈbliːk/ | adj. | 斜的，倾斜的；间接的 | A small window shot an oblique square of whiter light | red-badge-of-courage (2026-12-21) |
 | omen | /ˈoʊmən/ | n. | 预兆，征兆 | He could not accept with assurance an omen | red-badge-of-courage (2026-12-21) |
+| orthodox | /ˈɔːθədɒks/ | adj. | 正统的，传统的 | The size of the orthodox tea-room | the-book-of-tea (2026-12-23) |
+| obeisance | /əʊˈbeɪsns/ | n. | 鞠躬，致敬礼 | first making obeisance to the picture or flower arrangement | the-book-of-tea (2026-12-23) |

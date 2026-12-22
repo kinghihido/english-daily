@@ -150,3 +150,7 @@
 | seminary | /ˈsemɪneri/ | n. | 学校，神学院；学院 | he had gone to the seminary to bid adieu | red-badge-of-courage (2026-12-21) |
 | stiff and stark | /stɪf ənd stɑːk/ | phr. | 僵直不动的（多指死尸或冻僵） | there he lay stiff and stark, until suddenly he heard the chirping of a cricket | the-fighting-cricket (2026-12-22) |
 | snap up | /snæp ʌp/ | phr.v. | 一把攫住，抢着吞下 | In another moment it would have been snapped up | the-fighting-cricket (2026-12-22) |
+| soughing | /ˈsaʊɪŋ/ | n. | （风穿林木的）飒飒声 | the soughing of pines on some faraway hill | the-book-of-tea (2026-12-23) |
+| subdued | /səbˈdjuːd/ | adj. | 柔和的，幽暗低沉的 | the light in the room is subdued | the-book-of-tea (2026-12-23) |
+| secular | /ˈsekjələ(r)/ | adj. | 世俗的，非宗教的 | whether secular or ecclesiastical | the-book-of-tea (2026-12-23) |
+| sober | /ˈsəʊbə(r)/ | adj. | 素淡的，沉静的 | Everything is sober in tint from the ceiling to the floor | the-book-of-tea (2026-12-23) |

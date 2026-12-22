@@ -92,3 +92,7 @@
 | enthusiast | /ɪnˈθuːziæst/ | n. | 狂热者，热心人 | as some enthusiast jerked the rope frantically | red-badge-of-courage (2026-12-21) |
 | exact | /ɪɡˈzækt/ | v. | 强求，勒索，索取 | levies of crickets being exacted from the people as a tax | the-fighting-cricket (2026-12-22) |
 | espy | /ɪˈspaɪ/ | v. | 瞥见，发现（es-pied 为过去式） | looking carefully about, he espied it once more, no longer the same in appearance | the-fighting-cricket (2026-12-22) |
+| ephemeral | /ɪˈfemərəl/ | adj. | 短暂的，转瞬即逝的 | an ephemeral structure built to house a poetic impulse | the-book-of-tea (2026-12-23) |
+| ecclesiastical | /ɪˌkliːziˈæstɪkl/ | adj. | 教会的，寺院相关的 | whether secular or ecclesiastical | the-book-of-tea (2026-12-23) |
+| emulation | /ˌemjʊˈleɪʃn/ | n. | 效仿，努力赶超 | resulted from emulation of the Zen monastery | the-book-of-tea (2026-12-23) |
+| edification | /ˌedɪfɪˈkeɪʃn/ | n. | 教化，精神启迪 | where paintings and flowers are placed for the edification of the guests | the-book-of-tea (2026-12-23) |

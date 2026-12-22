@@ -65,3 +65,4 @@
 | trifle | /ˈtraɪfl/ | n. | 少许，一点点（钱/物） | Ch‘êng’s wife, putting together a trifle of money | the-fighting-cricket (2026-12-22) |
 | tend | /tend/ | v. | 照料，看护 | Ch‘êng tended it most lovingly, waiting for the time when the magistrate should call | the-fighting-cricket (2026-12-22) |
 | thatched | /θætʃt/ | adj. | 茅草盖顶的 | as they sat facing each other in silence in their thatched and smokeless hut | the-fighting-cricket (2026-12-22) |
+| taboo | /təˈbuː/ | v./adj. | 忌避；被禁忌的 | everything suggestive of recent acquirement being tabooed | the-book-of-tea (2026-12-23) |

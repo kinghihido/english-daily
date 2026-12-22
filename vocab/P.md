@@ -125,3 +125,5 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | prolonged | /prəˈlɔːŋd/ | adj. | 持久的，长时间的 | made him shiver in a prolonged ecstasy of excitement | red-badge-of-courage (2026-12-21) |
 | prostrate | /ˈprɒstreɪt/ | v. | 俯伏，拜倒（prostrate oneself） | prostrated themselves twice, while the soothsayer stood by the side | the-fighting-cricket (2026-12-22) |
 | petitioner | /pəˈtɪʃənə(r)/ | n. | 求告者，请愿人 | the soothsayer said that the petitioner’s desire would be accomplished | the-fighting-cricket (2026-12-22) |
+| patronage | /ˈpætrənɪdʒ/ | n. | 庇护，赞助 | under the patronage of Taiko-Hideyoshi | the-book-of-tea (2026-12-23) |
+| purism | /ˈpjʊərɪzəm/ | n. | 纯粹主义，尚简 | The simplicity and purism of the tea-room | the-book-of-tea (2026-12-23) |

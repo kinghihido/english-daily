@@ -110,3 +110,7 @@
 | incense | /ˈɪnsens/ | n. | 香，熏香 | placing some money on the altar, burnt her incense and prostrated herself | the-fighting-cricket (2026-12-22) |
 | in high glee | /ɪn haɪ ɡliː/ | phr. | 兴高采烈地 | he returned home in high glee to receive the congratulations of his family | the-fighting-cricket (2026-12-22) |
 | intellect | /ˈɪntəlekt/ | n. | 智力，神智 | A few months afterwards Ch‘êng’s son recovered his intellect | the-fighting-cricket (2026-12-22) |
+| inculcate | /ˈɪnkʌlkeɪt/ | v. | 灌输，谆谆教导 | and was intended to inculcate humility | the-book-of-tea (2026-12-23) |
+| inlaid | /ˌɪnˈleɪd/ | adj. | 镶嵌的 | many-coloured and inlaid with mirrors and mother-of-pearl | the-book-of-tea (2026-12-23) |
+| ingenuity | /ˌɪndʒəˈnjuːəti/ | n. | 巧思，独创性 | Great was the ingenuity displayed by the tea-masters | the-book-of-tea (2026-12-23) |
+| immaculate | /ɪˈmækjələt/ | adj. | 一尘不染的，完美洁净的 | both immaculately white and new | the-book-of-tea (2026-12-23) |

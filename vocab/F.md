@@ -72,3 +72,4 @@
 | futile | /ˈfjuːtl/ | adj. | 徒劳的，无效的 | numbers making futile bids for the popular attention | red-badge-of-courage (2026-12-21) |
 | flimsy | /ˈflɪmzi/ | adj. | 脆弱的，不结实的；站不住脚的 | this flimsy chimney of clay and sticks | red-badge-of-courage (2026-12-21) |
 | frantically | /ˈfræntɪkli/ | adv. | 发疯似地，狂乱地 | some enthusiast jerked the rope frantically | red-badge-of-courage (2026-12-21) |
+| forethought | /ˈfɔːθɔːt/ | n. | 先见之明，预先筹划 | the result of profound artistic forethought | the-book-of-tea (2026-12-23) |
