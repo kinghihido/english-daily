@@ -45,3 +45,4 @@
 | lurid | /ˈlʊərɪd/ | adj. | 火红的，怵目惊心的 | a lurid glare under the stars | heart-of-darkness-ch1 (2026-12-18) |
 | levy | /ˈlevi/ | n. | 征税；征敛（常指强制征收） | levies of crickets being exacted from the people as a tax | the-fighting-cricket (2026-12-22) |
 | lichen | /ˈlaɪkən/ | n. | 地衣 | moss and lichens are shining with a fresh verdure | the-book-of-tea (2026-12-23) |
+| lark | /lɑːk/ | n. | 云雀；爱玩闹的人 | Is that my little lark twittering out there? | a-dolls-house (2026-12-24) |

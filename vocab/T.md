@@ -66,3 +66,6 @@
 | tend | /tend/ | v. | 照料，看护 | Ch‘êng tended it most lovingly, waiting for the time when the magistrate should call | the-fighting-cricket (2026-12-22) |
 | thatched | /θætʃt/ | adj. | 茅草盖顶的 | as they sat facing each other in silence in their thatched and smokeless hut | the-fighting-cricket (2026-12-22) |
 | taboo | /təˈbuː/ | v./adj. | 忌避；被禁忌的 | everything suggestive of recent acquirement being tabooed | the-book-of-tea (2026-12-23) |
+| twitter | /ˈtwɪtə(r)/ | v. | 啁啾，吱吱叫 | Is that my little lark twittering out there? | a-dolls-house (2026-12-24) |
+| thoughtless | /ˈθɔːtləs/ | adj. | 欠考虑的，光顾着说没顾及人的 | What a thoughtless creature I am | a-dolls-house (2026-12-24) |
+| timid | /ˈtɪmɪd/ | adj. | 胆怯的，羞怯的 | in a dejected and timid voice | a-dolls-house (2026-12-24) |

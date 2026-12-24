@@ -99,3 +99,7 @@
 | dame | /deɪm/ | n. | 夫人，老太太（旧时尊称） | fair young girls and white-headed dames crowding in from all quarters | the-fighting-cricket (2026-12-22) |
 | din | /dɪn/ | n. | 喧嚣，嘈杂声 | far away from the dust and din of civilisation | the-book-of-tea (2026-12-23) |
 | devoid | /dɪˈvɔɪd/ | adj. | 全无的，毫无……的 | it is devoid of ornamentation except for what may be placed in it | the-book-of-tea (2026-12-23) |
+| debt | /det/ | n. | 债务，欠款 | There can be no freedom or beauty about a home life that depends on borrowing and debt | a-dolls-house (2026-12-24) |
+| droop | /druːp/ | v. | 垂下，耷拉；情绪低落 | my little skylark must not droop her wings | a-dolls-house (2026-12-24) |
+| deal | /diːl/ | n. | 大量，许多（a deal of） | but she uses up a deal of money | a-dolls-house (2026-12-24) |
+| dejected | /dɪˈdʒektɪd/ | adj. | 沮丧的，垂头丧气的 | in a dejected and timid voice | a-dolls-house (2026-12-24) |

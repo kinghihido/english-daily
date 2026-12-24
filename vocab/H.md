@@ -56,3 +56,5 @@
 | hump-backed | /ˈhʌmpbækt/ | adj. | 驼背的 | a hump-backed fortune-teller of great skill arrived at the village | the-fighting-cricket (2026-12-22) |
 | hard by | /hɑːd baɪ/ | phr. | 紧挨着，就在近旁 | Hard by was a frog, which seemed to be engaged in putting itself into various kinds of attitudes. | the-fighting-cricket (2026-12-22) |
 | handsomely | /ˈhænsəmli/ | adv. | 丰厚地，慷慨地 | The Governor, too, rewarded Ch‘êng handsomely | the-fighting-cricket (2026-12-22) |
+| horrid | /ˈhɒrɪd/ | adj. | 可怕的，叫人浑身发毛的 | Oh! don’t say such horrid things. | a-dolls-house (2026-12-24) |
+| housekeeping | /ˈhaʊskiːpɪŋ/ | n. | 家务，家政开销 | what a lot is wanted for housekeeping at Christmas-time | a-dolls-house (2026-12-24) |

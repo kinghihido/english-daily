@@ -127,3 +127,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | petitioner | /pəˈtɪʃənə(r)/ | n. | 求告者，请愿人 | the soothsayer said that the petitioner’s desire would be accomplished | the-fighting-cricket (2026-12-22) |
 | patronage | /ˈpætrənɪdʒ/ | n. | 庇护，赞助 | under the patronage of Taiko-Hideyoshi | the-book-of-tea (2026-12-23) |
 | purism | /ˈpjʊərɪzəm/ | n. | 纯粹主义，尚简 | The simplicity and purism of the tea-room | the-book-of-tea (2026-12-23) |
+| porter | /ˈpɔːtə(r)/ | n. | 搬运工，脚夫 | through it is seen a PORTER who is carrying a Christmas Tree | a-dolls-house (2026-12-24) |
+| precious | /ˈpreʃəs/ | adj. | 极少的（precious little 几乎没有）；珍贵的 | But there was precious little result, Nora. | a-dolls-house (2026-12-24) |
+| plucky | /ˈplʌki/ | adj. | 有胆气的，果敢的 | and have taken this long journey in winter—that was plucky of you | a-dolls-house (2026-12-24) |

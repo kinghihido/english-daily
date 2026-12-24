@@ -141,3 +141,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | chasteness | /ˈtʃeɪstnəs/ | n. | 简素，纯净无华 | extreme simplicity and chasteness of its scheme of decoration | the-book-of-tea (2026-12-23) |
 | conflagration | /ˌkɒnfləˈɡreɪʃn/ | n. | 大火，火灾 | in the disastrous conflagrations of centuries | the-book-of-tea (2026-12-23) |
 | conducive | /kənˈdjuːsɪv/ | adj. | 有助于……的，促成的 | a fresh sensation conducive to the full enjoyment | the-book-of-tea (2026-12-23) |
+| cautiously | /ˈkɔːʃəsli/ | adv. | 小心翼翼地，谨慎地 | then goes cautiously to her husband’s door and listens | a-dolls-house (2026-12-24) |
+| confectioner | /kənˈfekʃənə(r)/ | n. | 糖果商，糕点师 | Hasn’t she paid a visit to the confectioner’s? | a-dolls-house (2026-12-24) |
+| cosy | /ˈkəʊzi/ | adj. | 温暖舒适的，自在的 | Now we will sit down by the stove, and be cosy | a-dolls-house (2026-12-24) |

@@ -154,3 +154,9 @@
 | subdued | /səbˈdjuːd/ | adj. | 柔和的，幽暗低沉的 | the light in the room is subdued | the-book-of-tea (2026-12-23) |
 | secular | /ˈsekjələ(r)/ | adj. | 世俗的，非宗教的 | whether secular or ecclesiastical | the-book-of-tea (2026-12-23) |
 | sober | /ˈsəʊbə(r)/ | adj. | 素淡的，沉静的 | Everything is sober in tint from the ceiling to the floor | the-book-of-tea (2026-12-23) |
+| sixpence | /ˈsɪkspəns/ | n. | 六便士（旧英币） | Sixpence. | a-dolls-house (2026-12-24) |
+| shilling | /ˈʃɪlɪŋ/ | n. | 先令（旧英币，十二便士） | There is a shilling. No, keep the change. | a-dolls-house (2026-12-24) |
+| spendthrift | /ˈspendθrɪft/ | n./adj. | 挥霍者；挥霍无度的 | Has my little spendthrift been wasting money again? | a-dolls-house (2026-12-24) |
+| slate | /sleɪt/ | n. | 石板，石瓦 | and then on New Year’s Eve a slate fell on my head | a-dolls-house (2026-12-24) |
+| skylark | /ˈskaɪlɑːk/ | n. | 云雀（比 lark 更富文学色彩） | my little skylark must not droop her wings | a-dolls-house (2026-12-24) |
+| steamer | /ˈstiːmə(r)/ | n. | 汽船，轮船 | I arrived by steamer this morning. | a-dolls-house (2026-12-24) |

@@ -96,3 +96,5 @@
 | ecclesiastical | /ɪˌkliːziˈæstɪkl/ | adj. | 教会的，寺院相关的 | whether secular or ecclesiastical | the-book-of-tea (2026-12-23) |
 | emulation | /ˌemjʊˈleɪʃn/ | n. | 效仿，努力赶超 | resulted from emulation of the Zen monastery | the-book-of-tea (2026-12-23) |
 | edification | /ˌedɪfɪˈkeɪʃn/ | n. | 教化，精神启迪 | where paintings and flowers are placed for the edification of the guests | the-book-of-tea (2026-12-23) |
+| extravagantly | /ɪkˈstrævəɡəntli/ | adv. | 奢侈地，铺张地 | furnished comfortably and tastefully, but not extravagantly | a-dolls-house (2026-12-24) |
+| economise | /ɪˈkɒnəmaɪz/ | v. | 节省，节约 | This is the first Christmas that we have not needed to economise | a-dolls-house (2026-12-24) |

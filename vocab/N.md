@@ -18,3 +18,5 @@
 | nautical | /ˈnɔːtɪkl/ | adj. | 航海的，海上的 | separated by a distance of more than seven hundred nautical leagues | 20000-leagues-ch1 (2026-12-15) |
 | necessary | /ˈnesəsri/ | n./adj. | 必需品；必要的 | by hard labour, want of necessaries | robinson-crusoe-ch1 (2026-12-16) |
 | nymph | /nɪmf/ | n. | 仙女，宁芙（希腊神话中的自然女神） | the lady nymph Calypso held, that fair goddess | odyssey-book1 (2026-12-19) |
+| nibble | /ˈnɪbl/ | v. | 小口地咬，一点点啃 | Not been nibbling sweets? | a-dolls-house (2026-12-24) |
+| nuisance | /ˈnjuːsns/ | n. | 讨厌的事，麻烦 | There’s some one at the door. What a nuisance! | a-dolls-house (2026-12-24) |

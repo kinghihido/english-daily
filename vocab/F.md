@@ -73,3 +73,5 @@
 | flimsy | /ˈflɪmzi/ | adj. | 脆弱的，不结实的；站不住脚的 | this flimsy chimney of clay and sticks | red-badge-of-courage (2026-12-21) |
 | frantically | /ˈfræntɪkli/ | adv. | 发疯似地，狂乱地 | some enthusiast jerked the rope frantically | red-badge-of-courage (2026-12-21) |
 | forethought | /ˈfɔːθɔːt/ | n. | 先见之明，预先筹划 | the result of profound artistic forethought | the-book-of-tea (2026-12-23) |
+| footlights | /ˈfʊtlaɪts/ | n. | 脚灯（舞台前缘的照明灯） | and on the same side, nearer the footlights, a stove | a-dolls-house (2026-12-24) |
+| featherhead | /ˈfeðəhed/ | n. | 没主意的轻浮人，小傻瓜 | The same little featherhead! | a-dolls-house (2026-12-24) |

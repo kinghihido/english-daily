@@ -42,3 +42,4 @@
 | wreathe | /riːð/ | v. | 缭绕，盘绕；（烟）袅袅上升 | the smoke ... wreathed into the room | red-badge-of-courage (2026-12-21) |
 | without exception | /wɪˈðaʊt ɪkˈsepʃn/ | phr. | 毫无例外 | all of which it vanquished without exception | the-fighting-cricket (2026-12-22) |
 | waning | /ˈweɪnɪŋ/ | adj. | 渐弱的，将尽的 | In the waning light | the-book-of-tea (2026-12-23) |
+| wheedle | /ˈwiːdl/ | v. | 用软话哄骗，套取 | You always find some new way of wheedling money out of me | a-dolls-house (2026-12-24) |

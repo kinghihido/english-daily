@@ -9,3 +9,4 @@
 | quagmire | /ˈkwæɡmaɪə/ | n. | 沼泽，泥泞地 | we had made it a mere Quagmire | franklin-autobiography-opening (2026-11-19) |
 | quenchless | /ˈkwentʃləs/ | adj. | 无法平息的，不可扑灭的 | that hath been wroth continually with quenchless anger for the Cyclops' sake | odyssey-book1 (2026-12-19) |
 | quells | /kwelz/ | v. | 镇压，制服，平息（quell 的第三人称单数） | wherewith she quells the ranks of heroes with whomsoever she is wroth | odyssey-book1 (2026-12-19) |
+| quarter | /ˈkwɔːtə(r)/ | n. | 一季度（三个月） | it will be a whole quarter before the salary is due | a-dolls-house (2026-12-24) |

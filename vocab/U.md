@@ -40,3 +40,5 @@
 | unavailing | /ˌʌnəˈveɪlɪŋ/ | adj. | 徒劳的，无效的 | Instantaneously the cricket made a spring forward and was gone; and all efforts to catch it again were unavailing. | the-fighting-cricket (2026-12-22) |
 | unobtrusive | /ˌʌnəbˈtruːsɪv/ | adj. | 不显眼的，素净的 | garments of unobtrusive colors | the-book-of-tea (2026-12-23) |
 | unscrupulous | /ʌnˈskruːpjələs/ | adj. | 毫无顾忌的，蛮横的 | with the unscrupulous zeal of the Dutch housewife | the-book-of-tea (2026-12-23) |
+| uneasy | /ʌnˈiːzi/ | adj. | 不安的，局促的 | you are looking rather—what shall I say—rather uneasy today? | a-dolls-house (2026-12-24) |
+| usher | /ˈʌʃə(r)/ | v. | 领入，引座 | The MAID ushers in Mrs Linde, who is in travelling dress | a-dolls-house (2026-12-24) |

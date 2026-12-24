@@ -82,3 +82,5 @@
 | rebellion | /rɪˈbeljən/ | n. | 反抗，叛乱 | he had made firm rebellion against this yellow light | red-badge-of-courage (2026-12-21) |
 | rear | /rɪə(r)/ | v. | 饲养，培育 | people who had nothing else to do to catch and rear them for this purpose | the-fighting-cricket (2026-12-22) |
 | rouse | /raʊz/ | v. | 唤醒，激起 | By dint of tickling it was roused at last | the-fighting-cricket (2026-12-22) |
+| reveal | /rɪˈviːl/ | v. | 揭晓，透露 | They will all be revealed tonight when the Christmas Tree is lit | a-dolls-house (2026-12-24) |
+| recognise | /ˈrekəɡnaɪz/ | v. | 认出，辨认出 | You don’t recognise me, I suppose. | a-dolls-house (2026-12-24) |
