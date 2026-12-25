@@ -69,3 +69,6 @@
 | twitter | /ˈtwɪtə(r)/ | v. | 啁啾，吱吱叫 | Is that my little lark twittering out there? | a-dolls-house (2026-12-24) |
 | thoughtless | /ˈθɔːtləs/ | adj. | 欠考虑的，光顾着说没顾及人的 | What a thoughtless creature I am | a-dolls-house (2026-12-24) |
 | timid | /ˈtɪmɪd/ | adj. | 胆怯的，羞怯的 | in a dejected and timid voice | a-dolls-house (2026-12-24) |
+| turmoil | /ˈtɜːmɔɪl/ | n. | 剧烈翻腾，骚动 | the island moved with a great turmoil | sindbad-the-sailor (2026-12-25) |
+| tether | /ˈteðə(r)/ | v. | 拴住，系住（牲口） | She was tethered to a stake on the shore | sindbad-the-sailor (2026-12-25) |
+| trivial | /ˈtrɪviəl/ | adj. | 琐碎的，无关紧要的 | I narrated to him many trivial things | sindbad-the-sailor (2026-12-25) |

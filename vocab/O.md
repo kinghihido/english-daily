@@ -35,3 +35,5 @@
 | omen | /ˈoʊmən/ | n. | 预兆，征兆 | He could not accept with assurance an omen | red-badge-of-courage (2026-12-21) |
 | orthodox | /ˈɔːθədɒks/ | adj. | 正统的，传统的 | The size of the orthodox tea-room | the-book-of-tea (2026-12-23) |
 | obeisance | /əʊˈbeɪsns/ | n. | 鞠躬，致敬礼 | first making obeisance to the picture or flower arrangement | the-book-of-tea (2026-12-23) |
+| overjoyed | /ˌəʊvəˈdʒɔɪd/ | adj. | 欣喜若狂的 | at sight of which I was overjoyed | sindbad-the-sailor (2026-12-25) |
+| open house | /ˈəʊpən haʊs/ | phr. | 敞门待客，来者不拒地款待 | For long seasons he kept open house | sindbad-the-sailor (2026-12-25) |

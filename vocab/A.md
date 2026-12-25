@@ -116,3 +116,5 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | anteroom | /ˈæntiruːm/ | n. | 前厅，预备室 | an anteroom (midsuya) where the tea utensils are washed | the-book-of-tea (2026-12-23) |
 | alcove | /ˈælkəʊv/ | n. | 壁龛，凹室 | except for a central alcove in which | the-book-of-tea (2026-12-23) |
 | allegory | /ˈæləɡəri/ | n. | 寓言，象征 | an allegory based on the theory of the non-existence of space | the-book-of-tea (2026-12-23) |
+| apt | /æpt/ | adj. | 恰当的，贴切的 | with an apt recitation dealing with the widely different lots | sindbad-the-sailor (2026-12-25) |
+| astride | /əˈstraɪd/ | prep./adv. | 跨坐在……之上 | Astride my wooden bowl I gazed longingly at the ship | sindbad-the-sailor (2026-12-25) |

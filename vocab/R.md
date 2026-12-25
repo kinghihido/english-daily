@@ -84,3 +84,7 @@
 | rouse | /raʊz/ | v. | 唤醒，激起 | By dint of tickling it was roused at last | the-fighting-cricket (2026-12-22) |
 | reveal | /rɪˈviːl/ | v. | 揭晓，透露 | They will all be revealed tonight when the Christmas Tree is lit | a-dolls-house (2026-12-24) |
 | recognise | /ˈrekəɡnaɪz/ | v. | 认出，辨认出 | You don’t recognise me, I suppose. | a-dolls-house (2026-12-24) |
+| recitation | /ˌresɪˈteɪʃn/ | n. | 吟诵，朗诵 | with an apt recitation dealing with the widely different lots | sindbad-the-sailor (2026-12-25) |
+| reception | /rɪˈsepʃn/ | n. | 招待会，盛大宴请 | held seven receptions on seven different days | sindbad-the-sailor (2026-12-25) |
+| revel | /ˈrevl/ | v. | 陶醉于，尽情享受（in） | revelling in the sight of things that God had set there | sindbad-the-sailor (2026-12-25) |
+| recompense | /ˈrekəmpens/ | v. | 报偿，酬谢 | he ceased not to recompense me with a liberal hand | sindbad-the-sailor (2026-12-25) |

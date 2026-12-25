@@ -144,3 +144,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | cautiously | /ˈkɔːʃəsli/ | adv. | 小心翼翼地，谨慎地 | then goes cautiously to her husband’s door and listens | a-dolls-house (2026-12-24) |
 | confectioner | /kənˈfekʃənə(r)/ | n. | 糖果商，糕点师 | Hasn’t she paid a visit to the confectioner’s? | a-dolls-house (2026-12-24) |
 | cosy | /ˈkəʊzi/ | adj. | 温暖舒适的，自在的 | Now we will sit down by the stove, and be cosy | a-dolls-house (2026-12-24) |
+| consort | /kənˈsɔːt/ | v. | 交往，厮混（with） | consorting with the richest young men of Baghdad | sindbad-the-sailor (2026-12-25) |
+| courteously | /ˈkɜːtiəsli/ | adv. | 彬彬有礼地 | He greeted me very courteously and bade me tell him my story | sindbad-the-sailor (2026-12-25) |
+| cast anchor | /kɑːst ˈæŋkə(r)/ | phr. | 抛锚停泊 | And here our ship cast anchor and we landed | sindbad-the-sailor (2026-12-25) |

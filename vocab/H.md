@@ -58,3 +58,4 @@
 | handsomely | /ˈhænsəmli/ | adv. | 丰厚地，慷慨地 | The Governor, too, rewarded Ch‘êng handsomely | the-fighting-cricket (2026-12-22) |
 | horrid | /ˈhɒrɪd/ | adj. | 可怕的，叫人浑身发毛的 | Oh! don’t say such horrid things. | a-dolls-house (2026-12-24) |
 | housekeeping | /ˈhaʊskiːpɪŋ/ | n. | 家务，家政开销 | what a lot is wanted for housekeeping at Christmas-time | a-dolls-house (2026-12-24) |
+| hoard | /hɔːd/ | n. | 积蓄，囤积的钱财 | With a part of my hoard I bought merchandise | sindbad-the-sailor (2026-12-25) |

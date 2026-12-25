@@ -160,3 +160,8 @@
 | slate | /sleɪt/ | n. | 石板，石瓦 | and then on New Year’s Eve a slate fell on my head | a-dolls-house (2026-12-24) |
 | skylark | /ˈskaɪlɑːk/ | n. | 云雀（比 lark 更富文学色彩） | my little skylark must not droop her wings | a-dolls-house (2026-12-24) |
 | steamer | /ˈstiːmə(r)/ | n. | 汽船，轮船 | I arrived by steamer this morning. | a-dolls-house (2026-12-24) |
+| spacious | /ˈspeɪʃəs/ | adj. | 宽敞的，开阔的 | his garden was spacious and beautiful | sindbad-the-sailor (2026-12-25) |
+| sumptuous | /ˈsʌmptʃuəs/ | adj. | 奢华的，铺张的 | living in a sumptuous manner | sindbad-the-sailor (2026-12-25) |
+| swoon | /swuːn/ | v. | 昏厥，晕倒 | Perchance I swooned, for I remembered naught else | sindbad-the-sailor (2026-12-25) |
+| stranded | /ˈstrændɪd/ | adj. | 搁浅的，被困住的 | until I found myself stranded upon a mountainous island | sindbad-the-sailor (2026-12-25) |
+| stow | /stəʊ/ | v. | 装货，妥帖收进（船舱） | having stowed all my goods in the hold of the ship | sindbad-the-sailor (2026-12-25) |

@@ -98,3 +98,4 @@
 | edification | /ˌedɪfɪˈkeɪʃn/ | n. | 教化，精神启迪 | where paintings and flowers are placed for the edification of the guests | the-book-of-tea (2026-12-23) |
 | extravagantly | /ɪkˈstrævəɡəntli/ | adv. | 奢侈地，铺张地 | furnished comfortably and tastefully, but not extravagantly | a-dolls-house (2026-12-24) |
 | economise | /ɪˈkɒnəmaɪz/ | v. | 节省，节约 | This is the first Christmas that we have not needed to economise | a-dolls-house (2026-12-24) |
+| ere | /eə(r)/ | prep./conj. | （古）在……之前 | but, ere I turned to flee, I beheld a man come forth | sindbad-the-sailor (2026-12-25) |

@@ -80,3 +80,5 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | barren | /ˈbærən/ | adj. | 空荡的，寸草不生的 | appears to foreigners almost barren | the-book-of-tea (2026-12-23) |
 | brocade | /brəʊˈkeɪd/ | n. | 锦缎，织锦 | scraps of the brocade of autumn! | the-book-of-tea (2026-12-23) |
 | bedstead | /ˈbedsted/ | n. | 床架 | a doll and dolly’s bedstead for Emmy | a-dolls-house (2026-12-24) |
+| barter | /ˈbɑːtə(r)/ | v. | 以物易物，做交易 | and everywhere we bartered, and bought and sold | sindbad-the-sailor (2026-12-25) |
+| benumbed | /bɪˈnʌmd/ | adj. | 麻木的，失去知觉的 | My limbs were benumbed | sindbad-the-sailor (2026-12-25) |

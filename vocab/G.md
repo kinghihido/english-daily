@@ -43,3 +43,6 @@
 | gulf | /ɡʌlf/ | n. | 鸿沟，隔阂；海湾 | He had felt the gulf now between them | red-badge-of-courage (2026-12-21) |
 | gorgeousness | /ˈɡɔːdʒəsnəs/ | n. | 绚烂，华丽 | the utmost gorgeousness of Arabian or Moorish effort | the-book-of-tea (2026-12-23) |
 | gilt | /ɡɪlt/ | adj. | 镀金的，烫金的 | I will wrap it up in beautiful gilt paper | a-dolls-house (2026-12-24) |
+| gird | /ɡɜːd/ | v. | 束紧（腰带）；gird oneself 整装待发 | and girded myself, resolving to travel to other lands | sindbad-the-sailor (2026-12-25) |
+| gigantic | /dʒaɪˈɡæntɪk/ | adj. | 巨大的，庞然的 | It seemed like a wild animal of gigantic size | sindbad-the-sailor (2026-12-25) |
+| groom | /ɡruːm/ | n. | 马夫，照料马匹的人 | I am one of the grooms of the King El-Mihraj | sindbad-the-sailor (2026-12-25) |

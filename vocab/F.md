@@ -75,3 +75,7 @@
 | forethought | /ˈfɔːθɔːt/ | n. | 先见之明，预先筹划 | the result of profound artistic forethought | the-book-of-tea (2026-12-23) |
 | footlights | /ˈfʊtlaɪts/ | n. | 脚灯（舞台前缘的照明灯） | and on the same side, nearer the footlights, a stove | a-dolls-house (2026-12-24) |
 | featherhead | /ˈfeðəhed/ | n. | 没主意的轻浮人，小傻瓜 | The same little featherhead! | a-dolls-house (2026-12-24) |
+| fabulous | /ˈfæbjələs/ | adj. | 神话般的，惊人地多的 | as to the source of his fabulous wealth | sindbad-the-sailor (2026-12-25) |
+| frolicking | /ˈfrɒlɪkɪŋ/ | n. | 嬉闹，欢腾 | your fires and your frolicking have awakened it | sindbad-the-sailor (2026-12-25) |
+| fathom | /ˈfæðəm/ | n. | 英寻（约 1.83 米的水深单位） | I was drawn down fathoms deep | sindbad-the-sailor (2026-12-25) |
+| free of price | /friː əv praɪs/ | phr. | 不花分文，白白得到 | thou desirest the goods for thyself free of price | sindbad-the-sailor (2026-12-25) |

@@ -58,3 +58,5 @@
 | mother-of-pearl | /ˌmʌðər əv ˈpɜːl/ | n. | 珍珠母，螺钿 | inlaid with mirrors and mother-of-pearl | the-book-of-tea (2026-12-23) |
 | mellow | /ˈmeləʊ/ | adj. | 柔和的，温润醇厚的 | bathing in the sweet unconsciousness of a mellow spiritual light | the-book-of-tea (2026-12-23) |
 | macaroons | /ˌmækəˈruːnz/ | n. | 杏仁小甜饼 | She takes a packet of macaroons from her pocket | a-dolls-house (2026-12-24) |
+| multitude | /ˈmʌltɪtjuːd/ | n. | 大批，众多（的人） | a multitude of guests was assembled to listen | sindbad-the-sailor (2026-12-25) |
+| morrow | /ˈmɒrəʊ/ | n. | （古/诗）明天，将来 | I used my inheritance with no thought for the morrow | sindbad-the-sailor (2026-12-25) |

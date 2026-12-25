@@ -46,3 +46,7 @@
 | levy | /ˈlevi/ | n. | 征税；征敛（常指强制征收） | levies of crickets being exacted from the people as a tax | the-fighting-cricket (2026-12-22) |
 | lichen | /ˈlaɪkən/ | n. | 地衣 | moss and lichens are shining with a fresh verdure | the-book-of-tea (2026-12-23) |
 | lark | /lɑːk/ | n. | 云雀；爱玩闹的人 | Is that my little lark twittering out there? | a-dolls-house (2026-12-24) |
+| lavish | /ˈlævɪʃ/ | v. | 慷慨地给予，大肆挥霍 | he lavished the good things of this life upon his guests | sindbad-the-sailor (2026-12-25) |
+| luscious | /ˈlʌʃəs/ | adj. | 甘美多汁的，诱人的 | I found luscious fruits and ate of them | sindbad-the-sailor (2026-12-25) |
+| lure | /lʊə(r)/ | v. | 引诱，诱使 | so that they may lure the sea-horses into our hands | sindbad-the-sailor (2026-12-25) |
+| leash | /liːʃ/ | v. | 用绳索拴住 | by means of this he leashed the sea-horse with great dexterity | sindbad-the-sailor (2026-12-25) |

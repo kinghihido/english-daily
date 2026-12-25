@@ -39,3 +39,4 @@
 | varnished | /ˈvɑːnɪʃt/ | adj. | 上过漆的，油亮的 | with gleams of varnished sprits | heart-of-darkness-ch1 (2026-12-18) |
 | vanquish | /ˈvæŋkwɪʃ/ | v. | 击败，征服 | all of which it vanquished without exception | the-fighting-cricket (2026-12-22) |
 | verdure | /ˈvɜːdʒə(r)/ | n. | 青翠，新绿 | shining with a fresh verdure | the-book-of-tea (2026-12-23) |
+| veracity | /vəˈræsəti/ | n. | 诚实，真实性 | hear me and then judge of my veracity | sindbad-the-sailor (2026-12-25) |
