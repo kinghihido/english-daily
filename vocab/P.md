@@ -131,3 +131,6 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | precious | /ˈpreʃəs/ | adj. | 极少的（precious little 几乎没有）；珍贵的 | But there was precious little result, Nora. | a-dolls-house (2026-12-24) |
 | plucky | /ˈplʌki/ | adj. | 有胆气的，果敢的 | and have taken this long journey in winter—that was plucky of you | a-dolls-house (2026-12-24) |
 | perchance | /pəˈtʃɑːns/ | adv. | （古）或许，兴许 | Perchance I swooned, for I remembered naught else | sindbad-the-sailor (2026-12-25) |
+| provisions | /prəˈvɪʒnz/ | n. | 粮草，给养 | with provisions enough to carry them a thousand | art-of-war (2026-12-26) |
+| protracted | /prəˈtræktɪd/ | adj. | 拖延的，旷日持久的 | if the campaign is protracted | art-of-war (2026-12-26) |
+| provender | /ˈprɒvəndə(r)/ | n. | 饲料，粮秣 | of his provender is equivalent to twenty | art-of-war (2026-12-26) |

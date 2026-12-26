@@ -82,3 +82,7 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bedstead | /ˈbedsted/ | n. | 床架 | a doll and dolly’s bedstead for Emmy | a-dolls-house (2026-12-24) |
 | barter | /ˈbɑːtə(r)/ | v. | 以物易物，做交易 | and everywhere we bartered, and bought and sold | sindbad-the-sailor (2026-12-25) |
 | benumbed | /bɪˈnʌmd/ | adj. | 麻木的，失去知觉的 | My limbs were benumbed | sindbad-the-sailor (2026-12-25) |
+| benevolence | /bəˈnevələns/ | n. | 仁爱，仁慈 | the virtues of wisdom, sincerity, benevolence, courage and strictness | art-of-war (2026-12-26) |
+| baulk | /bɔːk/ | v. | 挫败，阻挠（亦作 balk） | the highest form of generalship is to baulk the enemy's plans | art-of-war (2026-12-26) |
+| besiege | /bɪˈsiːdʒ/ | v. | 围攻，围困 | and the worst policy of all is to besiege walled cities | art-of-war (2026-12-26) |
+| bulwark | /ˈbʊlwək/ | n. | 壁垒，屏障，柱石 | Now the general is the bulwark of the State | art-of-war (2026-12-26) |

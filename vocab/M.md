@@ -60,3 +60,5 @@
 | macaroons | /ˌmækəˈruːnz/ | n. | 杏仁小甜饼 | She takes a packet of macaroons from her pocket | a-dolls-house (2026-12-24) |
 | multitude | /ˈmʌltɪtjuːd/ | n. | 大批，众多（的人） | a multitude of guests was assembled to listen | sindbad-the-sailor (2026-12-25) |
 | morrow | /ˈmɒrəʊ/ | n. | （古/诗）明天，将来 | I used my inheritance with no thought for the morrow | sindbad-the-sailor (2026-12-25) |
+| marshalling | /ˈmɑːʃəlɪŋ/ | n. | 整编，布列（marshal 动名词） | the marshalling of the army in its proper subdivisions | art-of-war (2026-12-26) |
+| mantlets | /ˈmæntlɪts/ | n. | 攻城掩体，遮蔽盾牌 | The preparation of mantlets, movable shelters, and various implements of war | art-of-war (2026-12-26) |

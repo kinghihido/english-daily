@@ -37,3 +37,4 @@
 | obeisance | /əʊˈbeɪsns/ | n. | 鞠躬，致敬礼 | first making obeisance to the picture or flower arrangement | the-book-of-tea (2026-12-23) |
 | overjoyed | /ˌəʊvəˈdʒɔɪd/ | adj. | 欣喜若狂的 | at sight of which I was overjoyed | sindbad-the-sailor (2026-12-25) |
 | open house | /ˈəʊpən haʊs/ | phr. | 敞门待客，来者不拒地款待 | For long seasons he kept open house | sindbad-the-sailor (2026-12-25) |
+| on no account | /ɒn nəʊ əˈkaʊnt/ | phr. | 决不，无论如何不可 | it is a subject of inquiry which can on no account be neglected | art-of-war (2026-12-26) |

@@ -59,3 +59,5 @@
 | horrid | /ˈhɒrɪd/ | adj. | 可怕的，叫人浑身发毛的 | Oh! don’t say such horrid things. | a-dolls-house (2026-12-24) |
 | housekeeping | /ˈhaʊskiːpɪŋ/ | n. | 家务，家政开销 | what a lot is wanted for housekeeping at Christmas-time | a-dolls-house (2026-12-24) |
 | hoard | /hɔːd/ | n. | 积蓄，囤积的钱财 | With a part of my hoard I bought merchandise | sindbad-the-sailor (2026-12-25) |
+| hearkens | /ˈhɑːkənz/ | v. | 倾听，听从（hearken 三单，古体） | The general that hearkens to my counsel and acts upon it | art-of-war (2026-12-26) |
+| hobbling | /ˈhɒblɪŋ/ | n./v. | 束缚手脚，牵制（hobble 动名词） | This is called hobbling the army. | art-of-war (2026-12-26) |

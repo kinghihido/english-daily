@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-26 | The Art of War — Chapters I–III: Laying Plans, Waging War & Attack by Stratagem | 战略论著 |
 | 2026-12-25 | [Sindbad the Sailor — The First Voyage (Frame Opening & Complete First Voyage)](articles/2026-12-25-sindbad-the-sailor.md) | 民间故事 · Folklore / Frame Narrative · Maritime Adventure · Arabian Nights (Public Domain) |
 | 2026-12-24 | [A Doll's House — Act I (Opening): The Christmas Tree & The Stranger](articles/2026-12-24-a-dolls-house.md) | 戏剧 · Modern Drama / Social Problem Play · Ibsenite Realism (Public Domain) |
 | 2026-12-23 | [The Book of Tea — Chapter IV: The Tea-Room (Opening)](articles/2026-12-23-the-book-of-tea.md) | 美学随笔 · Aesthetic / Cultural Essay · Japanese Arts & Zen (Public Domain) |

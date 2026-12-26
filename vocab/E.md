@@ -99,3 +99,9 @@
 | extravagantly | /ɪkˈstrævəɡəntli/ | adv. | 奢侈地，铺张地 | furnished comfortably and tastefully, but not extravagantly | a-dolls-house (2026-12-24) |
 | economise | /ɪˈkɒnəmaɪz/ | v. | 节省，节约 | This is the first Christmas that we have not needed to economise | a-dolls-house (2026-12-24) |
 | ere | /eə(r)/ | prep./conj. | （古）在……之前 | but, ere I turned to flee, I beheld a man come forth | sindbad-the-sailor (2026-12-25) |
+| expenditure | /ɪkˈspendɪtʃə(r)/ | n. | 开支，经费 | the control of military expenditure | art-of-war (2026-12-26) |
+| entice | /ɪnˈtaɪs/ | v. | 引诱，诱使 | Hold out baits to entice the enemy. | art-of-war (2026-12-26) |
+| extremity | /ɪkˈstreməti/ | n. | 绝境，危急关头 | take advantage of your extremity | art-of-war (2026-12-26) |
+| ensue | /ɪnˈsjuː/ | v. | 随之发生，接踵而来 | the consequences that must ensue | art-of-war (2026-12-26) |
+| exchequer | /ɪksˈtʃekə(r)/ | n. | 国库，财政 | Poverty of the State exchequer causes an army to be maintained | art-of-war (2026-12-26) |
+| exactions | /ɪɡˈzækʃnz/ | n. | 苛征，摊派 | the peasantry will be afflicted by heavy exactions | art-of-war (2026-12-26) |

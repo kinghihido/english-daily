@@ -118,3 +118,8 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | allegory | /ˈæləɡəri/ | n. | 寓言，象征 | an allegory based on the theory of the non-existence of space | the-book-of-tea (2026-12-23) |
 | apt | /æpt/ | adj. | 恰当的，贴切的 | with an apt recitation dealing with the widely different lots | sindbad-the-sailor (2026-12-25) |
 | astride | /əˈstraɪd/ | prep./adv. | 跨坐在……之上 | Astride my wooden bowl I gazed longingly at the ship | sindbad-the-sailor (2026-12-25) |
+| avail | /əˈveɪl/ | v. | 利用，得益于（avail oneself of） | avail yourself also of any helpful circumstances | art-of-war (2026-12-26) |
+| avert | /əˈvɜːt/ | v. | 避免，挡开 | will be able to avert the consequences that must ensue | art-of-war (2026-12-26) |
+| arbiter | /ˈɑːbɪtə(r)/ | n. | 仲裁者，主宰者 | the leader of armies is the arbiter of the people's fate | art-of-war (2026-12-26) |
+| anarchy | /ˈænəki/ | n. | 无秩序，混乱 | This is simply bringing anarchy into the army | art-of-war (2026-12-26) |
+| augment | /ɔːɡˈment/ | v. | 增强，扩充 | using the conquered foe to augment one's own strength | art-of-war (2026-12-26) |

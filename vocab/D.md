@@ -103,3 +103,7 @@
 | droop | /druːp/ | v. | 垂下，耷拉；情绪低落 | my little skylark must not droop her wings | a-dolls-house (2026-12-24) |
 | deal | /diːl/ | n. | 大量，许多（a deal of） | but she uses up a deal of money | a-dolls-house (2026-12-24) |
 | dejected | /dɪˈdʒektɪd/ | adj. | 沮丧的，垂头丧气的 | in a dejected and timid voice | a-dolls-house (2026-12-24) |
+| deliberations | /dɪˌlɪbəˈreɪʃnz/ | n. | 审慎权衡，商议（deliberation 复数） | to be taken into account in one's deliberations | art-of-war (2026-12-26) |
+| deception | /dɪˈsepʃn/ | n. | 欺骗，诈术 | All warfare is based on deception. | art-of-war (2026-12-26) |
+| divulge | /daɪˈvʌldʒ/ | v. | 泄露，透露 | These military devices, leading to victory, must not be divulged beforehand. | art-of-war (2026-12-26) |
+| dissipate | /ˈdɪsɪpeɪt/ | v. | 耗散，消耗殆尽 | three-tenths of their incomes will be dissipated | art-of-war (2026-12-26) |

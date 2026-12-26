@@ -116,3 +116,6 @@
 | immaculate | /ɪˈmækjələt/ | adj. | 一尘不染的，完美洁净的 | both immaculately white and new | the-book-of-tea (2026-12-23) |
 | inherit | /ɪnˈherɪt/ | v. | 继承；由遗传得来 | for indeed it is true that you can inherit these things, Nora | a-dolls-house (2026-12-24) |
 | inheritance | /ɪnˈherɪtəns/ | n. | 遗产，继承所得 | I used my inheritance with no thought for the morrow | sindbad-the-sailor (2026-12-25) |
+| imbued | /ɪmˈbjuːd/ | adj. | 充满…的，深受浸染的 | Which of the two sovereigns is imbued with the Moral law? | art-of-war (2026-12-26) |
+| intact | /ɪnˈtækt/ | adj. | 完整无缺的，未被毁损的 | to take the enemy's country whole and intact | art-of-war (2026-12-26) |
+| in this wise | /ɪn ðɪs waɪz/ | phr. | 如此，照这样（wise＝方式，古体） | let them be made the basis of a comparison, in this wise | art-of-war (2026-12-26) |

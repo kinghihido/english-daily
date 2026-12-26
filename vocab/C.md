@@ -147,3 +147,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | consort | /kənˈsɔːt/ | v. | 交往，厮混（with） | consorting with the richest young men of Baghdad | sindbad-the-sailor (2026-12-25) |
 | courteously | /ˈkɜːtiəsli/ | adv. | 彬彬有礼地 | He greeted me very courteously and bade me tell him my story | sindbad-the-sailor (2026-12-25) |
 | cast anchor | /kɑːst ˈæŋkə(r)/ | phr. | 抛锚停泊 | And here our ship cast anchor and we landed | sindbad-the-sailor (2026-12-25) |
+| constancy | /ˈkɒnstənsi/ | n. | 始终如一，恒常 | the greater constancy both in reward and punishment | art-of-war (2026-12-26) |
+| choleric | /ˈkɒlərɪk/ | adj. | 易怒的，暴躁的 | If your opponent is of choleric temper | art-of-war (2026-12-26) |
+| chieftains | /ˈtʃiːftənz/ | n. | 首领，诸侯 | other chieftains will spring up to take advantage of your extremity | art-of-war (2026-12-26) |

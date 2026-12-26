@@ -165,3 +165,5 @@
 | swoon | /swuːn/ | v. | 昏厥，晕倒 | Perchance I swooned, for I remembered naught else | sindbad-the-sailor (2026-12-25) |
 | stranded | /ˈstrændɪd/ | adj. | 搁浅的，被困住的 | until I found myself stranded upon a mountainous island | sindbad-the-sailor (2026-12-25) |
 | stow | /stəʊ/ | v. | 装货，妥帖收进（船舱） | having stowed all my goods in the hold of the ship | sindbad-the-sailor (2026-12-25) |
+| succumb | /səˈkʌm/ | v. | 屈服，败北 | you will succumb in every battle | art-of-war (2026-12-26) |
+| spring up | /sprɪŋ ʌp/ | phr. | 突然兴起，蜂拥而起 | other chieftains will spring up to take advantage of your extremity | art-of-war (2026-12-26) |

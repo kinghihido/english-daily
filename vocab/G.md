@@ -46,3 +46,4 @@
 | gird | /ɡɜːd/ | v. | 束紧（腰带）；gird oneself 整装待发 | and girded myself, resolving to travel to other lands | sindbad-the-sailor (2026-12-25) |
 | gigantic | /dʒaɪˈɡæntɪk/ | adj. | 巨大的，庞然的 | It seemed like a wild animal of gigantic size | sindbad-the-sailor (2026-12-25) |
 | groom | /ɡruːm/ | n. | 马夫，照料马匹的人 | I am one of the grooms of the King El-Mihraj | sindbad-the-sailor (2026-12-25) |
+| gradations | /ɡreɪˈdeɪʃnz/ | n. | 等级，等次 | the gradations of rank among the officers | art-of-war (2026-12-26) |

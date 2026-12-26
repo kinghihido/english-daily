@@ -79,3 +79,4 @@
 | frolicking | /ˈfrɒlɪkɪŋ/ | n. | 嬉闹，欢腾 | your fires and your frolicking have awakened it | sindbad-the-sailor (2026-12-25) |
 | fathom | /ˈfæðəm/ | n. | 英寻（约 1.83 米的水深单位） | I was drawn down fathoms deep | sindbad-the-sailor (2026-12-25) |
 | free of price | /friː əv praɪs/ | phr. | 不花分文，白白得到 | thou desirest the goods for thyself free of price | sindbad-the-sailor (2026-12-25) |
+| forage | /ˈfɒrɪdʒ/ | v. | 就地取粮，掠取补给 | but forage on the enemy | art-of-war (2026-12-26) |

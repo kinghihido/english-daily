@@ -50,3 +50,4 @@
 | luscious | /ˈlʌʃəs/ | adj. | 甘美多汁的，诱人的 | I found luscious fruits and ate of them | sindbad-the-sailor (2026-12-25) |
 | lure | /lʊə(r)/ | v. | 引诱，诱使 | so that they may lure the sea-horses into our hands | sindbad-the-sailor (2026-12-25) |
 | leash | /liːʃ/ | v. | 用绳索拴住 | by means of this he leashed the sea-horse with great dexterity | sindbad-the-sailor (2026-12-25) |
+| lay siege | /leɪ siːdʒ/ | phr. | 围攻，布围 | If you lay siege to a town, you will exhaust your strength. | art-of-war (2026-12-26) |
