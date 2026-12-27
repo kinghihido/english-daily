@@ -150,3 +150,7 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | constancy | /ˈkɒnstənsi/ | n. | 始终如一，恒常 | the greater constancy both in reward and punishment | art-of-war (2026-12-26) |
 | choleric | /ˈkɒlərɪk/ | adj. | 易怒的，暴躁的 | If your opponent is of choleric temper | art-of-war (2026-12-26) |
 | chieftains | /ˈtʃiːftənz/ | n. | 首领，诸侯 | other chieftains will spring up to take advantage of your extremity | art-of-war (2026-12-26) |
+| cadence | /ˈkeɪdns/ | n. | 韵律，抑扬顿挫的语调 | came the message in his own plaintive cadences | souls-of-black-folk (2026-12-27) |
+| cabalistic | /ˌkæbəˈlɪstɪk/ | adj. | 神秘难解的，如咒语般的 | the power of the cabalistic letters of the white man | souls-of-black-folk (2026-12-27) |
+| cadence | /ˈkeɪdns/ | n. | 韵律，抑扬顿挫的语调 | came the message in his own plaintive cadences | souls-of-black-folk (2026-12-27) |
+| cabalistic | /ˌkæbəˈlɪstɪk/ | adj. | 神秘难解的，如咒语般的 | the power of the cabalistic letters of the white man | souls-of-black-folk (2026-12-27) |

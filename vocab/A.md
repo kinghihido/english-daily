@@ -123,3 +123,11 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | arbiter | /ˈɑːbɪtə(r)/ | n. | 仲裁者，主宰者 | the leader of armies is the arbiter of the people's fate | art-of-war (2026-12-26) |
 | anarchy | /ˈænəki/ | n. | 无秩序，混乱 | This is simply bringing anarchy into the army | art-of-war (2026-12-26) |
 | augment | /ɔːɡˈment/ | v. | 增强，扩充 | using the conquered foe to augment one's own strength | art-of-war (2026-12-26) |
+| asunder | /əˈsʌndə(r)/ | adv. | 分离地，碎裂地（tear asunder） | keeps it from being torn asunder | souls-of-black-folk (2026-12-27) |
+| artisan | /ˌɑːtɪˈzæn/ | n. | 工匠，手艺人 | The double-aimed struggle of the black artisan | souls-of-black-folk (2026-12-27) |
+| articulate | /ɑːˈtɪkjuleɪt/ | v. | 清晰表达，明确说出 | he could not articulate the message of another people | souls-of-black-folk (2026-12-27) |
+| a pillar of fire | /ə ˈpɪlə(r) ɒv ˈfaɪə(r)/ | phr. | 火柱（出自《圣经》，指引前路之光） | another pillar of fire by night after a clouded day | souls-of-black-folk (2026-12-27) |
+| asunder | /əˈsʌndə(r)/ | adv. | 分离地，碎裂地（tear asunder） | keeps it from being torn asunder | souls-of-black-folk (2026-12-27) |
+| artisan | /ˌɑːtɪˈzæn/ | n. | 工匠，手艺人 | The double-aimed struggle of the black artisan | souls-of-black-folk (2026-12-27) |
+| articulate | /ɑːˈtɪkjuleɪt/ | v. | 清晰表达，明确说出 | he could not articulate the message of another people | souls-of-black-folk (2026-12-27) |
+| a pillar of fire | /ə ˈpɪlə(r) ɒv ˈfaɪə(r)/ | phr. | 火柱（出自《圣经》，指引前路之光） | another pillar of fire by night after a clouded day | souls-of-black-folk (2026-12-27) |

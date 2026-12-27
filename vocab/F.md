@@ -80,3 +80,5 @@
 | fathom | /ˈfæðəm/ | n. | 英寻（约 1.83 米的水深单位） | I was drawn down fathoms deep | sindbad-the-sailor (2026-12-25) |
 | free of price | /friː əv praɪs/ | phr. | 不花分文，白白得到 | thou desirest the goods for thyself free of price | sindbad-the-sailor (2026-12-25) |
 | forage | /ˈfɒrɪdʒ/ | v. | 就地取粮，掠取补给 | but forage on the enemy | art-of-war (2026-12-26) |
+| flit | /flɪt/ | v. | 掠过，轻快地闪现 | The shadow of a mighty Negro past flits through the tale | souls-of-black-folk (2026-12-27) |
+| faltering | /ˈfɔːltərɪŋ/ | adj. | 蹒跚的，迟疑不稳的 | only those who have watched and guided the faltering feet | souls-of-black-folk (2026-12-27) |

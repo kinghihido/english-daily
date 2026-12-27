@@ -72,3 +72,4 @@
 | turmoil | /ˈtɜːmɔɪl/ | n. | 剧烈翻腾，骚动 | the island moved with a great turmoil | sindbad-the-sailor (2026-12-25) |
 | tether | /ˈteðə(r)/ | v. | 拴住，系住（牲口） | She was tethered to a stake on the shore | sindbad-the-sailor (2026-12-25) |
 | trivial | /ˈtrɪviəl/ | adj. | 琐碎的，无关紧要的 | I narrated to him many trivial things | sindbad-the-sailor (2026-12-25) |
+| tantalizing | /ˈtæntəlaɪzɪŋ/ | adj. | 撩人的，可望不可即的 | like a tantalizing will-o’-the-wisp | souls-of-black-folk (2026-12-27) |

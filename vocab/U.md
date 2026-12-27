@@ -42,3 +42,5 @@
 | unscrupulous | /ʌnˈskruːpjələs/ | adj. | 毫无顾忌的，蛮横的 | with the unscrupulous zeal of the Dutch housewife | the-book-of-tea (2026-12-23) |
 | uneasy | /ʌnˈiːzi/ | adj. | 不安的，局促的 | you are looking rather—what shall I say—rather uneasy today? | a-dolls-house (2026-12-24) |
 | usher | /ˈʌʃə(r)/ | v. | 领入，引座 | The MAID ushers in Mrs Linde, who is in travelling dress | a-dolls-house (2026-12-24) |
+| unscalable | /ʌnˈskeɪləbl/ | adj. | 无法攀越的 | relentlessly narrow, tall, and unscalable to sons of night | souls-of-black-folk (2026-12-27) |
+| unreconciled | /ˌʌnˈrekənsaɪld/ | adj. | 无法调和的，未和解的 | two unreconciled strivings | souls-of-black-folk (2026-12-27) |

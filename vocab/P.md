@@ -134,3 +134,5 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | provisions | /prəˈvɪʒnz/ | n. | 粮草，给养 | with provisions enough to carry them a thousand | art-of-war (2026-12-26) |
 | protracted | /prəˈtræktɪd/ | adj. | 拖延的，旷日持久的 | if the campaign is protracted | art-of-war (2026-12-26) |
 | provender | /ˈprɒvəndə(r)/ | n. | 饲料，粮秣 | of his provender is equivalent to twenty | art-of-war (2026-12-26) |
+| plod | /plɒd/ | v. | 沉重缓慢地走，埋头苦干 | who must plod darkly on in resignation | souls-of-black-folk (2026-12-27) |
+| piteously | /ˈpɪtiəsli/ | adv. | 可怜地，惹人怜悯地 | how faithfully, how piteously, this people strove to learn | souls-of-black-folk (2026-12-27) |

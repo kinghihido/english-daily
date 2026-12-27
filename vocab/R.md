@@ -89,3 +89,5 @@
 | revel | /ˈrevl/ | v. | 陶醉于，尽情享受（in） | revelling in the sight of things that God had set there | sindbad-the-sailor (2026-12-25) |
 | recompense | /ˈrekəmpens/ | v. | 报偿，酬谢 | he ceased not to recompense me with a liberal hand | sindbad-the-sailor (2026-12-25) |
 | rigorously | /ˈrɪɡərəsli/ | adv. | 严格地，严苛地 | On which side is discipline most rigorously enforced? | art-of-war (2026-12-26) |
+| rollicking | /ˈrɒlɪkɪŋ/ | adj. | 嬉闹的，欢腾的 | It is in the early days of rollicking boyhood | souls-of-black-folk (2026-12-27) |
+| relentlessly | /rɪˈlentləsli/ | adv. | 无情地，毫不松劲地 | but relentlessly narrow, tall, and unscalable | souls-of-black-folk (2026-12-27) |

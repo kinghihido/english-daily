@@ -41,3 +41,4 @@
 | verdure | /ˈvɜːdʒə(r)/ | n. | 青翠，新绿 | shining with a fresh verdure | the-book-of-tea (2026-12-23) |
 | veracity | /vəˈræsəti/ | n. | 诚实，真实性 | hear me and then judge of my veracity | sindbad-the-sailor (2026-12-25) |
 | vital | /ˈvaɪtl/ | adj. | 生死攸关的，至关重要的 | The art of war is of vital importance to the State. | art-of-war (2026-12-26) |
+| villainy | /ˈvɪləni/ | n. | 恶行，卑劣行径 | slavery was indeed the sum of all villainies | souls-of-black-folk (2026-12-27) |

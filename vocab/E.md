@@ -105,3 +105,7 @@
 | ensue | /ɪnˈsjuː/ | v. | 随之发生，接踵而来 | the consequences that must ensue | art-of-war (2026-12-26) |
 | exchequer | /ɪksˈtʃekə(r)/ | n. | 国库，财政 | Poverty of the State exchequer causes an army to be maintained | art-of-war (2026-12-26) |
 | exactions | /ɪɡˈzækʃnz/ | n. | 苛征，摊派 | the peasantry will be afflicted by heavy exactions | art-of-war (2026-12-26) |
+| exhortation | /ˌeɡzɔːˈteɪʃn/ | n. | 劝勉，鼓动性演说 | In song and exhortation swelled one refrain—Liberty | souls-of-black-folk (2026-12-27) |
+| enfranchise | /ɪnˈfræntʃaɪz/ | v. | 给予公民权／选举权 | Had not votes enfranchised the freedmen? | souls-of-black-folk (2026-12-27) |
+| exhortation | /ˌeɡzɔːˈteɪʃn/ | n. | 劝勉，鼓动性演说 | In song and exhortation swelled one refrain—Liberty | souls-of-black-folk (2026-12-27) |
+| enfranchise | /ɪnˈfræntʃaɪz/ | v. | 给予公民权／选举权 | Had not votes enfranchised the freedmen? | souls-of-black-folk (2026-12-27) |

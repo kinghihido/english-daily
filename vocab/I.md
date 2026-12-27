@@ -119,3 +119,5 @@
 | imbued | /ɪmˈbjuːd/ | adj. | 充满…的，深受浸染的 | Which of the two sovereigns is imbued with the Moral law? | art-of-war (2026-12-26) |
 | intact | /ɪnˈtækt/ | adj. | 完整无缺的，未被毁损的 | to take the enemy's country whole and intact | art-of-war (2026-12-26) |
 | in this wise | /ɪn ðɪs waɪz/ | phr. | 如此，照这样（wise＝方式，古体） | let them be made the basis of a comparison, in this wise | art-of-war (2026-12-26) |
+| invoke | /ɪnˈvəʊk/ | v. | 祈求，援引 | has sent them often wooing false gods and invoking false means of salvation | souls-of-black-folk (2026-12-27) |
+| in vain | /ɪn veɪn/ | phr. | 徒劳地，枉然 | In vain do we cry to this our vastest social problem | souls-of-black-folk (2026-12-27) |

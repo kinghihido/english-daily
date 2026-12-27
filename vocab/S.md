@@ -167,3 +167,10 @@
 | stow | /stəʊ/ | v. | 装货，妥帖收进（船舱） | having stowed all my goods in the hold of the ship | sindbad-the-sailor (2026-12-25) |
 | succumb | /səˈkʌm/ | v. | 屈服，败北 | you will succumb in every battle | art-of-war (2026-12-26) |
 | spring up | /sprɪŋ ʌp/ | phr. | 突然兴起，蜂拥而起 | other chieftains will spring up to take advantage of your extremity | art-of-war (2026-12-26) |
+| simmer | /ˈsɪmə(r)/ | v. | 小火慢炖；（怒气）压下去、趋于缓和 | reduce the boiling to a simmer | souls-of-black-folk (2026-12-27) |
+| strife | /straɪf/ | n. | 争斗，冲突 | The history of the American Negro is the history of this strife | souls-of-black-folk (2026-12-27) |
+| sycophancy | /ˈsɪkəfənsi/ | n. | 谄媚，阿谀奉承 | their youth shrunk into tasteless sycophancy | souls-of-black-folk (2026-12-27) |
+| strait | /streɪt/ | adj. | 狭窄的；窘迫的（书面/古体） | walls strait and stubborn to the whitest | souls-of-black-folk (2026-12-27) |
+| second-sight | /ˌsekənd ˈsaɪt/ | n. | 第二视觉，先知般的洞察力 | gifted with second-sight in this American world | souls-of-black-folk (2026-12-27) |
+| swarthy | /ˈswɔːði/ | adj. | 黝黑的，肤色深的 | and yet the swarthy spectre sits in its accustomed seat | souls-of-black-folk (2026-12-27) |
+| spectre | /ˈspektə(r)/ | n. | 幽灵，挥之不去的阴影 | the swarthy spectre sits in its accustomed seat at the Nation’s feast | souls-of-black-folk (2026-12-27) |

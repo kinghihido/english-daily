@@ -86,3 +86,9 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | baulk | /bɔːk/ | v. | 挫败，阻挠（亦作 balk） | the highest form of generalship is to baulk the enemy's plans | art-of-war (2026-12-26) |
 | besiege | /bɪˈsiːdʒ/ | v. | 围攻，围困 | and the worst policy of all is to besiege walled cities | art-of-war (2026-12-26) |
 | bulwark | /ˈbʊlwək/ | n. | 壁垒，屏障，柱石 | Now the general is the bulwark of the State | art-of-war (2026-12-26) |
+| bondage | /ˈbɒndɪdʒ/ | n. | 奴役，束缚 | Away back in the days of bondage | souls-of-black-folk (2026-12-27) |
+| boon | /buːn/ | n. | 恩惠，裨益 | the boon that seemed ever barely to elude their grasp | souls-of-black-folk (2026-12-27) |
+| bewildered | /bɪˈwɪldəd/ | adj. | 困惑的，茫然不知所措的 | left the bewildered serf with no new watchword | souls-of-black-folk (2026-12-27) |
+| bondage | /ˈbɒndɪdʒ/ | n. | 奴役，束缚 | Away back in the days of bondage | souls-of-black-folk (2026-12-27) |
+| boon | /buːn/ | n. | 恩惠，裨益 | the boon that seemed ever barely to elude their grasp | souls-of-black-folk (2026-12-27) |
+| bewildered | /bɪˈwɪldəd/ | adj. | 困惑的，茫然不知所措的 | left the bewildered serf with no new watchword | souls-of-black-folk (2026-12-27) |

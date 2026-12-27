@@ -61,3 +61,7 @@
 | hoard | /hɔːd/ | n. | 积蓄，囤积的钱财 | With a part of my hoard I bought merchandise | sindbad-the-sailor (2026-12-25) |
 | hearkens | /ˈhɑːkənz/ | v. | 倾听，听从（hearken 三单，古体） | The general that hearkens to my counsel and acts upon it | art-of-war (2026-12-26) |
 | hobbling | /ˈhɒblɪŋ/ | n./v. | 束缚手脚，牵制（hobble 动名词） | This is called hobbling the army. | art-of-war (2026-12-26) |
+| husband | /ˈhʌzbənd/ | v. | 善用，节俭地经营（动词义） | to husband and use his best powers and his latent genius | souls-of-black-folk (2026-12-27) |
+| hither and thither | /ˈhɪðə(r) ænd ˈðɪðə(r)/ | phr. | 来来回回，四处 | the black man’s turning hither and thither in hesitant and doubtful striving | souls-of-black-folk (2026-12-27) |
+| havoc | /ˈhævək/ | n. | 大破坏，浩劫（wreak havoc with） | has wrought sad havoc with the courage and faith and deeds | souls-of-black-folk (2026-12-27) |
+| hewer of wood | /ˈhjuːə(r) ɒv wʊd/ | phr. | 劈柴的人（hewer of wood and drawer of water：干粗活的人） | a nation of mere hewers of wood and drawers of water | souls-of-black-folk (2026-12-27) |

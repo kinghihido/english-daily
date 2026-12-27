@@ -107,3 +107,11 @@
 | deception | /dɪˈsepʃn/ | n. | 欺骗，诈术 | All warfare is based on deception. | art-of-war (2026-12-26) |
 | divulge | /daɪˈvʌldʒ/ | v. | 泄露，透露 | These military devices, leading to victory, must not be divulged beforehand. | art-of-war (2026-12-26) |
 | dissipate | /ˈdɪsɪpeɪt/ | v. | 耗散，消耗殆尽 | three-tenths of their incomes will be dissipated | art-of-war (2026-12-26) |
+| delicacy | /ˈdelɪkəsi/ | n. | 体贴，分寸感；微妙 | unasked by some through feelings of delicacy | souls-of-black-folk (2026-12-27) |
+| double-consciousness | /ˌdʌbl ˈkɒnʃəsnəs/ | n. | 双重意识（杜波依斯提出的核心概念） | It is a peculiar sensation, this double-consciousness | souls-of-black-folk (2026-12-27) |
+| dogged | /ˈdɒɡɪd/ | adj. | 顽强的，锲而不舍的 | whose dogged strength alone keeps it from being torn asunder | souls-of-black-folk (2026-12-27) |
+| demagogy | /ˈdeməɡɒdʒi/ | n. | 煽动民意，蛊惑人心的作风 | was tempted toward quackery and demagogy | souls-of-black-folk (2026-12-27) |
+| delicacy | /ˈdelɪkəsi/ | n. | 体贴，分寸感；微妙 | unasked by some through feelings of delicacy | souls-of-black-folk (2026-12-27) |
+| double-consciousness | /ˌdʌbl ˈkɒnʃəsnəs/ | n. | 双重意识（杜波依斯提出的核心概念） | It is a peculiar sensation, this double-consciousness | souls-of-black-folk (2026-12-27) |
+| dogged | /ˈdɒɡɪd/ | adj. | 顽强的，锲而不舍的 | whose dogged strength alone keeps it from being torn asunder | souls-of-black-folk (2026-12-27) |
+| demagogy | /ˈdeməɡɒdʒi/ | n. | 煽动民意，蛊惑人心的作风 | was tempted toward quackery and demagogy | souls-of-black-folk (2026-12-27) |
