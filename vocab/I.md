@@ -121,3 +121,6 @@
 | in this wise | /ɪn ðɪs waɪz/ | phr. | 如此，照这样（wise＝方式，古体） | let them be made the basis of a comparison, in this wise | art-of-war (2026-12-26) |
 | invoke | /ɪnˈvəʊk/ | v. | 祈求，援引 | has sent them often wooing false gods and invoking false means of salvation | souls-of-black-folk (2026-12-27) |
 | in vain | /ɪn veɪn/ | phr. | 徒劳地，枉然 | In vain do we cry to this our vastest social problem | souls-of-black-folk (2026-12-27) |
+| incongruous | /ɪnˈkɒŋɡruəs/ | adj. | 不协调的，格格不入的 | two very incongruous soils | selborne (2026-12-28) |
+| incurious | /ɪnˈkjʊəriəs/ | adj. | 不留意细节的，无好奇心的 | which, to an incurious eye, seems like a petrified fish | selborne (2026-12-28) |
+| impregnated | /ˈɪmprɛɡneɪtɪd/ | adj. | 浸透的，充满的 | highly impregnated with, if not wholly composed of | selborne (2026-12-28) |

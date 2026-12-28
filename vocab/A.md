@@ -131,3 +131,6 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | artisan | /ˌɑːtɪˈzæn/ | n. | 工匠，手艺人 | The double-aimed struggle of the black artisan | souls-of-black-folk (2026-12-27) |
 | articulate | /ɑːˈtɪkjuleɪt/ | v. | 清晰表达，明确说出 | he could not articulate the message of another people | souls-of-black-folk (2026-12-27) |
 | a pillar of fire | /ə ˈpɪlə(r) ɒv ˈfaɪə(r)/ | phr. | 火柱（出自《圣经》，指引前路之光） | another pillar of fire by night after a clouded day | souls-of-black-folk (2026-12-27) |
+| abut | /əˈbʌt/ | v. | 紧靠，毗连（abut on） | it abuts on twelve parishes | selborne (2026-12-28) |
+| analogous | /əˈnæləɡəs/ | adj. | 类似的，可类比的（analogous to） | preserves somewhat that is analogous to chalk | selborne (2026-12-28) |
+| apiece | /əˈpiːs/ | adv. | 每个，各 | These trees were sold for twenty pounds apiece. | selborne (2026-12-28) |

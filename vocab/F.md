@@ -82,3 +82,7 @@
 | forage | /ˈfɒrɪdʒ/ | v. | 就地取粮，掠取补给 | but forage on the enemy | art-of-war (2026-12-26) |
 | flit | /flɪt/ | v. | 掠过，轻快地闪现 | The shadow of a mighty Negro past flits through the tale | souls-of-black-folk (2026-12-27) |
 | faltering | /ˈfɔːltərɪŋ/ | adj. | 蹒跚的，迟疑不稳的 | only those who have watched and guided the faltering feet | souls-of-black-folk (2026-12-27) |
+| frolic | /ˈfrɒlɪk/ | v. | 嬉戏，欢闹 | while the latter frolicked and danced before them | selborne (2026-12-28) |
+| fluting | /ˈfluːtɪŋ/ | n. | 凹槽，纵向沟纹 | the alternate flutings or grooves | selborne (2026-12-28) |
+| furrow | /ˈfʌrəʊ/ | n./v. | 沟槽，犁沟；起皱 | ridged and furrowed alternately | selborne (2026-12-28) |
+| fall to pieces | /fɔːl tə ˈpiːsɪz/ | phr. | 碎裂，解体 | and so brittle as often to fall to pieces in sawing | selborne (2026-12-28) |

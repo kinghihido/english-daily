@@ -136,3 +136,7 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | provender | /ˈprɒvəndə(r)/ | n. | 饲料，粮秣 | of his provender is equivalent to twenty | art-of-war (2026-12-26) |
 | plod | /plɒd/ | v. | 沉重缓慢地走，埋头苦干 | who must plod darkly on in resignation | souls-of-black-folk (2026-12-27) |
 | piteously | /ˈpɪtiəsli/ | adv. | 可怜地，惹人怜悯地 | how faithfully, how piteously, this people strove to learn | souls-of-black-folk (2026-12-27) |
+| pendulous | /ˈpendjələs/ | adj. | 下垂的，悬垂的 | graceful pendulous boughs | selborne (2026-12-28) |
+| perennial | /pəˈreniəl/ | adj. | 常年不竭的；多年生的 | a fine perennial spring, little influenced by drought or wet seasons | selborne (2026-12-28) |
+| promontory | /ˈprɒməntəri/ | n. | 岬角，突起的山脊 | a noble chalk promontory | selborne (2026-12-28) |
+| purveyor | /pəˈveɪə(r)/ | n. | 供应者，承办商 | stand high in the estimation of purveyors | selborne (2026-12-28) |

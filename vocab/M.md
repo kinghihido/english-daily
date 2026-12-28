@@ -62,3 +62,6 @@
 | morrow | /ˈmɒrəʊ/ | n. | （古/诗）明天，将来 | I used my inheritance with no thought for the morrow | sindbad-the-sailor (2026-12-25) |
 | marshalling | /ˈmɑːʃəlɪŋ/ | n. | 整编，布列（marshal 动名词） | the marshalling of the army in its proper subdivisions | art-of-war (2026-12-26) |
 | mantlets | /ˈmæntlɪts/ | n. | 攻城掩体，遮蔽盾牌 | The preparation of mantlets, movable shelters, and various implements of war | art-of-war (2026-12-26) |
+| moulder | /ˈməʊldə(r)/ | v. | 风化碎裂，朽坏（moulder away/to pieces） | moulders to pieces, and becomes manure to itself | selborne (2026-12-28) |
+| mallet | /ˈmælɪt/ | n. | 木槌，大锤 | the heavy blows of the beetle or mallet | selborne (2026-12-28) |
+| marl | /mɑːl/ | n. | 泥灰土，灰泥 | in a darkish sort of marl | selborne (2026-12-28) |

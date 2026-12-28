@@ -11,3 +11,4 @@
 | quells | /kwelz/ | v. | 镇压，制服，平息（quell 的第三人称单数） | wherewith she quells the ranks of heroes with whomsoever she is wroth | odyssey-book1 (2026-12-19) |
 | quarter | /ˈkwɔːtə(r)/ | n. | 一季度（三个月） | it will be a whole quarter before the salary is due | a-dolls-house (2026-12-24) |
 | quackery | /ˈkwækəri/ | n. | 江湖骗术，庸医之术 | was tempted toward quackery and demagogy | souls-of-black-folk (2026-12-27) |
+| quarry | /ˈkwɒri/ | n. | 采石场，石料 | the stone of the quarry | selborne (2026-12-28) |

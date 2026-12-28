@@ -92,3 +92,4 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | bondage | /ˈbɒndɪdʒ/ | n. | 奴役，束缚 | Away back in the days of bondage | souls-of-black-folk (2026-12-27) |
 | boon | /buːn/ | n. | 恩惠，裨益 | the boon that seemed ever barely to elude their grasp | souls-of-black-folk (2026-12-27) |
 | bewildered | /bɪˈwɪldəd/ | adj. | 困惑的，茫然不知所措的 | left the bewildered serf with no new watchword | souls-of-black-folk (2026-12-27) |
+| bivalve | /ˈbaɪvælv/ | n. | 双壳类软体动物 | It is in reality a bivalve of the Linnaean genus of Mytilus | selborne (2026-12-28) |

@@ -109,3 +109,7 @@
 | enfranchise | /ɪnˈfræntʃaɪz/ | v. | 给予公民权／选举权 | Had not votes enfranchised the freedmen? | souls-of-black-folk (2026-12-27) |
 | exhortation | /ˌeɡzɔːˈteɪʃn/ | n. | 劝勉，鼓动性演说 | In song and exhortation swelled one refrain—Liberty | souls-of-black-folk (2026-12-27) |
 | enfranchise | /ɪnˈfræntʃaɪz/ | v. | 给予公民权／选举权 | Had not votes enfranchised the freedmen? | souls-of-black-folk (2026-12-27) |
+| eminence | /ˈemɪnəns/ | n. | 高地，山丘；显赫 | The covert of this eminence is altogether beech | selborne (2026-12-28) |
+| excrescence | /ɪkˈskresns/ | n. | 赘生物，瘤状突起 | bulged out into a large excrescence about the middle of the stem | selborne (2026-12-28) |
+| eyry | /ˈeəri/ | n. | 鹰巢，猛禽巢（aerie 的旧拼法） | Many were the attempts of the neighbouring youths to get at this eyry | selborne (2026-12-28) |
+| engraving | /ɪnˈɡreɪvɪŋ/ | n. | 雕版图，版画 | nor could I ever find in books any engraving from a perfect one | selborne (2026-12-28) |

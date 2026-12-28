@@ -51,3 +51,6 @@
 | lure | /lʊə(r)/ | v. | 引诱，诱使 | so that they may lure the sea-horses into our hands | sindbad-the-sailor (2026-12-25) |
 | leash | /liːʃ/ | v. | 用绳索拴住 | by means of this he leashed the sea-horse with great dexterity | sindbad-the-sailor (2026-12-25) |
 | lay siege | /leɪ siːdʒ/ | phr. | 围攻，布围 | If you lay siege to a town, you will exhaust your strength. | art-of-war (2026-12-26) |
+| limpid | /ˈlɪmpɪd/ | adj. | 清澈的，透明的 | a fine limpid water, soft to the taste | selborne (2026-12-28) |
+| lather | /ˈlɑːðə(r)/ | v./n. | 起泡沫；肥皂泡沫 | does not lather well with soap | selborne (2026-12-28) |
+| loam | /ləʊm/ | n. | 壤土，疏松沃土 | a wet, sandy loam, remarkable for timber, and infamous for roads | selborne (2026-12-28) |

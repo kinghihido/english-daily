@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-28 | The Natural History of Selborne — Letters I–III: The Parish, the Trees & the Fossils | 博物学／自然观察书信 |
 | 2026-12-27 | The Souls of Black Folk — Chapter I: Of Our Spiritual Strivings (Opening) | 社会学／思想随笔 |
 | 2026-12-26 | The Art of War — Chapters I–III: Laying Plans, Waging War & Attack by Stratagem | 战略论著 |
 | 2026-12-25 | [Sindbad the Sailor — The First Voyage (Frame Opening & Complete First Voyage)](articles/2026-12-25-sindbad-the-sailor.md) | 民间故事 · Folklore / Frame Narrative · Maritime Adventure · Arabian Nights (Public Domain) |

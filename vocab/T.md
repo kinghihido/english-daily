@@ -73,3 +73,4 @@
 | tether | /ˈteðə(r)/ | v. | 拴住，系住（牲口） | She was tethered to a stake on the shore | sindbad-the-sailor (2026-12-25) |
 | trivial | /ˈtrɪviəl/ | adj. | 琐碎的，无关紧要的 | I narrated to him many trivial things | sindbad-the-sailor (2026-12-25) |
 | tantalizing | /ˈtæntəlaɪzɪŋ/ | adj. | 撩人的，可望不可即的 | like a tantalizing will-o’-the-wisp | souls-of-black-folk (2026-12-27) |
+| taper | /ˈteɪpə(r)/ | v. | 逐渐变细，呈锥形 | they were tall and taper like firs | selborne (2026-12-28) |

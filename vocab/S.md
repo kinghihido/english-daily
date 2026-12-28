@@ -174,3 +174,8 @@
 | second-sight | /ˌsekənd ˈsaɪt/ | n. | 第二视觉，先知般的洞察力 | gifted with second-sight in this American world | souls-of-black-folk (2026-12-27) |
 | swarthy | /ˈswɔːði/ | adj. | 黝黑的，肤色深的 | and yet the swarthy spectre sits in its accustomed seat | souls-of-black-folk (2026-12-27) |
 | spectre | /ˈspektə(r)/ | n. | 幽灵，挥之不去的阴影 | the swarthy spectre sits in its accustomed seat at the Nation’s feast | souls-of-black-folk (2026-12-27) |
+| squat | /skwɒt/ | adj. | 矮胖的，粗短的 | with a short squat body | selborne (2026-12-28) |
+| surmount | /səˈmaʊnt/ | v. | 克服，越过 | each was ambitious of surmounting the arduous task | selborne (2026-12-28) |
+| suture | /ˈsuːtʃə(r)/ | n. | 缝合线；（贝壳的）接合缝 | The curious foldings of the suture | selborne (2026-12-28) |
+| strata | /ˈstrætə/ | n. | 地层（stratum 的复数） | In the very thickest strata of our freestone | selborne (2026-12-28) |
+| striated | /straɪˈeɪtɪd/ | adj. | 带条纹的，有刻纹的 | having both shells deeply striated | selborne (2026-12-28) |

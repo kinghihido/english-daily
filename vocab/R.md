@@ -91,3 +91,5 @@
 | rigorously | /ˈrɪɡərəsli/ | adv. | 严格地，严苛地 | On which side is discipline most rigorously enforced? | art-of-war (2026-12-26) |
 | rollicking | /ˈrɒlɪkɪŋ/ | adj. | 嬉闹的，欢腾的 | It is in the early days of rollicking boyhood | souls-of-black-folk (2026-12-27) |
 | relentlessly | /rɪˈlentləsli/ | adv. | 无情地，毫不松劲地 | but relentlessly narrow, tall, and unscalable | souls-of-black-folk (2026-12-27) |
+| rind | /raɪnd/ | n. | 树皮；果皮，外皮 | its smooth rind or bark | selborne (2026-12-28) |
+| rivulet | /ˈrɪvjələt/ | n. | 小溪，细流 | arises a small rivulet | selborne (2026-12-28) |

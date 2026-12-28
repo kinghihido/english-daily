@@ -47,3 +47,4 @@
 | with one accord | /wɪð wʌn əˈkɔːd/ | phr. | 不约而同地，一致地 | At this we all, with one accord, left everything and fled for the ship | sindbad-the-sailor (2026-12-25) |
 | wrest | /rest/ | v. | 奋力夺取，硬要过来 | some, all, I would wrest from them | souls-of-black-folk (2026-12-27) |
 | watchword | /ˈwɒtʃwɜːd/ | n. | 口号，箴言 | with no new watchword beyond the old cry for freedom | souls-of-black-folk (2026-12-27) |
+| whet | /wet/ | v. | 激起，吊起（胃口／兴致） | the difficulty whetted their inclinations | selborne (2026-12-28) |
