@@ -44,3 +44,5 @@
 | usher | /ˈʌʃə(r)/ | v. | 领入，引座 | The MAID ushers in Mrs Linde, who is in travelling dress | a-dolls-house (2026-12-24) |
 | unscalable | /ʌnˈskeɪləbl/ | adj. | 无法攀越的 | relentlessly narrow, tall, and unscalable to sons of night | souls-of-black-folk (2026-12-27) |
 | unreconciled | /ˌʌnˈrekənsaɪld/ | adj. | 无法调和的，未和解的 | two unreconciled strivings | souls-of-black-folk (2026-12-27) |
+| ungracious | /ʌnˈɡreɪʃəs/ | adj. | 不礼貌的，不近人情的；不体面的 | it seemed so ungracious to refuse an old lady | dracula (2026-12-29) |
+| unpunctual | /ˌʌnˈpʌŋktʃuəl/ | adj. | 不守时的，不准点的 | the further east you go the more unpunctual are the trains | dracula (2026-12-29) |

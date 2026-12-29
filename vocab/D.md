@@ -115,3 +115,4 @@
 | double-consciousness | /ˌdʌbl ˈkɒnʃəsnəs/ | n. | 双重意识（杜波依斯提出的核心概念） | It is a peculiar sensation, this double-consciousness | souls-of-black-folk (2026-12-27) |
 | dogged | /ˈdɒɡɪd/ | adj. | 顽强的，锲而不舍的 | whose dogged strength alone keeps it from being torn asunder | souls-of-black-folk (2026-12-27) |
 | demagogy | /ˈdeməɡɒdʒi/ | n. | 煽动民意，蛊惑人心的作风 | was tempted toward quackery and demagogy | souls-of-black-folk (2026-12-27) |
+| dawdle | /ˈdɔːdl/ | v. | 闲逛，慢吞吞地走；磨蹭 | we seemed to dawdle through a country | dracula (2026-12-29) |

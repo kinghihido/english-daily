@@ -93,3 +93,6 @@
 | relentlessly | /rɪˈlentləsli/ | adv. | 无情地，毫不松劲地 | but relentlessly narrow, tall, and unscalable | souls-of-black-folk (2026-12-27) |
 | rind | /raɪnd/ | n. | 树皮；果皮，外皮 | its smooth rind or bark | selborne (2026-12-28) |
 | rivulet | /ˈrɪvjələt/ | n. | 小溪，细流 | arises a small rivulet | selborne (2026-12-28) |
+| reticent | /ˈretɪsnt/ | adj. | 沉默寡言的，不愿多说的 | he seemed somewhat reticent | dracula (2026-12-29) |
+| ridiculous | /rɪˈdɪkjələs/ | adj. | 荒唐的，可笑的 | It was all very ridiculous | dracula (2026-12-29) |
+| rosary | /ˈrəʊzəri/ | n. | （天主教的）念珠，玫瑰经 | she put the rosary round my neck | dracula (2026-12-29) |

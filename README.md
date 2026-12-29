@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-29 | [Dracula — Chapter I: Jonathan Harker's Journal (Opening at Bistritz)](articles/2026-12-29-dracula.md) | 哥特小说／书信体日记 · Gothic Horror / Epistolary Journal · Vampire Literature (Public Domain) |
 | 2026-12-28 | The Natural History of Selborne — Letters I–III: The Parish, the Trees & the Fossils | 博物学／自然观察书信 |
 | 2026-12-27 | The Souls of Black Folk — Chapter I: Of Our Spiritual Strivings (Opening) | 社会学／思想随笔 |
 | 2026-12-26 | The Art of War — Chapters I–III: Laying Plans, Waging War & Attack by Stratagem | 战略论著 |

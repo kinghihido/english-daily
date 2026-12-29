@@ -65,3 +65,8 @@
 | moulder | /ˈməʊldə(r)/ | v. | 风化碎裂，朽坏（moulder away/to pieces） | moulders to pieces, and becomes manure to itself | selborne (2026-12-28) |
 | mallet | /ˈmælɪt/ | n. | 木槌，大锤 | the heavy blows of the beetle or mallet | selborne (2026-12-28) |
 | marl | /mɑːl/ | n. | 泥灰土，灰泥 | in a darkish sort of marl | selborne (2026-12-28) |
+| maize | /meɪz/ | n. | 玉米（英式用法，美式多说 corn） | a sort of porridge of maize flour | dracula (2026-12-29) |
+| missal | /ˈmɪsl/ | n. | 弥撒书（带彩绘插图的祈祷书） | such as we see in old missals | dracula (2026-12-29) |
+| moustache | /məˈstɑːʃ/ | n. | 上唇的胡须，八字胡 | long black hair and heavy black moustaches | dracula (2026-12-29) |
+| modesty | /ˈmɒdəsti/ | n. | 端庄，得体；谦逊 | fitting almost too tight for modesty | dracula (2026-12-29) |
+| mumble | /ˈmʌmbl/ | v. | 嘟囔，含糊地说 | He mumbled out that the money had been sent | dracula (2026-12-29) |

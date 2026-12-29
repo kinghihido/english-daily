@@ -54,3 +54,4 @@
 | limpid | /ˈlɪmpɪd/ | adj. | 清澈的，透明的 | a fine limpid water, soft to the taste | selborne (2026-12-28) |
 | lather | /ˈlɑːðə(r)/ | v./n. | 起泡沫；肥皂泡沫 | does not lather well with soap | selborne (2026-12-28) |
 | loam | /ləʊm/ | n. | 壤土，疏松沃土 | a wet, sandy loam, remarkable for timber, and infamous for roads | selborne (2026-12-28) |
+| landlord | /ˈlændlɔːd/ | n. | 房东；（小旅馆、酒馆的）店主 | I found that my landlord had got a letter | dracula (2026-12-29) |

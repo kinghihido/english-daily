@@ -124,3 +124,5 @@
 | incongruous | /ɪnˈkɒŋɡruəs/ | adj. | 不协调的，格格不入的 | two very incongruous soils | selborne (2026-12-28) |
 | incurious | /ɪnˈkjʊəriəs/ | adj. | 不留意细节的，无好奇心的 | which, to an incurious eye, seems like a petrified fish | selborne (2026-12-28) |
 | impregnated | /ˈɪmprɛɡneɪtɪd/ | adj. | 浸透的，充满的 | highly impregnated with, if not wholly composed of | selborne (2026-12-28) |
+| imperative | /ɪmˈperətɪv/ | adj. | 必须的，刻不容缓的；命令的 | my duty was imperative | dracula (2026-12-29) |
+| idolatrous | /aɪˈdɒlətrəs/ | adj. | 崇拜偶像的；偶像崇拜式的 | to regard such things as in some measure idolatrous | dracula (2026-12-29) |

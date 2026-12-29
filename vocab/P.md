@@ -140,3 +140,7 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | perennial | /pəˈreniəl/ | adj. | 常年不竭的；多年生的 | a fine perennial spring, little influenced by drought or wet seasons | selborne (2026-12-28) |
 | promontory | /ˈprɒməntəri/ | n. | 岬角，突起的山脊 | a noble chalk promontory | selborne (2026-12-28) |
 | purveyor | /pəˈveɪə(r)/ | n. | 供应者，承办商 | stand high in the estimation of purveyors | selborne (2026-12-28) |
+| porridge | /ˈpɒrɪdʒ/ | n. | 粥，糊 | a sort of porridge of maize flour | dracula (2026-12-29) |
+| paprika | /pəˈpriːkə/ | n. | 红椒粉；红甜椒 | or it may have been the paprika | dracula (2026-12-29) |
+| petticoat | /ˈpetikəʊt/ | n. | 衬裙 | there were petticoats under them | dracula (2026-12-29) |
+| prepossessing | /ˌpriːpəˈzesɪŋ/ | adj. | 讨人喜欢的，给人好感的（多用于否定） | do not look prepossessing | dracula (2026-12-29) |

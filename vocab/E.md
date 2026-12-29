@@ -113,3 +113,4 @@
 | excrescence | /ɪkˈskresns/ | n. | 赘生物，瘤状突起 | bulged out into a large excrescence about the middle of the stem | selborne (2026-12-28) |
 | eyry | /ˈeəri/ | n. | 鹰巢，猛禽巢（aerie 的旧拼法） | Many were the attempts of the neighbouring youths to get at this eyry | selborne (2026-12-28) |
 | engraving | /ɪnˈɡreɪvɪŋ/ | n. | 雕版图，版画 | nor could I ever find in books any engraving from a perfect one | selborne (2026-12-28) |
+| eggplant | /ˈeɡplɑːnt/ | n. | 茄子（英式 egg-plant，亦作 aubergine） | egg-plant stuffed with forcemeat | dracula (2026-12-29) |

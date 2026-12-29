@@ -49,3 +49,4 @@
 | gradations | /ɡreɪˈdeɪʃnz/ | n. | 等级，等次 | the gradations of rank among the officers | art-of-war (2026-12-26) |
 | gauge | /ɡeɪdʒ/ | v. | 估量，衡量 | before the world has rightly gauged their brightness | souls-of-black-folk (2026-12-27) |
 | give way | /ɡɪv weɪ/ | phr. | 垮掉，断裂，让步 | At last, when it gave way, the bird was flung from her nest | selborne (2026-12-28) |
+| ghostly | /ˈɡəʊstli/ | adj. | 鬼魂般的，阴森的 | the many ghostly traditions of this place | dracula (2026-12-29) |

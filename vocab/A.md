@@ -134,3 +134,4 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | abut | /əˈbʌt/ | v. | 紧靠，毗连（abut on） | it abuts on twelve parishes | selborne (2026-12-28) |
 | analogous | /əˈnæləɡəs/ | adj. | 类似的，可类比的（analogous to） | preserves somewhat that is analogous to chalk | selborne (2026-12-28) |
 | apiece | /əˈpiːs/ | adv. | 每个，各 | These trees were sold for twenty pounds apiece. | selborne (2026-12-28) |
+| apron | /ˈeɪprən/ | n. | 围裙；护裙 | white undergarment with long double apron | dracula (2026-12-29) |

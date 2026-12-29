@@ -93,3 +93,6 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | boon | /buːn/ | n. | 恩惠，裨益 | the boon that seemed ever barely to elude their grasp | souls-of-black-folk (2026-12-27) |
 | bewildered | /bɪˈwɪldəd/ | adj. | 困惑的，茫然不知所措的 | left the bewildered serf with no new watchword | souls-of-black-folk (2026-12-27) |
 | bivalve | /ˈbaɪvælv/ | n. | 双壳类软体动物 | It is in reality a bivalve of the Linnaean genus of Mytilus | selborne (2026-12-28) |
+| barbarian | /bɑːˈbeəriən/ | n./adj. | 野蛮人；野蛮的，未开化的 | who were more barbarian than the rest | dracula (2026-12-29) |
+| baggy | /ˈbæɡi/ | adj. | 宽松鼓胀的，肥大的 | great baggy dirty-white trousers | dracula (2026-12-29) |
+| brigand | /ˈbrɪɡənd/ | n. | 强盗，土匪（尤指山地的） | some old Oriental band of brigands | dracula (2026-12-29) |

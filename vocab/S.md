@@ -179,3 +179,8 @@
 | suture | /ˈsuːtʃə(r)/ | n. | 缝合线；（贝壳的）接合缝 | The curious foldings of the suture | selborne (2026-12-28) |
 | strata | /ˈstrætə/ | n. | 地层（stratum 的复数） | In the very thickest strata of our freestone | selborne (2026-12-28) |
 | striated | /straɪˈeɪtɪd/ | adj. | 带条纹的，有刻纹的 | having both shells deeply striated | selborne (2026-12-28) |
+| smattering | /ˈsmætərɪŋ/ | n. | 略知，一知半解；零星的一点 | I found my smattering of German very useful here | dracula (2026-12-29) |
+| studded | /ˈstʌdɪd/ | adj. | 镶满饰钉（宝石）的 | all studded over with brass nails | dracula (2026-12-29) |
+| self-assertion | /ˌself əˈsɜːʃn/ | n. | 自信张扬，敢于表现自己；主见 | rather wanting in natural self-assertion | dracula (2026-12-29) |
+| siege | /siːdʒ/ | n. | 围攻，围困 | it underwent a siege of three weeks | dracula (2026-12-29) |
+| shirt-sleeves | /ˈʃɜːt sliːvz/ | n. | 衬衫袖子；in shirt-sleeves 只穿衬衫不穿外衣 | an elderly man in white shirt-sleeves | dracula (2026-12-29) |

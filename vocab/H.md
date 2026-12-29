@@ -65,3 +65,4 @@
 | hither and thither | /ˈhɪðə(r) ænd ˈðɪðə(r)/ | phr. | 来来回回，四处 | the black man’s turning hither and thither in hesitant and doubtful striving | souls-of-black-folk (2026-12-27) |
 | havoc | /ˈhævək/ | n. | 大破坏，浩劫（wreak havoc with） | has wrought sad havoc with the courage and faith and deeds | souls-of-black-folk (2026-12-27) |
 | hewer of wood | /ˈhjuːə(r) ɒv wʊd/ | phr. | 劈柴的人（hewer of wood and drawer of water：干粗活的人） | a nation of mere hewers of wood and drawers of water | souls-of-black-folk (2026-12-27) |
+| hysterical | /hɪˈsterɪkl/ | adj. | 歇斯底里的，情绪失控的 | said in a very hysterical way | dracula (2026-12-29) |

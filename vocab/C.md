@@ -155,3 +155,5 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | cadence | /ˈkeɪdns/ | n. | 韵律，抑扬顿挫的语调 | came the message in his own plaintive cadences | souls-of-black-folk (2026-12-27) |
 | cabalistic | /ˌkæbəˈlɪstɪk/ | adj. | 神秘难解的，如咒语般的 | the power of the cabalistic letters of the white man | souls-of-black-folk (2026-12-27) |
 | calcareous | /kælˈkeəriəs/ | adj. | 含钙的，石灰质的 | so far from being calcareous, that it endures extreme heat | selborne (2026-12-28) |
+| carafe | /kəˈræf/ | n. | （餐桌上用的）玻璃水瓶，酒壶 | I had to drink up all the water in my carafe | dracula (2026-12-29) |
+| casualty | /ˈkæʒjuəlti/ | n. | 死伤者；伤亡 | the casualties of war proper being assisted by famine | dracula (2026-12-29) |
