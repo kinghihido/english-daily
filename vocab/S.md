@@ -184,3 +184,6 @@
 | self-assertion | /ˌself əˈsɜːʃn/ | n. | 自信张扬，敢于表现自己；主见 | rather wanting in natural self-assertion | dracula (2026-12-29) |
 | siege | /siːdʒ/ | n. | 围攻，围困 | it underwent a siege of three weeks | dracula (2026-12-29) |
 | shirt-sleeves | /ˈʃɜːt sliːvz/ | n. | 衬衫袖子；in shirt-sleeves 只穿衬衫不穿外衣 | an elderly man in white shirt-sleeves | dracula (2026-12-29) |
+| self-evident | /ˌself ˈevɪdənt/ | adj. | 不言自明的 | From the considerations of the previous section the answer is self-evident | relativity (2026-12-30) |
+| shun | /ʃʌn/ | v. | 回避，避开 | In the first place we entirely shun the vague word “space,” | relativity (2026-12-30) |
+| specification | /ˌspesɪfɪˈkeɪʃn/ | n. | 明确说明，指明；（pl.）规格 | based on the specification of the point on a rigid body | relativity (2026-12-30) |

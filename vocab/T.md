@@ -75,3 +75,6 @@
 | tantalizing | /ˈtæntəlaɪzɪŋ/ | adj. | 撩人的，可望不可即的 | like a tantalizing will-o’-the-wisp | souls-of-black-folk (2026-12-27) |
 | taper | /ˈteɪpə(r)/ | v. | 逐渐变细，呈锥形 | they were tall and taper like firs | selborne (2026-12-28) |
 | twilight | /ˈtwaɪlaɪt/ | n. | 暮色，黄昏；微光 | It was on the dark side of twilight | dracula (2026-12-29) |
+| tally | /ˈtæli/ | v. | 吻合，相符（tally with）；n. 计数 | The concept “true” does not tally with the assertions of pure geometry | relativity (2026-12-30) |
+| trajectory | /trəˈdʒektəri/ | n. | 轨迹，弹道 | there is no such thing as an independently existing trajectory | relativity (2026-12-30) |
+| traverse | /trəˈvɜːs/ | v. | 穿过，横越，沿……行进 | The stone traverses a straight line relative to a system of co-ordinates rigidly attached to the carriage | relativity (2026-12-30) |

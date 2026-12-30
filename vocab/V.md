@@ -44,3 +44,4 @@
 | villainy | /ˈvɪləni/ | n. | 恶行，卑劣行径 | slavery was indeed the sum of all villainies | souls-of-black-folk (2026-12-27) |
 | vale | /veɪl/ | n. | 山谷，溪谷 | in a sheltered vale | selborne (2026-12-28) |
 | vulgarly | /ˈvʌlɡəli/ | adv. | 通俗地，俗称 | vulgarly called the Plestor | selborne (2026-12-28) |
+| validity | /vəˈlɪdəti/ | n. | 有效性，成立性 | by the “truth” of a geometrical proposition in this sense we understand its validity for a construction with rule and compasses | relativity (2026-12-30) |

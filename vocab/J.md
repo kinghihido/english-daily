@@ -8,3 +8,4 @@
 | justify | /ˈdʒʌstɪfaɪ/ | v. | 证明……正当，为……辩护 | justify the ways of God to men | paradise-lost-book1 (2026-11-26) |
 | jolly | /ˈdʒɒli/ | adj. | 快活的，令人愉快的 | how jolly it was to be the only idle dog | wind-in-the-willows-ch1 (2026-11-27) |
 | jut | /dʒʌt/ | v. | 突出，伸出（jut out） | jutting out on the verge of the hill-country | selborne (2026-12-28) |
+| justification | /ˌdʒʌstɪfɪˈkeɪʃn/ | n. | 正当性论证，理由 | on the basis of a logical process, the justification of which we feel ourselves compelled to admit | relativity (2026-12-30) |

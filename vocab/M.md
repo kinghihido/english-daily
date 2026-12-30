@@ -70,3 +70,5 @@
 | moustache | /məˈstɑːʃ/ | n. | 上唇的胡须，八字胡 | long black hair and heavy black moustaches | dracula (2026-12-29) |
 | modesty | /ˈmɒdəsti/ | n. | 端庄，得体；谦逊 | fitting almost too tight for modesty | dracula (2026-12-29) |
 | mumble | /ˈmʌmbl/ | v. | 嘟囔，含糊地说 | He mumbled out that the money had been sent | dracula (2026-12-29) |
+| magnitude | /ˈmæɡnɪtjuːd/ | n. | （数）量值，大小；重要性 | the magnitudes of the co-ordinates are not actually determined by constructions with rigid rods | relativity (2026-12-30) |
+| manipulation | /məˌnɪpjuˈleɪʃn/ | n. | 操作，处理；操纵 | by a series of manipulations with rigid measuring-rods performed according to the rules and methods | relativity (2026-12-30) |

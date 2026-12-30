@@ -126,3 +126,5 @@
 | impregnated | /ˈɪmprɛɡneɪtɪd/ | adj. | 浸透的，充满的 | highly impregnated with, if not wholly composed of | selborne (2026-12-28) |
 | imperative | /ɪmˈperətɪv/ | adj. | 必须的，刻不容缓的；命令的 | my duty was imperative | dracula (2026-12-29) |
 | idolatrous | /aɪˈdɒlətrəs/ | adj. | 崇拜偶像的；偶像崇拜式的 | to regard such things as in some measure idolatrous | dracula (2026-12-29) |
+| in pursuance of | /ɪn pəˈsjuːəns əv/ | phr. | 依照，遵循；为执行…… | If, in pursuance of our habit of thought, we now supplement the propositions | relativity (2026-12-30) |
+| inertia | /ɪˈnɜːʃə/ | n. | 惯性；惰性 | the fundamental law of the mechanics of Galilei-Newton, which is known as the law of inertia | relativity (2026-12-30) |

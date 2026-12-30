@@ -135,3 +135,7 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | analogous | /əˈnæləɡəs/ | adj. | 类似的，可类比的（analogous to） | preserves somewhat that is analogous to chalk | selborne (2026-12-28) |
 | apiece | /əˈpiːs/ | adv. | 每个，各 | These trees were sold for twenty pounds apiece. | selborne (2026-12-28) |
 | apron | /ˈeɪprən/ | n. | 围裙；护裙 | white undergarment with long double apron | dracula (2026-12-29) |
+| adhere to | /ədˈhɪə tuː/ | phr. | 坚持，固守（法则、信念）；粘附于 | if we adhere to this law we must refer these motions only to systems of coordinates | relativity (2026-12-30) |
+| ascribe | /əˈskraɪb/ | v. | 把……归于；认为……具有（ascribe A to B） | to each of which is ascribed the property of being uniquely determined by two points situated on it | relativity (2026-12-30) |
+| assertion | /əˈsɜːʃn/ | n. | 断言，说法，主张 | What, then, do you mean by the assertion that these propositions are true? | relativity (2026-12-30) |
+| axiom | /ˈæksiəm/ | n. | 公理；不言自明之理 | simple propositions (axioms) which, in virtue of these ideas, we are inclined to accept as “true.” | relativity (2026-12-30) |

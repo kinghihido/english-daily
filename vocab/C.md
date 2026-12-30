@@ -157,3 +157,9 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | calcareous | /kælˈkeəriəs/ | adj. | 含钙的，石灰质的 | so far from being calcareous, that it endures extreme heat | selborne (2026-12-28) |
 | carafe | /kəˈræf/ | n. | （餐桌上用的）玻璃水瓶，酒壶 | I had to drink up all the water in my carafe | dracula (2026-12-29) |
 | casualty | /ˈkæʒjuəlti/ | n. | 死伤者；伤亡 | the casualties of war proper being assisted by famine | dracula (2026-12-29) |
+| Cartesian | /kɑːˈtiːziən/ | adj. | 笛卡尔的（Cartesian system of co-ordinates 笛卡尔坐标系） | this is attained by the application of the Cartesian system of co-ordinates | relativity (2026-12-30) |
+| coincide | /ˌkəʊɪnˈsaɪd/ | v. | 重合；一致；同时发生 | if their apparent positions can be made to coincide for observation with one eye | relativity (2026-12-30) |
+| compel | /kəmˈpel/ | v. | 迫使，使不得不 | the justification of which we feel ourselves compelled to admit | relativity (2026-12-30) |
+| convention | /kənˈvenʃn/ | n. | 约定，惯例；（正式）大会 | the “distance” being represented physically by means of the convention of two marks on a rigid body | relativity (2026-12-30) |
+| conviction | /kənˈvɪkʃn/ | n. | 坚信，确信（此处非「定罪」） | Of course the conviction of the “truth” of geometrical propositions in this sense is founded exclusively on rather incomplete experience | relativity (2026-12-30) |
+| constrain | /kənˈstreɪn/ | v. | 迫使，约束（feel constrained to do 觉得不得不做） | we feel constrained to call the propositions of geometry “true.” | relativity (2026-12-30) |

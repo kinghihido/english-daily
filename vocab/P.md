@@ -144,3 +144,7 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | paprika | /pəˈpriːkə/ | n. | 红椒粉；红甜椒 | or it may have been the paprika | dracula (2026-12-29) |
 | petticoat | /ˈpetikəʊt/ | n. | 衬裙 | there were petticoats under them | dracula (2026-12-29) |
 | prepossessing | /ˌpriːpəˈzesɪŋ/ | adj. | 讨人喜欢的，给人好感的（多用于否定） | do not look prepossessing | dracula (2026-12-29) |
+| parabolic | /ˌpærəˈbɒlɪk/ | adj. | 抛物线的 | the stone falls to earth in a parabolic curve | relativity (2026-12-30) |
+| perpendicular | /ˌpɜːpənˈdɪkjələ(r)/ | adj./n. | 垂直的；垂线 | three plane surfaces perpendicular to each other and rigidly attached to a rigid body | relativity (2026-12-30) |
+| primitive | /ˈprɪmətɪv/ | adj. | 原始的，最初的；简陋的 | This primitive method of place specification deals only with places on the surface of rigid bodies | relativity (2026-12-30) |
+| proposition | /ˌprɒpəˈzɪʃn/ | n. | 命题；主张，提议 | the propositions of Euclidean geometry then resolve themselves into propositions on the possible relative position | relativity (2026-12-30) |

@@ -38,3 +38,4 @@
 | overjoyed | /ˌəʊvəˈdʒɔɪd/ | adj. | 欣喜若狂的 | at sight of which I was overjoyed | sindbad-the-sailor (2026-12-25) |
 | open house | /ˈəʊpən haʊs/ | phr. | 敞门待客，来者不拒地款待 | For long seasons he kept open house | sindbad-the-sailor (2026-12-25) |
 | on no account | /ɒn nəʊ əˈkaʊnt/ | phr. | 决不，无论如何不可 | it is a subject of inquiry which can on no account be neglected | art-of-war (2026-12-26) |
+| out-of-the-way | /ˌaʊt əv ðə ˈweɪ/ | adj. | 冷僻的，不常见的；偏僻的 | who should pronounce even the most out-of-the-way proposition of this science to be untrue | relativity (2026-12-30) |

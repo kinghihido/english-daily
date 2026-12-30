@@ -88,3 +88,4 @@
 | fall to pieces | /fɔːl tə ˈpiːsɪz/ | phr. | 碎裂，解体 | and so brittle as often to fall to pieces in sawing | selborne (2026-12-28) |
 | foreknowledge | /ˌfɔːˈnɒlɪdʒ/ | n. | 预知，事先的了解 | some foreknowledge of the country could hardly fail | dracula (2026-12-29) |
 | forcemeat | /ˈfɔːsmiːt/ | n. | 馅料（剁碎调味的肉、面包屑等） | egg-plant stuffed with forcemeat | dracula (2026-12-29) |
+| finiteness | /ˈfaɪnaɪtnəs/ | n. | 有限性 | the inaccuracy involved by the finiteness of the velocity of propagation of light | relativity (2026-12-30) |

@@ -66,3 +66,4 @@
 | havoc | /ˈhævək/ | n. | 大破坏，浩劫（wreak havoc with） | has wrought sad havoc with the courage and faith and deeds | souls-of-black-folk (2026-12-27) |
 | hewer of wood | /ˈhjuːə(r) ɒv wʊd/ | phr. | 劈柴的人（hewer of wood and drawer of water：干粗活的人） | a nation of mere hewers of wood and drawers of water | souls-of-black-folk (2026-12-27) |
 | hysterical | /hɪˈsterɪkl/ | adj. | 歇斯底里的，情绪失控的 | said in a very hysterical way | dracula (2026-12-29) |
+| hover | /ˈhɒvə(r)/ | v. | 悬浮，盘旋；徘徊 | If, for instance, a cloud is hovering over Times Square | relativity (2026-12-30) |

@@ -116,3 +116,7 @@
 | dogged | /ˈdɒɡɪd/ | adj. | 顽强的，锲而不舍的 | whose dogged strength alone keeps it from being torn asunder | souls-of-black-folk (2026-12-27) |
 | demagogy | /ˈdeməɡɒdʒi/ | n. | 煽动民意，蛊惑人心的作风 | was tempted toward quackery and demagogy | souls-of-black-folk (2026-12-27) |
 | dawdle | /ˈdɔːdl/ | v. | 闲逛，慢吞吞地走；磨蹭 | we seemed to dawdle through a country | dracula (2026-12-29) |
+| derive | /dɪˈraɪv/ | v. | 推导出；得自，源于 | A proposition is then correct (“true”) when it has been derived in the recognised manner from the axioms | relativity (2026-12-30) |
+| designate | /ˈdezɪɡneɪt/ | v. | 指称，标示；指定 | we are eventually in the habit of designating always the correspondence with a “real” object | relativity (2026-12-30) |
+| disclose | /dɪsˈkləʊz/ | v. | 揭示，揭露，透露 | Let us proceed to disclose these sins | relativity (2026-12-30) |
+| disregard | /ˌdɪsrɪˈɡɑːd/ | v. | 不顾，无视 | Then, disregarding the influence of the air resistance | relativity (2026-12-30) |

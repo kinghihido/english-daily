@@ -96,3 +96,5 @@
 | reticent | /ˈretɪsnt/ | adj. | 沉默寡言的，不愿多说的 | he seemed somewhat reticent | dracula (2026-12-29) |
 | ridiculous | /rɪˈdɪkjələs/ | adj. | 荒唐的，可笑的 | It was all very ridiculous | dracula (2026-12-29) |
 | rosary | /ˈrəʊzəri/ | n. | （天主教的）念珠，玫瑰经 | she put the rosary round my neck | dracula (2026-12-29) |
+| refinement | /rɪˈfaɪnmənt/ | n. | 精细化，改进；提炼 | we are able to see the manner in which a refinement of the conception of position has been developed | relativity (2026-12-30) |
+| rod | /rɒd/ | n. | 杆，棒（measuring-rod 量杆） | The length of the pole measured with the standard measuring-rod | relativity (2026-12-30) |

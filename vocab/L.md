@@ -55,3 +55,5 @@
 | lather | /ˈlɑːðə(r)/ | v./n. | 起泡沫；肥皂泡沫 | does not lather well with soap | selborne (2026-12-28) |
 | loam | /ləʊm/ | n. | 壤土，疏松沃土 | a wet, sandy loam, remarkable for timber, and infamous for roads | selborne (2026-12-28) |
 | landlord | /ˈlændlɔːd/ | n. | 房东；（小旅馆、酒馆的）店主 | I found that my landlord had got a letter | dracula (2026-12-29) |
+| lofty | /ˈlɒfti/ | adj. | 高耸的；崇高的 | the magnificent structure, on the lofty staircase of which you were chased about for uncounted hours by conscientious teachers | relativity (2026-12-30) |
+| lodge | /lɒdʒ/ | v. | 固定，卡住；（使）深植于（be lodged in） | is something which is lodged deeply in our habit of thought | relativity (2026-12-30) |
