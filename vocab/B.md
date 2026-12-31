@@ -96,3 +96,4 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | barbarian | /bɑːˈbeəriən/ | n./adj. | 野蛮人；野蛮的，未开化的 | who were more barbarian than the rest | dracula (2026-12-29) |
 | baggy | /ˈbæɡi/ | adj. | 宽松鼓胀的，肥大的 | great baggy dirty-white trousers | dracula (2026-12-29) |
 | brigand | /ˈbrɪɡənd/ | n. | 强盗，土匪（尤指山地的） | some old Oriental band of brigands | dracula (2026-12-29) |
+| bugbear | /ˈbʌɡbeə(r)/ | n. | 吓人的东西，无谓的恐惧 | the word masculine is only a bugbear | vindication-of-the-rights-of-woman (2026-12-31) |

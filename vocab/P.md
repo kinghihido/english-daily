@@ -148,3 +148,8 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | perpendicular | /ˌpɜːpənˈdɪkjələ(r)/ | adj./n. | 垂直的；垂线 | three plane surfaces perpendicular to each other and rigidly attached to a rigid body | relativity (2026-12-30) |
 | primitive | /ˈprɪmətɪv/ | adj. | 原始的，最初的；简陋的 | This primitive method of place specification deals only with places on the surface of rigid bodies | relativity (2026-12-30) |
 | proposition | /ˌprɒpəˈzɪʃn/ | n. | 命题；主张，提议 | the propositions of Euclidean geometry then resolve themselves into propositions on the possible relative position | relativity (2026-12-30) |
+| partial | /ˈpɑːʃl/ | adj. | 偏颇的；局部的 | has been very partial | vindication-of-the-rights-of-woman (2026-12-31) |
+| prerogative | /prəˈrɒɡətɪv/ | n. | 特权，专属权利 | and it is a noble prerogative! | vindication-of-the-rights-of-woman (2026-12-31) |
+| pre-eminence | /ˌpriːˈemɪnəns/ | n. | 卓越，优越地位 | But not content with this natural pre-eminence | vindication-of-the-rights-of-woman (2026-12-31) |
+| premature | /ˈpremətʃə(r)/ | adj. | 过早的，提早的 | in a premature unnatural manner | vindication-of-the-rights-of-woman (2026-12-31) |
+| preponderate | /prɪˈpɒndəreɪt/ | v. | 占优势，压倒 | as nothing preponderates where there is a constant struggle | vindication-of-the-rights-of-woman (2026-12-31) |

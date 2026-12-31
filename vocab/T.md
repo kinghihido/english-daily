@@ -78,3 +78,7 @@
 | tally | /ˈtæli/ | v. | 吻合，相符（tally with）；n. 计数 | The concept “true” does not tally with the assertions of pure geometry | relativity (2026-12-30) |
 | trajectory | /trəˈdʒektəri/ | n. | 轨迹，弹道 | there is no such thing as an independently existing trajectory | relativity (2026-12-30) |
 | traverse | /trəˈvɜːs/ | v. | 穿过，横越，沿……行进 | The stone traverses a straight line relative to a system of co-ordinates rigidly attached to the carriage | relativity (2026-12-30) |
+| treatise | /ˈtriːtɪs/ | n. | 论著，专题论文 | In a treatise, therefore, on female rights and manners | vindication-of-the-rights-of-woman (2026-12-31) |
+| touchstone | /ˈtʌtʃstəʊn/ | n. | 试金石，检验标准 | should be brought to this simple touchstone | vindication-of-the-rights-of-woman (2026-12-31) |
+| turgid | /ˈtɜːdʒɪd/ | adj. | 浮夸的，华而不实的 | nor in fabricating the turgid bombast of artificial feelings | vindication-of-the-rights-of-woman (2026-12-31) |
+| tyrannize | /ˈtɪrənaɪz/ | v. | 专横压迫，横行霸道 | this artificial weakness produces a propensity to tyrannize | vindication-of-the-rights-of-woman (2026-12-31) |

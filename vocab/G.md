@@ -51,3 +51,4 @@
 | give way | /ɡɪv weɪ/ | phr. | 垮掉，断裂，让步 | At last, when it gave way, the bird was flung from her nest | selborne (2026-12-28) |
 | ghostly | /ˈɡəʊstli/ | adj. | 鬼魂般的，阴森的 | the many ghostly traditions of this place | dracula (2026-12-29) |
 | genesis | /ˈdʒenəsɪs/ | n. | 起源，发生，创生 | these last are undoubtedly the exclusive cause of the genesis of those ideas | relativity (2026-12-30) |
+| glibly | /ˈɡlɪbli/ | adv. | 流利地，轻率圆滑地 | dropping glibly from the tongue, vitiate the taste | vindication-of-the-rights-of-woman (2026-12-31) |

@@ -128,3 +128,6 @@
 | idolatrous | /aɪˈdɒlətrəs/ | adj. | 崇拜偶像的；偶像崇拜式的 | to regard such things as in some measure idolatrous | dracula (2026-12-29) |
 | in pursuance of | /ɪn pəˈsjuːəns əv/ | phr. | 依照，遵循；为执行…… | If, in pursuance of our habit of thought, we now supplement the propositions | relativity (2026-12-30) |
 | inertia | /ɪˈnɜːʃə/ | n. | 惯性；惰性 | the fundamental law of the mechanics of Galilei-Newton, which is known as the law of inertia | relativity (2026-12-30) |
+| in favour of | /ɪn ˈfeɪvər əv/ | phr. | 有利于，支持 | it does not appear to be suspended or abrogated in favour of woman | vindication-of-the-rights-of-woman (2026-12-31) |
+| inveigh | /ɪnˈveɪ/ | v. | 痛斥，猛烈抨击（inveigh against） | men mean to inveigh against their ardour | vindication-of-the-rights-of-woman (2026-12-31) |
+| insipid | /ɪnˈsɪpɪd/ | adj. | 乏味的，寡淡的 | render the domestic pleasures insipid | vindication-of-the-rights-of-woman (2026-12-31) |

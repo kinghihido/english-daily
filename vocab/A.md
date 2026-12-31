@@ -139,3 +139,8 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | ascribe | /əˈskraɪb/ | v. | 把……归于；认为……具有（ascribe A to B） | to each of which is ascribed the property of being uniquely determined by two points situated on it | relativity (2026-12-30) |
 | assertion | /əˈsɜːʃn/ | n. | 断言，说法，主张 | What, then, do you mean by the assertion that these propositions are true? | relativity (2026-12-30) |
 | axiom | /ˈæksiəm/ | n. | 公理；不言自明之理 | simple propositions (axioms) which, in virtue of these ideas, we are inclined to accept as “true.” | relativity (2026-12-30) |
+| attribute | /əˈtrɪbjuːt/ | v. | 把……归因于（attribute A to B） | One cause of this barren blooming I attribute to a false system of education | vindication-of-the-rights-of-woman (2026-12-31) |
+| alluring | /əˈljʊərɪŋ/ | adj. | 诱人的，迷人的 | more anxious to make them alluring mistresses than rational wives | vindication-of-the-rights-of-woman (2026-12-31) |
+| agitate | /ˈædʒɪteɪt/ | v. | 激烈争论，鼓动 | I mean violently to agitate the contested question | vindication-of-the-rights-of-woman (2026-12-31) |
+| abrogate | /ˈæbrəɡeɪt/ | v. | 废止，取消 | suspended or abrogated in favour of woman | vindication-of-the-rights-of-woman (2026-12-31) |
+| adoration | /ˌædəˈreɪʃn/ | n. | 爱慕，崇拜 | intoxicated by the adoration which men | vindication-of-the-rights-of-woman (2026-12-31) |

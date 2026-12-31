@@ -46,3 +46,5 @@
 | unreconciled | /ˌʌnˈrekənsaɪld/ | adj. | 无法调和的，未和解的 | two unreconciled strivings | souls-of-black-folk (2026-12-27) |
 | ungracious | /ʌnˈɡreɪʃəs/ | adj. | 不礼貌的，不近人情的；不体面的 | it seemed so ungracious to refuse an old lady | dracula (2026-12-29) |
 | unpunctual | /ˌʌnˈpʌŋktʃuəl/ | adj. | 不守时的，不准点的 | the further east you go the more unpunctual are the trains | dracula (2026-12-29) |
+| unfold | /ʌnˈfəʊld/ | v. | 展开，发挥（潜能） | are placed on this earth to unfold their faculties | vindication-of-the-rights-of-woman (2026-12-31) |
+| undermine | /ˌʌndəˈmaɪn/ | v. | 逐渐削弱，动摇根基 | undermine the very foundation of virtue | vindication-of-the-rights-of-woman (2026-12-31) |

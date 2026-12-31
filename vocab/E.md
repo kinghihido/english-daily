@@ -116,3 +116,6 @@
 | eggplant | /ˈeɡplɑːnt/ | n. | 茄子（英式 egg-plant，亦作 aubergine） | egg-plant stuffed with forcemeat | dracula (2026-12-29) |
 | embankment | /ɪmˈbæŋkmənt/ | n. | 堤岸；（铁路）路堤，路基 | I stand at the window of a railway carriage which is travelling uniformly, and drop a stone on the embankment | relativity (2026-12-30) |
 | erect | /ɪˈrekt/ | v. | 竖立，架起；（adj. 直立的） | erecting a pole perpendicularly on the Square | relativity (2026-12-30) |
+| enfeeble | /ɪnˈfiːbl/ | v. | 使衰弱，使无力 | the minds of women are enfeebled by false refinement | vindication-of-the-rights-of-woman (2026-12-31) |
+| ennoble | /ɪˈnəʊbl/ | v. | 使高贵，使增光 | the exercise of which ennobles the human character | vindication-of-the-rights-of-woman (2026-12-31) |
+| epithet | /ˈepɪθet/ | n. | 形容词，修饰语；称号 | almost synonymous with epithets of weakness | vindication-of-the-rights-of-woman (2026-12-31) |

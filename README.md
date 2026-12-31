@@ -23,6 +23,7 @@
 
 | 日期 | 标题 | 分类 |
 |---|---|---|
+| 2026-12-31 | [A Vindication of the Rights of Woman — Introduction: The Neglected Education of Women](articles/2026-12-31-vindication-of-the-rights-of-woman.md) | 女性权利哲学／启蒙论著 |
 | 2026-12-30 | [Relativity — Part I, Sections I–IV: Geometry, Co-ordinates, Space-Time & the Galileian System](articles/2026-12-30-relativity.md) | 科普／理论物理 · Popular Science / Theoretical Physics · Relativity (Public Domain) |
 | 2026-12-29 | [Dracula — Chapter I: Jonathan Harker's Journal (Opening at Bistritz)](articles/2026-12-29-dracula.md) | 哥特小说／书信体日记 · Gothic Horror / Epistolary Journal · Vampire Literature (Public Domain) |
 | 2026-12-28 | The Natural History of Selborne — Letters I–III: The Parish, the Trees & the Fossils | 博物学／自然观察书信 |

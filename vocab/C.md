@@ -163,3 +163,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | convention | /kənˈvenʃn/ | n. | 约定，惯例；（正式）大会 | the “distance” being represented physically by means of the convention of two marks on a rigid body | relativity (2026-12-30) |
 | conviction | /kənˈvɪkʃn/ | n. | 坚信，确信（此处非「定罪」） | Of course the conviction of the “truth” of geometrical propositions in this sense is founded exclusively on rather incomplete experience | relativity (2026-12-30) |
 | constrain | /kənˈstreɪn/ | v. | 迫使，约束（feel constrained to do 觉得不得不做） | we feel constrained to call the propositions of geometry “true.” | relativity (2026-12-30) |
+| cursory | /ˈkɜːsəri/ | adj. | 粗略的，草率的 | to give a cursory account of the contents | vindication-of-the-rights-of-woman (2026-12-31) |
+| condescendingly | /ˌkɒndɪˈsendɪŋli/ | adv. | 屈尊地，居高临下地 | which the men condescendingly use to soften our slavish dependence | vindication-of-the-rights-of-woman (2026-12-31) |
+| cull | /kʌl/ | v. | 挑选，摘取 | I shall disdain to cull my phrases or polish my style | vindication-of-the-rights-of-woman (2026-12-31) |

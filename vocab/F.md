@@ -89,3 +89,5 @@
 | foreknowledge | /ˌfɔːˈnɒlɪdʒ/ | n. | 预知，事先的了解 | some foreknowledge of the country could hardly fail | dracula (2026-12-29) |
 | forcemeat | /ˈfɔːsmiːt/ | n. | 馅料（剁碎调味的肉、面包屑等） | egg-plant stuffed with forcemeat | dracula (2026-12-29) |
 | finiteness | /ˈfaɪnaɪtnəs/ | n. | 有限性 | the inaccuracy involved by the finiteness of the velocity of propagation of light | relativity (2026-12-30) |
+| frivolous | /ˈfrɪvələs/ | adj. | 轻浮的，浅薄的 | still reckoned a frivolous sex | vindication-of-the-rights-of-woman (2026-12-31) |
+| flowery | /ˈflaʊəri/ | adj. | 辞藻华丽的 | avoid that flowery diction | vindication-of-the-rights-of-woman (2026-12-31) |

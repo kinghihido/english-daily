@@ -120,3 +120,8 @@
 | designate | /ˈdezɪɡneɪt/ | v. | 指称，标示；指定 | we are eventually in the habit of designating always the correspondence with a “real” object | relativity (2026-12-30) |
 | disclose | /dɪsˈkləʊz/ | v. | 揭示，揭露，透露 | Let us proceed to disclose these sins | relativity (2026-12-30) |
 | disregard | /ˌdɪsrɪˈɡɑːd/ | v. | 不顾，无视 | Then, disregarding the influence of the air resistance | relativity (2026-12-30) |
+| deplore | /dɪˈplɔː(r)/ | v. | 痛惜，哀叹 | the grand source of the misery I deplore | vindication-of-the-rights-of-woman (2026-12-31) |
+| designation | /ˌdezɪɡˈneɪʃn/ | n. | 使命，指定 | I shall more particularly point out their peculiar designation | vindication-of-the-rights-of-woman (2026-12-31) |
+| docility | /dəʊˈsɪləti/ | n. | 温顺，驯服 | and sweet docility of manners | vindication-of-the-rights-of-woman (2026-12-31) |
+| diction | /ˈdɪkʃn/ | n. | 措辞，用语 | avoid that flowery diction | vindication-of-the-rights-of-woman (2026-12-31) |
+| deduce | /dɪˈdjuːs/ | v. | 推断，演绎 | If then it can be fairly deduced from the present conduct | vindication-of-the-rights-of-woman (2026-12-31) |

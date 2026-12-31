@@ -187,3 +187,10 @@
 | self-evident | /ˌself ˈevɪdənt/ | adj. | 不言自明的 | From the considerations of the previous section the answer is self-evident | relativity (2026-12-30) |
 | shun | /ʃʌn/ | v. | 回避，避开 | In the first place we entirely shun the vague word “space,” | relativity (2026-12-30) |
 | specification | /ˌspesɪfɪˈkeɪʃn/ | n. | 明确说明，指明；（pl.）规格 | based on the specification of the point on a rigid body | relativity (2026-12-30) |
+| solicitude | /səˈlɪsɪtjuːd/ | n. | 焦虑，关切 | viewing the living world with anxious solicitude | vindication-of-the-rights-of-woman (2026-12-31) |
+| specious | /ˈspiːʃəs/ | adj. | 似是而非的，华而不实的 | so bubbled by this specious homage | vindication-of-the-rights-of-woman (2026-12-31) |
+| susceptibility | /səˌseptəˈbɪləti/ | n. | 易感性，敏感 | susceptibility of heart, delicacy of sentiment | vindication-of-the-rights-of-woman (2026-12-31) |
+| slavish | /ˈsleɪvɪʃ/ | adj. | 奴性的，盲从的 | to soften our slavish dependence | vindication-of-the-rights-of-woman (2026-12-31) |
+| stifle | /ˈstaɪfl/ | v. | 使窒息，压抑 | stifling the natural emotions of the heart | vindication-of-the-rights-of-woman (2026-12-31) |
+| seraglio | /səˈrɑːljəʊ/ | n. | （旧时）后宫，闺房 | only fit for the seraglio! | vindication-of-the-rights-of-woman (2026-12-31) |
+| steer clear of | /stɪə klɪə(r) əv/ | phr. | 避开，绕开 | I wish also to steer clear of an error | vindication-of-the-rights-of-woman (2026-12-31) |
