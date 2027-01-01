@@ -144,3 +144,6 @@ She ate a little bit, and said anxiously to herself, “Which way? | alice-ch1 (
 | agitate | /ˈædʒɪteɪt/ | v. | 激烈争论，鼓动 | I mean violently to agitate the contested question | vindication-of-the-rights-of-woman (2026-12-31) |
 | abrogate | /ˈæbrəɡeɪt/ | v. | 废止，取消 | suspended or abrogated in favour of woman | vindication-of-the-rights-of-woman (2026-12-31) |
 | adoration | /ˌædəˈreɪʃn/ | n. | 爱慕，崇拜 | intoxicated by the adoration which men | vindication-of-the-rights-of-woman (2026-12-31) |
+| ancestral | /ænˈsestrəl/ | adj. | 祖先的，祖传的 | secure ancestral halls for the summer | yellow-wallpaper (2027-01-01) |
+| atrocious | /əˈtrəʊʃəs/ | adj. | 糟透了的，骇人的 | up in this atrocious nursery | yellow-wallpaper (2027-01-01) |
+| arbor | /ˈɑːbə(r)/ | n. | 藤架，花棚 | long grape-covered arbors with seats under them | yellow-wallpaper (2027-01-01) |

@@ -52,3 +52,5 @@
 | ghostly | /ˈɡəʊstli/ | adj. | 鬼魂般的，阴森的 | the many ghostly traditions of this place | dracula (2026-12-29) |
 | genesis | /ˈdʒenəsɪs/ | n. | 起源，发生，创生 | these last are undoubtedly the exclusive cause of the genesis of those ideas | relativity (2026-12-30) |
 | glibly | /ˈɡlɪbli/ | adv. | 流利地，轻率圆滑地 | dropping glibly from the tongue, vitiate the taste | vindication-of-the-rights-of-woman (2026-12-31) |
+| gouge | /ɡaʊdʒ/ | v. | 挖出，凿出 | the floor is scratched and gouged and splintered | yellow-wallpaper (2027-01-01) |
+| get the better of | /ɡet ðə ˈbetə(r) əv/ | phr. | 压倒，占上风；克制不住 | I was letting it get the better of me | yellow-wallpaper (2027-01-01) |

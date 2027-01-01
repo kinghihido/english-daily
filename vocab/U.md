@@ -48,3 +48,4 @@
 | unpunctual | /ˌʌnˈpʌŋktʃuəl/ | adj. | 不守时的，不准点的 | the further east you go the more unpunctual are the trains | dracula (2026-12-29) |
 | unfold | /ʌnˈfəʊld/ | v. | 展开，发挥（潜能） | are placed on this earth to unfold their faculties | vindication-of-the-rights-of-woman (2026-12-31) |
 | undermine | /ˌʌndəˈmaɪn/ | v. | 逐渐削弱，动摇根基 | undermine the very foundation of virtue | vindication-of-the-rights-of-woman (2026-12-31) |
+| untenanted | /ʌnˈtenəntɪd/ | adj. | 无人租住（或占用）的 | why have stood so long untenanted? | yellow-wallpaper (2027-01-01) |

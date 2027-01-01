@@ -97,3 +97,5 @@ And so it was indeed: she was now only ten inches high, and her face brightened 
 | baggy | /ˈbæɡi/ | adj. | 宽松鼓胀的，肥大的 | great baggy dirty-white trousers | dracula (2026-12-29) |
 | brigand | /ˈbrɪɡənd/ | n. | 强盗，土匪（尤指山地的） | some old Oriental band of brigands | dracula (2026-12-29) |
 | bugbear | /ˈbʌɡbeə(r)/ | n. | 吓人的东西，无谓的恐惧 | the word masculine is only a bugbear | vindication-of-the-rights-of-woman (2026-12-31) |
+| bulbous | /ˈbʌlbəs/ | adj. | 球状的，鼓起的 | two bulbous eyes stare at you upside-down | yellow-wallpaper (2027-01-01) |
+| bureau | /ˈbjʊərəʊ/ | n. | 五斗柜，带抽屉的衣柜 | the knobs of our big old bureau | yellow-wallpaper (2027-01-01) |

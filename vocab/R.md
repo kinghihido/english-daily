@@ -98,3 +98,8 @@
 | rosary | /ˈrəʊzəri/ | n. | （天主教的）念珠，玫瑰经 | she put the rosary round my neck | dracula (2026-12-29) |
 | refinement | /rɪˈfaɪnmənt/ | n. | 精细化，改进；提炼 | we are able to see the manner in which a refinement of the conception of position has been developed | relativity (2026-12-30) |
 | rod | /rɒd/ | n. | 杆，棒（measuring-rod 量杆） | The length of the pole measured with the standard measuring-rod | relativity (2026-12-30) |
+| repellant | /rɪˈpelənt/ | adj. | 令人反感的（repellent 的旧拼法） | The color is repellant, almost revolting | yellow-wallpaper (2027-01-01) |
+| renovate | /ˈrenəveɪt/ | v. | 翻新，整修 | I don’t care to renovate the house | yellow-wallpaper (2027-01-01) |
+| rental | /ˈrentl/ | n. | 租期，租赁 | just for a three months’ rental | yellow-wallpaper (2027-01-01) |
+| relieve | /rɪˈliːv/ | v. | 缓解，疏散（情绪、压力） | it would relieve the press of ideas and rest me | yellow-wallpaper (2027-01-01) |
+| recurrent | /rɪˈkʌrənt/ | adj. | 反复出现的，一再发生的 | There is a recurrent spot where the pattern lolls | yellow-wallpaper (2027-01-01) |

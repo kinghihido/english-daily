@@ -46,3 +46,4 @@
 | vulgarly | /ˈvʌlɡəli/ | adv. | 通俗地，俗称 | vulgarly called the Plestor | selborne (2026-12-28) |
 | validity | /vəˈlɪdəti/ | n. | 有效性，成立性 | by the “truth” of a geometrical proposition in this sense we understand its validity for a construction with rule and compasses | relativity (2026-12-30) |
 | vitiate | /ˈvɪʃieɪt/ | v. | 败坏，损害（趣味、质量） | dropping glibly from the tongue, vitiate the taste | vindication-of-the-rights-of-woman (2026-12-31) |
+| verily | /ˈverəli/ | adv. | 的确，实在（古体） | I verily believe she thinks it is the writing | yellow-wallpaper (2027-01-01) |

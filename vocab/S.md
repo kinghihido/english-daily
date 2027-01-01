@@ -194,3 +194,9 @@
 | stifle | /ˈstaɪfl/ | v. | 使窒息，压抑 | stifling the natural emotions of the heart | vindication-of-the-rights-of-woman (2026-12-31) |
 | seraglio | /səˈrɑːljəʊ/ | n. | （旧时）后宫，闺房 | only fit for the seraglio! | vindication-of-the-rights-of-woman (2026-12-31) |
 | steer clear of | /stɪə klɪə(r) əv/ | phr. | 避开，绕开 | I wish also to steer clear of an error | vindication-of-the-rights-of-woman (2026-12-31) |
+| superstition | /ˌsuːpəˈstɪʃn/ | n. | 迷信，迷信观念 | an intense horror of superstition | yellow-wallpaper (2027-01-01) |
+| scoff | /skɒf/ | v. | 嘲弄，嗤笑 | he scoffs openly at any talk of things | yellow-wallpaper (2027-01-01) |
+| sprawling | /ˈsprɔːlɪŋ/ | adj. | 铺展蔓延的，杂乱延伸的 | One of those sprawling flamboyant patterns | yellow-wallpaper (2027-01-01) |
+| smouldering | /ˈsməʊldərɪŋ/ | adj. | 闷燃的；暗含愠怒的 | a smouldering, unclean yellow | yellow-wallpaper (2027-01-01) |
+| sulphur | /ˈsʌlfə(r)/ | n. | 硫磺 | a sickly sulphur tint in others | yellow-wallpaper (2027-01-01) |
+| sulk | /sʌlk/ | v. | 闷闷不乐地待着；潜藏不动 | that seems to sulk about behind that silly | yellow-wallpaper (2027-01-01) |

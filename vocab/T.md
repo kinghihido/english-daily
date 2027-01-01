@@ -82,3 +82,4 @@
 | touchstone | /ˈtʌtʃstəʊn/ | n. | 试金石，检验标准 | should be brought to this simple touchstone | vindication-of-the-rights-of-woman (2026-12-31) |
 | turgid | /ˈtɜːdʒɪd/ | adj. | 浮夸的，华而不实的 | nor in fabricating the turgid bombast of artificial feelings | vindication-of-the-rights-of-woman (2026-12-31) |
 | tyrannize | /ˈtɪrənaɪz/ | v. | 专横压迫，横行霸道 | this artificial weakness produces a propensity to tyrannize | vindication-of-the-rights-of-woman (2026-12-31) |
+| take pains | /teɪk peɪnz/ | phr. | 下功夫，费心尽力 | so I take pains to control myself | yellow-wallpaper (2027-01-01) |

@@ -91,3 +91,5 @@
 | finiteness | /ˈfaɪnaɪtnəs/ | n. | 有限性 | the inaccuracy involved by the finiteness of the velocity of propagation of light | relativity (2026-12-30) |
 | frivolous | /ˈfrɪvələs/ | adj. | 轻浮的，浅薄的 | still reckoned a frivolous sex | vindication-of-the-rights-of-woman (2026-12-31) |
 | flowery | /ˈflaʊəri/ | adj. | 辞藻华丽的 | avoid that flowery diction | vindication-of-the-rights-of-woman (2026-12-31) |
+| flamboyant | /flæmˈbɔɪənt/ | adj. | 艳俗张扬的，浮华的 | One of those sprawling flamboyant patterns | yellow-wallpaper (2027-01-01) |
+| formless | /ˈfɔːmləs/ | adj. | 无定形的，不成形状的 | a strange, provoking, formless sort of figure | yellow-wallpaper (2027-01-01) |

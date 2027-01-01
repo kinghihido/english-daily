@@ -166,3 +166,6 @@ Soon her eye fell on a little glass box that was lying under the table: she open
 | cursory | /ˈkɜːsəri/ | adj. | 粗略的，草率的 | to give a cursory account of the contents | vindication-of-the-rights-of-woman (2026-12-31) |
 | condescendingly | /ˌkɒndɪˈsendɪŋli/ | adv. | 屈尊地，居高临下地 | which the men condescendingly use to soften our slavish dependence | vindication-of-the-rights-of-woman (2026-12-31) |
 | cull | /kʌl/ | v. | 挑选，摘取 | I shall disdain to cull my phrases or polish my style | vindication-of-the-rights-of-woman (2026-12-31) |
+| co-heir | /ˌkəʊ ˈeə(r)/ | n. | 共同继承人 | something about the heirs and co-heirs | yellow-wallpaper (2027-01-01) |
+| comparative | /kəmˈpærətɪv/ | adj. | 相对而言的，比较来说的 | here I am a comparative burden already! | yellow-wallpaper (2027-01-01) |
+| conspicuous | /kənˈspɪkjuəs/ | adj. | 显眼的，惹人注目的 | behind that silly and conspicuous front design | yellow-wallpaper (2027-01-01) |

@@ -58,3 +58,4 @@
 | lofty | /ˈlɒfti/ | adj. | 高耸的；崇高的 | the magnificent structure, on the lofty staircase of which you were chased about for uncounted hours by conscientious teachers | relativity (2026-12-30) |
 | lodge | /lɒdʒ/ | v. | 固定，卡住；（使）深植于（be lodged in） | is something which is lodged deeply in our habit of thought | relativity (2026-12-30) |
 | laudable | /ˈlɔːdəbl/ | adj. | 值得赞许的 | the first object of laudable ambition | vindication-of-the-rights-of-woman (2026-12-31) |
+| let it alone | /let ɪt əˈləʊn/ | phr. | 不去碰它，由它去 | So I will let it alone and talk about the house | yellow-wallpaper (2027-01-01) |

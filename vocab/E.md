@@ -119,3 +119,6 @@
 | enfeeble | /ɪnˈfiːbl/ | v. | 使衰弱，使无力 | the minds of women are enfeebled by false refinement | vindication-of-the-rights-of-woman (2026-12-31) |
 | ennoble | /ɪˈnəʊbl/ | v. | 使高贵，使增光 | the exercise of which ennobles the human character | vindication-of-the-rights-of-woman (2026-12-31) |
 | epithet | /ˈepɪθet/ | n. | 形容词，修饰语；称号 | almost synonymous with epithets of weakness | vindication-of-the-rights-of-woman (2026-12-31) |
+| estate | /ɪˈsteɪt/ | n. | 地产，庄园 | A colonial mansion, a hereditary estate | yellow-wallpaper (2027-01-01) |
+| everlastingness | /ˌevəˈlɑːstɪŋnəs/ | n. | 无休无止，没完没了 | angry with the impertinence of it and the everlastingness | yellow-wallpaper (2027-01-01) |
+| enthusiastic | /ɪnˌθjuːziˈæstɪk/ | adj. | 满腔热忱的，极热衷的 | a perfect, and enthusiastic housekeeper | yellow-wallpaper (2027-01-01) |

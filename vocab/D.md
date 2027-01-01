@@ -125,3 +125,4 @@
 | docility | /dəʊˈsɪləti/ | n. | 温顺，驯服 | and sweet docility of manners | vindication-of-the-rights-of-woman (2026-12-31) |
 | diction | /ˈdɪkʃn/ | n. | 措辞，用语 | avoid that flowery diction | vindication-of-the-rights-of-woman (2026-12-31) |
 | deduce | /dɪˈdjuːs/ | v. | 推断，演绎 | If then it can be fairly deduced from the present conduct | vindication-of-the-rights-of-woman (2026-12-31) |
+| draught | /drɑːft/ | n. | 穿堂风，一阵冷风 | what I felt was a draught, and shut the window | yellow-wallpaper (2027-01-01) |

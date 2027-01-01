@@ -68,3 +68,5 @@
 | hysterical | /hɪˈsterɪkl/ | adj. | 歇斯底里的，情绪失控的 | said in a very hysterical way | dracula (2026-12-29) |
 | hover | /ˈhɒvə(r)/ | v. | 悬浮，盘旋；徘徊 | If, for instance, a cloud is hovering over Times Square | relativity (2026-12-30) |
 | homage | /ˈhɒmɪdʒ/ | n. | 敬意，尊崇 | so bubbled by this specious homage | vindication-of-the-rights-of-woman (2026-12-31) |
+| hinder | /ˈhɪndə(r)/ | v. | 阻碍，妨碍 | there is nothing to hinder my writing | yellow-wallpaper (2027-01-01) |
+| housekeeper | /ˈhaʊskiːpə(r)/ | n. | 管家，持家的主妇 | a perfect, and enthusiastic housekeeper | yellow-wallpaper (2027-01-01) |

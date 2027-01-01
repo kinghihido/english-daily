@@ -153,3 +153,7 @@ Presently she began again. | alice-ch1 (2026-11-07) |
 | pre-eminence | /ˌpriːˈemɪnəns/ | n. | 卓越，优越地位 | But not content with this natural pre-eminence | vindication-of-the-rights-of-woman (2026-12-31) |
 | premature | /ˈpremətʃə(r)/ | adj. | 过早的，提早的 | in a premature unnatural manner | vindication-of-the-rights-of-woman (2026-12-31) |
 | preponderate | /prɪˈpɒndəreɪt/ | v. | 占优势，压倒 | as nothing preponderates where there is a constant struggle | vindication-of-the-rights-of-woman (2026-12-31) |
+| piazza | /piˈætsə/ | n. | 外廊，门廊（美式） | one downstairs that opened on the piazza | yellow-wallpaper (2027-01-01) |
+| prescription | /prɪˈskrɪpʃn/ | n. | 规定，指令；处方 | I have a schedule prescription for each hour | yellow-wallpaper (2027-01-01) |
+| plaster | /ˈplɑːstə(r)/ | n. | 灰泥，石膏 | the plaster itself is dug out here and there | yellow-wallpaper (2027-01-01) |
+| provoking | /prəˈvəʊkɪŋ/ | adj. | 惹人恼火的，挑衅的 | a strange, provoking, formless sort of figure | yellow-wallpaper (2027-01-01) |

@@ -131,3 +131,5 @@
 | in favour of | /ɪn ˈfeɪvər əv/ | phr. | 有利于，支持 | it does not appear to be suspended or abrogated in favour of woman | vindication-of-the-rights-of-woman (2026-12-31) |
 | inveigh | /ɪnˈveɪ/ | v. | 痛斥，猛烈抨击（inveigh against） | men mean to inveigh against their ardour | vindication-of-the-rights-of-woman (2026-12-31) |
 | insipid | /ɪnˈsɪpɪd/ | adj. | 乏味的，寡淡的 | render the domestic pleasures insipid | vindication-of-the-rights-of-woman (2026-12-31) |
+| inharmonious | /ˌɪnhɑːˈməʊniəs/ | adj. | 不协调的，格格不入的 | The furniture in this room is no worse than inharmonious | yellow-wallpaper (2027-01-01) |
+| inanimate | /ɪnˈænɪmət/ | adj. | 无生命的 | so much expression in an inanimate thing before | yellow-wallpaper (2027-01-01) |
